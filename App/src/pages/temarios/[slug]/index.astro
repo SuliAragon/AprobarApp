@@ -199,7 +199,10 @@ const { topic } = Astro.props as { topic: Topic };
                   <section class="section-block" id={`apartado-${group.slug}`}>
                     <div class="section-heading">
                       <div><p class="eyebrow">Documento y práctica independiente</p><h2>{group.title}</h2><p>{group.description}</p></div>
-                      <a class="button button--secondary" href={withBase(group.documentPath)} target="_blank" rel="noreferrer">Abrir PDF de {group.title}</a>
+                      <div class="official-material__actions">
+                        <a class="button button--secondary" href={withBase(group.documentPath)} target="_blank" rel="noreferrer">Abrir PDF de {group.title}</a>
+                        {group.reviewPath && <a class="button button--secondary" href={withBase(group.reviewPath)} target="_blank" rel="noreferrer" aria-label={`Abrir repaso de ${group.title}`}>Abrir repaso</a>}
+                      </div>
                     </div>
                     <div class="test-grid">{group.tests.map((test) => <TestCard topic={topic} test={test} />)}</div>
                   </section>

@@ -5,6 +5,7 @@ import { buildB3T7OfficialExplanation } from "./b3t7-official-explanations.mjs";
 import { b3t6References } from "../../src/data/b3t6-references.mjs";
 import { buildB3T6OfficialExplanation } from "./b3t6-official-explanations.mjs";
 import { buildB1T7OfficialExplanation } from "./b1t7-official-explanations.mjs";
+import { parseLayoutOfficialTest } from "./layout-official-test.mjs";
 
 const optionIds = ["a", "b", "c", "d"];
 
@@ -1375,6 +1376,9 @@ export function extractOfficialAnswerKey(source) {
 
 export function parseOfficialTestText(source, meta) {
   const [questionsSource = "", solutionsSource = ""] = splitQuestionsAndSolutions(source);
+  if (meta.code === "B3T8" || meta.code === "B3T9") {
+    return parseLayoutOfficialTest(questionsSource, solutionsSource, meta);
+  }
   const solutions = extractSolutions(solutionsSource);
   const questions = [];
 

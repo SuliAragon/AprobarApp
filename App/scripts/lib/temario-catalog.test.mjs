@@ -12,6 +12,30 @@ test("los documentos C, C# y C++ del B3T6 tienen nombres y destinos distintos", 
   assert.equal(new Set(metadata.map((item) => item.slug)).size, 3);
 });
 
+test("B3T8 publica los siete temarios y sus repasos con destinos distintos", () => {
+  const directory = "Bloque 3/Tema 8 /";
+  const files = [
+    "B3T8 Aplicaciones web.pdf", "B3T8 HTML.pdf", "B3T8 CSS.pdf",
+    "B3T8 JavaScript.pdf", "B3T8 PHP.pdf", "B3T8 Python.pdf", "B3T8 Ruby.pdf",
+    "OPO-TAI-B3-T08-REPASO APLICACIONES WEB-v1.0-2026.06_7.pdf",
+    "OPO-TAI-B3-T08-REPASO HTML-v1.0-2026.06.pdf",
+    "OPO-TAI-B3-T08-REPASO CSS-v1.0-2026.06_1.pdf",
+    "OPO-TAI-B3-T08-REPASO JAVASCRIPT-v1.0-2026.06_2.pdf",
+    "OPO-TAI-B3-T08-REPASO PHP.pdf",
+    "OPO-TAI-B3-T08-REPASO PYTHON-v1.0-2026.06_3.pdf",
+    "OPO-TAI-B3-T08-REPASO RUBY-v1.0-2026.06_6.pdf",
+  ].map((name) => directory + name);
+  const [topic] = buildTemarioCatalog([...files, directory + "B3T8Test Aplicaciones web.pdf"]);
+  assert.equal(topic.code, "B3T8");
+  assert.equal(topic.sourceFilename, files[0]);
+  assert.equal(topic.relatedPdfFiles.length, 14);
+  const metadata = files.slice(1).map((file) => catalogApi.getTemarioResourceMetadata("B3T8", file));
+  assert.equal(new Set(metadata.map(({ slug }) => slug)).size, 13);
+  assert.deepEqual(catalogApi.getTemarioResourceMetadata("B3T8", files[11]), {
+    slug: "b3t8-repaso-php", title: "Repaso de PHP",
+  });
+});
+
 test("B1T6 selecciona el temario identificado frente a test, repaso y PDF anonimo", () => {
   const prefix = "Bloque 1/Tema 6/";
   const catalog = buildTemarioCatalog([

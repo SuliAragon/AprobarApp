@@ -1,9 +1,20 @@
 import { basename, dirname, extname } from "node:path";
 import { b3t6Documents } from "../../src/data/b3t6-config.mjs";
+import { b3t8Documents } from "../../src/data/b3t8-config.mjs";
 
 export function getTemarioResourceMetadata(code, sourceFilename) {
+  const filename = basename(sourceFilename);
+  if (code === "B3T8") {
+    const document = b3t8Documents.find((doc) => doc.filename === filename);
+    if (document) return { title: `Temario de ${document.title}`, slug: `b3t8-documento-${document.slug}` };
+    const review = b3t8Documents.find((doc) => basename(doc.reviewSourceFilename) === filename);
+    if (review) return { title: `Repaso de ${review.title}`, slug: `b3t8-repaso-${review.slug}` };
+  }
+  if (code === "B3T9" && /^OPO-TAI-B3-T09-REPASO-/i.test(filename)) {
+    return { title: "Repaso de accesibilidad y seguridad", slug: "b3t9-repaso-accesibilidad-y-seguridad" };
+  }
   if (code !== "B3T6") return undefined;
-  const doc = b3t6Documents.find((entry) => entry.filename === basename(sourceFilename));
+  const doc = b3t6Documents.find((entry) => entry.filename === filename);
   return doc ? {
     title: doc.slug === "plataformas" ? doc.title : `Resumen ${doc.title}`,
     slug: `b3t6-documento-${doc.slug}`,

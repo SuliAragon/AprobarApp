@@ -33159,5 +33159,4024 @@
         "explanation": "Por qué: En la lista concreta de ocho principios SOA del tema aparecen reutilizacion, interoperabilidad y abstraccion, pero no seguridad como principio separado. Esto no significa que SOA prescinda de seguridad: debe tratarla como requisito transversal de la arquitectura. La respuesta correcta es «Seguridad.». Referencia del temario: B3T7 · 6. Arquitectura REST y codigos de estado HTTP."
       }
     ]
+  },
+  {
+    "code": "B3T8",
+    "slug": "b3t8-test-oficial-aplicaciones-web",
+    "title": "Test oficial Aplicaciones web",
+    "description": "Versión interactiva del test oficial del profesor con soluciones incorporadas.",
+    "focusSections": [
+      "test-oficial"
+    ],
+    "sourceFilename": "Bloque 3/Tema 8 /B3T8Test Aplicaciones web.pdf",
+    "assetPath": "/test-oficial/B3T8/b3t8-test-oficial-aplicaciones-web.pdf",
+    "questions": [
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-1",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de los siguientes elementos NO ha sido incorporado en HTML5?",
+        "options": [
+          {
+            "id": "a",
+            "label": "<address>"
+          },
+          {
+            "id": "b",
+            "label": "<aside>"
+          },
+          {
+            "id": "c",
+            "label": "<nav>"
+          },
+          {
+            "id": "d",
+            "label": "<section>"
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «<address>»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-2",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de los siguientes elementos ha sido incorporado en HTML5?",
+        "options": [
+          {
+            "id": "a",
+            "label": "<h3>"
+          },
+          {
+            "id": "b",
+            "label": "<main>"
+          },
+          {
+            "id": "c",
+            "label": "<base>"
+          },
+          {
+            "id": "d",
+            "label": "<samp>"
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «<main>»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-3",
+        "section": "test-oficial",
+        "prompt": "¿Qué elemento de HTML5 marca el texto que debe introducir el usuario?",
+        "options": [
+          {
+            "id": "a",
+            "label": "<code>"
+          },
+          {
+            "id": "b",
+            "label": "<var>"
+          },
+          {
+            "id": "c",
+            "label": "<dfn>"
+          },
+          {
+            "id": "d",
+            "label": "<kbd>"
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «<kbd>»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-4",
+        "section": "test-oficial",
+        "prompt": "¿Qué elemento de HTML5 marca variables de programas y similares?",
+        "options": [
+          {
+            "id": "a",
+            "label": "<code>"
+          },
+          {
+            "id": "b",
+            "label": "<var>"
+          },
+          {
+            "id": "c",
+            "label": "<dfn>"
+          },
+          {
+            "id": "d",
+            "label": "<samp>"
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «<var>»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-5",
+        "section": "test-oficial",
+        "prompt": "¿Qué elemento de HTML5 representa una oportunidad de salto de línea?",
+        "options": [
+          {
+            "id": "a",
+            "label": "<br>"
+          },
+          {
+            "id": "b",
+            "label": "<vbr>"
+          },
+          {
+            "id": "c",
+            "label": "<wbr>"
+          },
+          {
+            "id": "d",
+            "label": "<xbr>"
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «<wbr>»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-6",
+        "section": "test-oficial",
+        "prompt": "¿Qué elemento NO está soportado en HTML5?",
+        "options": [
+          {
+            "id": "a",
+            "label": "<b>"
+          },
+          {
+            "id": "b",
+            "label": "<i>"
+          },
+          {
+            "id": "c",
+            "label": "<q>"
+          },
+          {
+            "id": "d",
+            "label": "<u>"
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «<u>»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-7",
+        "section": "test-oficial",
+        "prompt": "¿Qué elemento en HTML5 NO comienza en una nueva línea y solo ocupa el ancho necesario?",
+        "options": [
+          {
+            "id": "a",
+            "label": "<p>"
+          },
+          {
+            "id": "b",
+            "label": "<span>"
+          },
+          {
+            "id": "c",
+            "label": "<div>"
+          },
+          {
+            "id": "d",
+            "label": "<ul>"
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «<span>»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-8",
+        "section": "test-oficial",
+        "prompt": "Respecto al elemento <figure> en HTML5 seleccione la respuesta INCORRECTA:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Es un elemento introducido en esta versión."
+          },
+          {
+            "id": "b",
+            "label": "Especifica contenido autónomo como ilustraciones, fotos, diagramas, etc."
+          },
+          {
+            "id": "c",
+            "label": "Con el elemento <caption> se asigna una leyenda al elemento <figure>."
+          },
+          {
+            "id": "d",
+            "label": "No es equivalente semánticamente al elemento <img>"
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Con el elemento <caption> se asigna una leyenda al elemento <figure>.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-9",
+        "section": "test-oficial",
+        "prompt": "Para representar una lista descriptiva en HTML5 utilizaremos el elemento:",
+        "options": [
+          {
+            "id": "a",
+            "label": "<ul>"
+          },
+          {
+            "id": "b",
+            "label": "<ol>"
+          },
+          {
+            "id": "c",
+            "label": "<dt>"
+          },
+          {
+            "id": "d",
+            "label": "<dl>"
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «<dl>»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-10",
+        "section": "test-oficial",
+        "prompt": "¿Qué elemento de HTML5 se utiliza para representar el encabezado de una sección?",
+        "options": [
+          {
+            "id": "a",
+            "label": "<h1>"
+          },
+          {
+            "id": "b",
+            "label": "<caption>"
+          },
+          {
+            "id": "c",
+            "label": "<legend>"
+          },
+          {
+            "id": "d",
+            "label": "<hgroup>"
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «<hgroup>»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-11",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de las siguientes sentencias de HTML5 NO es correcta?",
+        "options": [
+          {
+            "id": "a",
+            "label": "<a href=\"#seccion5\" lang=\"es\" id=\"enlace7\" class=\"link\">Ir a 5</a>"
+          },
+          {
+            "id": "b",
+            "label": "<a href=\"3.html\"><img src=\"2.gif\" alt=\"HTML\"></a>"
+          },
+          {
+            "id": "c",
+            "label": "<a href=\"#\" target=\"blank\">Nuevo</a>"
+          },
+          {
+            "id": "d",
+            "label": "<a href=\"mailto:pablo@academiatheglobe.com\">Enviar mail</a>"
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «<a href=\"#\" target=\"blank\">Nuevo</a>»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-12",
+        "section": "test-oficial",
+        "prompt": "¿Qué atributo de elemento <video> de HTML5 permite mostrar una imagen mientras el video se descarga o hasta que el usuario inicie la reproducción del mismo?",
+        "options": [
+          {
+            "id": "a",
+            "label": "autoplay."
+          },
+          {
+            "id": "b",
+            "label": "controls."
+          },
+          {
+            "id": "c",
+            "label": "src."
+          },
+          {
+            "id": "d",
+            "label": "poster."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «poster.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-13",
+        "section": "test-oficial",
+        "prompt": "¿Qué elemento de HTML5 NO puede ser utilizado en conjunto con <source>?",
+        "options": [
+          {
+            "id": "a",
+            "label": "<figure>"
+          },
+          {
+            "id": "b",
+            "label": "<picture>"
+          },
+          {
+            "id": "c",
+            "label": "<audio>"
+          },
+          {
+            "id": "d",
+            "label": "<video>"
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «<figure>»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-14",
+        "section": "test-oficial",
+        "prompt": "Respecto a la sintaxis en HTML5 indique la respuesta INCORRECTA:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Las comillas para indicar valores de los atributos son facultativas."
+          },
+          {
+            "id": "b",
+            "label": "Es obligatorio incluir la etiqueta de cierre para todo elemento con etiqueta de apertura y de cierre."
+          },
+          {
+            "id": "c",
+            "label": "En atributos booleanos la simple presencia del mismo indica un valor true."
+          },
+          {
+            "id": "d",
+            "label": "Los elementos se pueden escribir en mayúsculas y minúsculas."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Es obligatorio incluir la etiqueta de cierre para todo elemento con etiqueta de apertura y de cierre.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-15",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de las siguientes NO es una característica de HTML5?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Nuevos elementos semánticos."
+          },
+          {
+            "id": "b",
+            "label": "Audio y vídeo nativos."
+          },
+          {
+            "id": "c",
+            "label": "API de dibujo en Canvas."
+          },
+          {
+            "id": "d",
+            "label": "Service workers."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Service workers.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-16",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de las siguientes NO es un atributo global en HTML5?",
+        "options": [
+          {
+            "id": "a",
+            "label": "content."
+          },
+          {
+            "id": "b",
+            "label": "class."
+          },
+          {
+            "id": "c",
+            "label": "title."
+          },
+          {
+            "id": "d",
+            "label": "id."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «content.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-17",
+        "section": "test-oficial",
+        "prompt": "¿Qué elemento de HTML5 define un contenedor para una aplicación o contenido interactivo externo que por lo general no es HTML?",
+        "options": [
+          {
+            "id": "a",
+            "label": "<iframe>"
+          },
+          {
+            "id": "b",
+            "label": "<embed>"
+          },
+          {
+            "id": "c",
+            "label": "<object>"
+          },
+          {
+            "id": "d",
+            "label": "<video>"
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «<embed>»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-18",
+        "section": "test-oficial",
+        "prompt": "¿Qué elemento nos permite utilizar subtítulos en un video en HTML5?",
+        "options": [
+          {
+            "id": "a",
+            "label": "<canvas>"
+          },
+          {
+            "id": "b",
+            "label": "<source>"
+          },
+          {
+            "id": "c",
+            "label": "<param>"
+          },
+          {
+            "id": "d",
+            "label": "<track>"
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «<track>»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-19",
+        "section": "test-oficial",
+        "prompt": "¿Qué atributo del <input> en HTML5 permite mostrar un texto de ayuda dentro del campo?",
+        "options": [
+          {
+            "id": "a",
+            "label": "list"
+          },
+          {
+            "id": "b",
+            "label": "tooltip"
+          },
+          {
+            "id": "c",
+            "label": "placeholder"
+          },
+          {
+            "id": "d",
+            "label": "inputhelp"
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «placeholder»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-20",
+        "section": "test-oficial",
+        "prompt": "En HTML5 se quiere utilizar en una lista desplegable opciones de grupos, para ello recurrimos al elemento:",
+        "options": [
+          {
+            "id": "a",
+            "label": "<optgroup>"
+          },
+          {
+            "id": "b",
+            "label": "<select>"
+          },
+          {
+            "id": "c",
+            "label": "<option>"
+          },
+          {
+            "id": "d",
+            "label": "<group>"
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «<optgroup>»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-21",
+        "section": "test-oficial",
+        "prompt": "Indique la respuesta INCORRECTA sobre el elemento <datalist> de HTML5:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Es un elemento introducido en HTML5."
+          },
+          {
+            "id": "b",
+            "label": "Define un conjunto de valores para otros elementos."
+          },
+          {
+            "id": "c",
+            "label": "El elemento <option> permite definir los valores de la lista."
+          },
+          {
+            "id": "d",
+            "label": "Obliga al usuario a seleccionar uno de los valores del elemento <datalist>, no actuando como un listado de sugerencias."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Obliga al usuario a seleccionar uno de los valores del elemento <datalist>, no actuando como un listado de sugerencias.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-22",
+        "section": "test-oficial",
+        "prompt": "En relación con HTML5 indique la respuesta INCORRECTA:",
+        "options": [
+          {
+            "id": "a",
+            "label": "<meter> representa una medición escalar dentro de un rango conocido."
+          },
+          {
+            "id": "b",
+            "label": "<progress> representa el progreso de finalización de una tarea."
+          },
+          {
+            "id": "c",
+            "label": "<rt> representa los paréntesis alrededor de una anotación Ruby."
+          },
+          {
+            "id": "d",
+            "label": "<keygen> representa un control generador de claves y el envío de la clave pública como parte de un formulario."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «<rt> representa los paréntesis alrededor de una anotación Ruby.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-23",
+        "section": "test-oficial",
+        "prompt": "¿Qué elemento interactivo de HTML5 nos permite representar un widget?",
+        "options": [
+          {
+            "id": "a",
+            "label": "<object>"
+          },
+          {
+            "id": "b",
+            "label": "<dialog>"
+          },
+          {
+            "id": "c",
+            "label": "<summary>"
+          },
+          {
+            "id": "d",
+            "label": "<details>"
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «<details>»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-24",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de las siguientes NO se considera una ventaja de CSS3?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Reduce el código JavaScript."
+          },
+          {
+            "id": "b",
+            "label": "Permite el diseño adaptativo."
+          },
+          {
+            "id": "c",
+            "label": "Reduce el tiempo de desarrollo pero no el tiempo de mantenimiento."
+          },
+          {
+            "id": "d",
+            "label": "Incrementa el rendimiento de las páginas."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Reduce el tiempo de desarrollo pero no el tiempo de mantenimiento.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-25",
+        "section": "test-oficial",
+        "prompt": "¿Qué son las media queries?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Es una característica de JavaScript."
+          },
+          {
+            "id": "b",
+            "label": "Permite añadir estilos o reglas específicas CSS3 según medida de la pantalla, orientación del dispositivo o densidad de píxeles."
+          },
+          {
+            "id": "c",
+            "label": "Es una de las incorporaciones introducidas por HTML5."
+          },
+          {
+            "id": "d",
+            "label": "Son consultas genéricas que se pueden lanzar contra una base de datos."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Permite añadir estilos o reglas específicas CSS3 según medida de la pantalla, orientación del dispositivo o densidad de píxeles.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-26",
+        "section": "test-oficial",
+        "prompt": "Si queremos aplicar un estilo a todos los elementos con atributo class=\"texto\" de una página HTML, definiremos en la hoja de estilo CSS3 asociada el selector:",
+        "options": [
+          {
+            "id": "a",
+            "label": ":texto"
+          },
+          {
+            "id": "b",
+            "label": "#texto"
+          },
+          {
+            "id": "c",
+            "label": "texto"
+          },
+          {
+            "id": "d",
+            "label": ".texto"
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «.texto»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-27",
+        "section": "test-oficial",
+        "prompt": "En una hoja de estilo CSS3 un selector del tipo .selector es un:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Selector de ID."
+          },
+          {
+            "id": "b",
+            "label": "Selector de clase."
+          },
+          {
+            "id": "c",
+            "label": "Selector descendente."
+          },
+          {
+            "id": "d",
+            "label": "Selector de tipo."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Selector de clase.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-28",
+        "section": "test-oficial",
+        "prompt": "En una hoja de estilo CSS3 un selector del tipo #selector es un:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Selector de ID."
+          },
+          {
+            "id": "b",
+            "label": "Selector de clase."
+          },
+          {
+            "id": "c",
+            "label": "Selector descendente."
+          },
+          {
+            "id": "d",
+            "label": "Selector de tipo."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Selector de ID.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-29",
+        "section": "test-oficial",
+        "prompt": "En una hoja de estilo CSS3 un selector del tipo selector1 selector2 es un:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Selector de ID."
+          },
+          {
+            "id": "b",
+            "label": "Selector de clase."
+          },
+          {
+            "id": "c",
+            "label": "Selector descendente."
+          },
+          {
+            "id": "d",
+            "label": "Selector de tipo."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Selector descendente.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-30",
+        "section": "test-oficial",
+        "prompt": "En una hoja de estilo CSS3 el selector div + h1 es se aplicará a todos los elementos:",
+        "options": [
+          {
+            "id": "a",
+            "label": "<h1> situados dentro de elementos <div>."
+          },
+          {
+            "id": "b",
+            "label": "<h1> situados justo después de un elemento <div>."
+          },
+          {
+            "id": "c",
+            "label": "<div> y todos los elementos <h1>."
+          },
+          {
+            "id": "d",
+            "label": "<h1> cuyo padre directo sea un elemento <div>."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «<h1> situados justo después de un elemento <div>.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-31",
+        "section": "test-oficial",
+        "prompt": "En una hoja de estilo CSS3 el selector div > h1 es se aplicará a todos los elementos:",
+        "options": [
+          {
+            "id": "a",
+            "label": "<h1> situados dentro de elementos <div>."
+          },
+          {
+            "id": "b",
+            "label": "<h1> situados justo después de un elemento <div>."
+          },
+          {
+            "id": "c",
+            "label": "<div> y todos los elementos <h1>."
+          },
+          {
+            "id": "d",
+            "label": "<h1> cuyo padre directo sea un elemento <div>."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «<h1> cuyo padre directo sea un elemento <div>.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-32",
+        "section": "test-oficial",
+        "prompt": "En una hoja de estilo CSS3 un selector del tipo selector1 > selector2 es un:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Selector de hermanos general."
+          },
+          {
+            "id": "b",
+            "label": "Selector de hijos."
+          },
+          {
+            "id": "c",
+            "label": "Selector descendente."
+          },
+          {
+            "id": "d",
+            "label": "Selector adyacente."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Selector de hijos.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-33",
+        "section": "test-oficial",
+        "prompt": "En una hoja de estilo CSS3 un selector del tipo selector1 + selector2 es un:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Selector de hermanos general."
+          },
+          {
+            "id": "b",
+            "label": "Selector de hijos."
+          },
+          {
+            "id": "c",
+            "label": "Selector descendente."
+          },
+          {
+            "id": "d",
+            "label": "Selector adyacente."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Selector adyacente.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-34",
+        "section": "test-oficial",
+        "prompt": "En una hoja de estilo CSS3 un selector del tipo selector1 ˜ selector2 es un:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Selector de hermanos general."
+          },
+          {
+            "id": "b",
+            "label": "Selector de hijos."
+          },
+          {
+            "id": "c",
+            "label": "Selector descendente."
+          },
+          {
+            "id": "d",
+            "label": "Selector adyacente."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Selector de hermanos general.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-35",
+        "section": "test-oficial",
+        "prompt": "En una hoja de estilo CSS3 el selector div ˜ h1 es se aplicará a todos los elementos:",
+        "options": [
+          {
+            "id": "a",
+            "label": "<h1> situados dentro de elementos <div>."
+          },
+          {
+            "id": "b",
+            "label": "<h1> situados justo después de un elemento <div>."
+          },
+          {
+            "id": "c",
+            "label": "<h1> hermanos de <div> que se sitúen tras este elemento."
+          },
+          {
+            "id": "d",
+            "label": "<h1> cuyo padre directo sea un elemento <div>."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «<h1> hermanos de <div> que se sitúen tras este elemento.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-36",
+        "section": "test-oficial",
+        "prompt": "En una hoja de estilo CSS3 si tenemos el selector p[class$=especial] {color:red;} se aplicará a todos los elementos:",
+        "options": [
+          {
+            "id": "a",
+            "label": "<p> que tenga el atributo class cuyo valor acaba en especial."
+          },
+          {
+            "id": "b",
+            "label": "<p> que tenga el atributo class cuyo valor comienza por especial."
+          },
+          {
+            "id": "c",
+            "label": "<p> que tenga el atributo class cuyo valor contiene especial."
+          },
+          {
+            "id": "d",
+            "label": "<p> que tenga el atributo class cuyo valor es una serie de palabras separadas por guiones que comienza con especial."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «<p> que tenga el atributo class cuyo valor acaba en especial.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-37",
+        "section": "test-oficial",
+        "prompt": "En una hoja de estilo CSS3 :required es:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Un pseudoelemento."
+          },
+          {
+            "id": "b",
+            "label": "Una pseudoclase."
+          },
+          {
+            "id": "c",
+            "label": "Un pseudoestado."
+          },
+          {
+            "id": "d",
+            "label": "Un pseudoselector."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Una pseudoclase.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-38",
+        "section": "test-oficial",
+        "prompt": "En una hoja de estilo CSS3 ::selection es:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Un pseudoelemento."
+          },
+          {
+            "id": "b",
+            "label": "Una pseudoclase."
+          },
+          {
+            "id": "c",
+            "label": "Un pseudoestado."
+          },
+          {
+            "id": "d",
+            "label": "Un pseudoselector."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Un pseudoelemento.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-39",
+        "section": "test-oficial",
+        "prompt": "Para elemento <h1> señale cuál es la respuesta correcta en base a las siguientes opciones de estilos CSS que aplican a dicho elemento:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Según la opción 1, el encabezado aparecerá en azul y según la opción 2 en azul."
+          },
+          {
+            "id": "b",
+            "label": "Según la opción 1, el encabezado aparecerá en rojo y según la opción 2 en rojo."
+          },
+          {
+            "id": "c",
+            "label": "Según la opción 1, el encabezado aparecerá en rojo y según la opción 2 en azul."
+          },
+          {
+            "id": "d",
+            "label": "Según la opción 1, el encabezado aparecerá en azul y según la opción 2 en rojo."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Según la opción 1, el encabezado aparecerá en rojo y según la opción 2 en azul.».",
+        "code": " Opción 1\n En las hojas de estilo de autor se ha definido h1{color: red;}\n En las hojas de estilo de usuario usuario se ha definido h1{color:blue;}\n\nOpción 2\nEn las hojas de estilo de autor se ha definido h1{color: red;}\nEn las hojas de estilo de usuario usuario se ha definido h1{color:blue !important;}",
+        "codeLanguage": "CSS"
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-40",
+        "section": "test-oficial",
+        "prompt": "Indique el orden de precedencia de las hojas de estilo CSS:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Hojas de estilo de navegador, hojas de estilo de usuario y hojas de estilo de autor."
+          },
+          {
+            "id": "b",
+            "label": "Hojas de estilo de autor, hojas de estilo de usuario y hojas de estilo de navegador."
+          },
+          {
+            "id": "c",
+            "label": "Hojas de estilo de usuario, hojas de estilo de autor y hojas de estilo de navegador."
+          },
+          {
+            "id": "d",
+            "label": "Hojas de estilo de autor, hojas de estilo de navegador y hojas de estilo de usuario."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Hojas de estilo de autor, hojas de estilo de usuario y hojas de estilo de navegador.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-41",
+        "section": "test-oficial",
+        "prompt": "En el modelo de cajas de CSS3, si se desea establecer un margen derecho de 10px y un relleno izquierdo de 5px:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Se establecerá la propiedad margin-right: 10px y padding-left: 5px."
+          },
+          {
+            "id": "b",
+            "label": "Se establecerá la propiedad padding-right: 10px y margin-left: 5px."
+          },
+          {
+            "id": "c",
+            "label": "Se establecerá la propiedad margin-left: 10px y padding-right: 5px."
+          },
+          {
+            "id": "d",
+            "label": "Se establecerá la propiedad padding-left: 10px y margin-right: 5px."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Se establecerá la propiedad margin-right: 10px y padding-left: 5px.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-42",
+        "section": "test-oficial",
+        "prompt": "¿Qué posicionamiento de un elemento en CSS3 se utiliza por defecto?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Relative."
+          },
+          {
+            "id": "b",
+            "label": "Fixed."
+          },
+          {
+            "id": "c",
+            "label": "Static."
+          },
+          {
+            "id": "d",
+            "label": "Absolute."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Static.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-43",
+        "section": "test-oficial",
+        "prompt": "En relación con el posicionamiento de un elemento en CSS3 indique la respuesta correcta:",
+        "options": [
+          {
+            "id": "a",
+            "label": "El posicionamiento flotante permite el desplazamiento de una caja, mediante los valores top y bottom."
+          },
+          {
+            "id": "b",
+            "label": "El modelo flexbox permite que un comportamiento predecible de las cajas, ajustándose al tamaño concreto de la pantalla."
+          },
+          {
+            "id": "c",
+            "label": "Para utilizar el modelo flexbox en un elemento hacemos uso de la propiedad flex:display."
+          },
+          {
+            "id": "d",
+            "label": "El desplazamiento con un posicionamiento relativo se controla solo con las propiedades left y right."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «El modelo flexbox permite que un comportamiento predecible de las cajas, ajustándose al tamaño concreto de la pantalla.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-44",
+        "section": "test-oficial",
+        "prompt": "¿Qué valor corresponde a la propiedad list-style-type para que una lista muestre el orden i, ii, iii…?",
+        "options": [
+          {
+            "id": "a",
+            "label": "lower-roman."
+          },
+          {
+            "id": "b",
+            "label": "lower-greek."
+          },
+          {
+            "id": "c",
+            "label": "lower-latin."
+          },
+          {
+            "id": "d",
+            "label": "upper-latin."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «lower-roman.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-45",
+        "section": "test-oficial",
+        "prompt": "¿Qué valor corresponde a la propiedad list-style-type para que una lista muestre el orden a, b, c…?",
+        "options": [
+          {
+            "id": "a",
+            "label": "upper-alpha."
+          },
+          {
+            "id": "b",
+            "label": "lower-greek."
+          },
+          {
+            "id": "c",
+            "label": "lower-latin."
+          },
+          {
+            "id": "d",
+            "label": "upper-latin."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «lower-latin.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-46",
+        "section": "test-oficial",
+        "prompt": "¿Qué valor corresponde a la propiedad list-style-type para que una lista muestre el orden A, B, C…?",
+        "options": [
+          {
+            "id": "a",
+            "label": "upper-armenian."
+          },
+          {
+            "id": "b",
+            "label": "lower-greek."
+          },
+          {
+            "id": "c",
+            "label": "lower-latin."
+          },
+          {
+            "id": "d",
+            "label": "upper-latin."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «upper-latin.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-47",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de los siguientes es un preprocesador CSS?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Tailwind."
+          },
+          {
+            "id": "b",
+            "label": "Foundation."
+          },
+          {
+            "id": "c",
+            "label": "LESS."
+          },
+          {
+            "id": "d",
+            "label": "MiniCSS."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «LESS.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-48",
+        "section": "test-oficial",
+        "prompt": "En PHP, dado el array $colores=array(\"negro\", \"verde\", \"azul\"), ¿qué sentencia permite añadir un elemento al principio del array?",
+        "options": [
+          {
+            "id": "a",
+            "label": "$array_unshift($colores, \"amarillo\");"
+          },
+          {
+            "id": "b",
+            "label": "$array_push($colores, \"amarillo\");"
+          },
+          {
+            "id": "c",
+            "label": "$array_shift($colores, \"amarillo\");"
+          },
+          {
+            "id": "d",
+            "label": "$array_pop($colores, \"amarillo\");"
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «$array_unshift($colores, \"amarillo\");»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-49",
+        "section": "test-oficial",
+        "prompt": "En PHP, dado el array $colores=array(\"negro\", \"verde\", \"azul\"), ¿qué sentencia permite eliminar un elemento del principio del array?",
+        "options": [
+          {
+            "id": "a",
+            "label": "$array_unshift($colores, \"amarillo\");"
+          },
+          {
+            "id": "b",
+            "label": "$array_push($colores, \"amarillo\");"
+          },
+          {
+            "id": "c",
+            "label": "$array_shift($colores, \"amarillo\");"
+          },
+          {
+            "id": "d",
+            "label": "$array_pop($colores, \"amarillo\");"
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «$array_shift($colores, \"amarillo\");»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-50",
+        "section": "test-oficial",
+        "prompt": "En PHP, dado el array $colores=array(\"negro\", \"verde\", \"azul\"), ¿qué sentencia permite eliminar un elemento al final del array?",
+        "options": [
+          {
+            "id": "a",
+            "label": "$array_unshift($colores, \"amarillo\");"
+          },
+          {
+            "id": "b",
+            "label": "$array_push($colores, \"amarillo\");"
+          },
+          {
+            "id": "c",
+            "label": "$array_shift($colores, \"amarillo\");"
+          },
+          {
+            "id": "d",
+            "label": "$array_pop($colores, \"amarillo\");"
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «$array_pop($colores, \"amarillo\");»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-51",
+        "section": "test-oficial",
+        "prompt": "En PHP, indique qué realiza el siguiente código",
+        "options": [
+          {
+            "id": "a",
+            "label": "Elimina los espacios en blanco a izquierda y derecha de $pass y obtiene su longitud. Compara esa longitud con una longitud mínima. Si es menor, muestra por pantalla \"Longitud insuficiente\", en otro caso obtiene un resumen de la cadena $pass previamente reordenada de forma aleatoria y lo muestra por pantalla."
+          },
+          {
+            "id": "b",
+            "label": "Elimina los espacios en blanco a izquierda de $pass y obtiene su longitud. Compara esa longitud con una longitud mínima. Si es menor, muestra por pantalla \"Longitud insuficiente\", en otro caso obtiene un resumen de la cadena $pass previamente reordenada de forma aleatoria y lo muestra por pantalla."
+          },
+          {
+            "id": "c",
+            "label": "Elimina los espacios en blanco a derecha de $pass y obtiene su longitud. Compara esa longitud con una longitud mínima. Si es menor, muestra por pantalla \"Longitud insuficiente\", en otro caso obtiene un resumen de la cadena $pass previamente reordenada de forma aleatoria y lo muestra por pantalla."
+          },
+          {
+            "id": "d",
+            "label": "Elimina los espacios en blanco a izquierda y derecha de $pass y obtiene su longitud. Compara esa longitud con una longitud mínima. Si es menor, muestra por pantalla \"Longitud insuficiente\", en otro caso reordena aleatoriamente la cadena $pass y lo muestra por pantalla."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Elimina los espacios en blanco a izquierda y derecha de $pass y obtiene su longitud. Compara esa longitud con una longitud mínima. Si es menor, muestra por pantalla \"Longitud insuficiente\", en otro caso obtiene un resumen de la cadena $pass previamente reordenada de forma aleatoria y lo muestra por pantalla.».",
+        "code": "<?php\n$longitud= strlen(trim($pass));\nif($longitud < $longitud_minima)\n   echo \"Longitud insuficiente\";\nelse\n   echo sha1(str_shuffle($pass));\n?>",
+        "codeLanguage": "PHP"
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-52",
+        "section": "test-oficial",
+        "prompt": "En PHP, para eliminar una variable denominada $var:",
+        "options": [
+          {
+            "id": "a",
+            "label": "delete($var);"
+          },
+          {
+            "id": "b",
+            "label": "unset($var);"
+          },
+          {
+            "id": "c",
+            "label": "erase($var);"
+          },
+          {
+            "id": "d",
+            "label": "del($var);"
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «unset($var);»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-53",
+        "section": "test-oficial",
+        "prompt": "En PHP, queremos definir la función flecha cuadrado. Indique la sentencia correcta:",
+        "options": [
+          {
+            "id": "a",
+            "label": "$resultado = fn($x) => $x**2;"
+          },
+          {
+            "id": "b",
+            "label": "$resultado = fn() => $x * $x;"
+          },
+          {
+            "id": "c",
+            "label": "$resultado = fn() = $x * $x;"
+          },
+          {
+            "id": "d",
+            "label": "$resultado = fn($x) = $x**2;"
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «$resultado = fn($x) => $x**2;»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-54",
+        "section": "test-oficial",
+        "prompt": "En PHP, indique la salida del siguiente código",
+        "options": [
+          {
+            "id": "a",
+            "label": "HOLA!!"
+          },
+          {
+            "id": "b",
+            "label": "hola!!"
+          },
+          {
+            "id": "c",
+            "label": "hola"
+          },
+          {
+            "id": "d",
+            "label": "HOLA"
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «hola».",
+        "code": "<?php\nfunction hola(&$arg = \"HOLA\") {\n   $arg .= \"!!\";\n}\n$arg = \"hola\";\nhola($argv);\necho $arg;\n?>",
+        "codeLanguage": "PHP"
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-55",
+        "section": "test-oficial",
+        "prompt": "En PHP, para imprimir por pantalla los valores de un array denominado $colores:",
+        "options": [
+          {
+            "id": "a",
+            "label": "echo $colores;"
+          },
+          {
+            "id": "b",
+            "label": "print_r($colores);"
+          },
+          {
+            "id": "c",
+            "label": "print($colores);"
+          },
+          {
+            "id": "d",
+            "label": "printf($colores);"
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «print_r($colores);»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-56",
+        "section": "test-oficial",
+        "prompt": "En PHP, indique cuál de las siguientes sentencias no añade un elemento a un array $colores:",
+        "options": [
+          {
+            "id": "a",
+            "label": "$colores[\"X\"] = \"verde\";"
+          },
+          {
+            "id": "b",
+            "label": "$array_unshift($colores, \"verde\");"
+          },
+          {
+            "id": "c",
+            "label": "$array_pop($colores, \"verde\");"
+          },
+          {
+            "id": "d",
+            "label": "$array_push($colores, \"verde\");"
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «$array_pop($colores, \"verde\");»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-57",
+        "section": "test-oficial",
+        "prompt": "En PHP, indique la sentencia que incluye y evalúa el archivo fichero, salvo que el fichero haya sido previamente incluido:",
+        "options": [
+          {
+            "id": "a",
+            "label": "include($fichero);"
+          },
+          {
+            "id": "b",
+            "label": "include_once($fichero);"
+          },
+          {
+            "id": "c",
+            "label": "require($fichero);"
+          },
+          {
+            "id": "d",
+            "label": "require_once($fichero);"
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «include_once($fichero);»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-58",
+        "section": "test-oficial",
+        "prompt": "En PHP, ¿cuál de las siguientes NO es una variable predefinida?",
+        "options": [
+          {
+            "id": "a",
+            "label": "$GLOBALS"
+          },
+          {
+            "id": "b",
+            "label": "$_REQUEST"
+          },
+          {
+            "id": "c",
+            "label": "$_POST"
+          },
+          {
+            "id": "d",
+            "label": "$_RESPONSE"
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «$_RESPONSE»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-59",
+        "section": "test-oficial",
+        "prompt": "En PHP, ¿qué operador se utiliza para el control de errores?",
+        "options": [
+          {
+            "id": "a",
+            "label": "!!"
+          },
+          {
+            "id": "b",
+            "label": "::"
+          },
+          {
+            "id": "c",
+            "label": "!^"
+          },
+          {
+            "id": "d",
+            "label": "@"
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «@»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-60",
+        "section": "test-oficial",
+        "prompt": "En PHP, ¿cuál es la salida que genera el siguiente código?",
+        "options": [
+          {
+            "id": "a",
+            "label": "01234"
+          },
+          {
+            "id": "b",
+            "label": "00000"
+          },
+          {
+            "id": "c",
+            "label": "0 1 2 3 4"
+          },
+          {
+            "id": "d",
+            "label": "0 0 0 0 0"
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «01234».",
+        "code": "<?php\nfunction muestra() {\n   static $contador = 0;\n   echo $contador++;\n}\nfor($i=0; $i<5; $i++) {\n   muestra();\n}\n?>",
+        "codeLanguage": "PHP"
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-61",
+        "section": "test-oficial",
+        "prompt": "En PHP, ¿qué operador se utiliza para el control de errores?",
+        "options": [
+          {
+            "id": "a",
+            "label": "!!"
+          },
+          {
+            "id": "b",
+            "label": "::"
+          },
+          {
+            "id": "c",
+            "label": "!^"
+          },
+          {
+            "id": "d",
+            "label": "@"
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «@»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-62",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de los siguientes NO es un framework de desarrollo en PHP?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Zend."
+          },
+          {
+            "id": "b",
+            "label": "CodeIgniter."
+          },
+          {
+            "id": "c",
+            "label": "Django."
+          },
+          {
+            "id": "d",
+            "label": "Symfony."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Django.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-63",
+        "section": "test-oficial",
+        "prompt": "Indique la salida tras la ejecución del siguiente código en Python:",
+        "options": [
+          {
+            "id": "a",
+            "label": "¡¡¡Hola!!!"
+          },
+          {
+            "id": "b",
+            "label": "¡¡¡Hola"
+          },
+          {
+            "id": "c",
+            "label": "¡¡¡-Hola!!!"
+          },
+          {
+            "id": "d",
+            "label": "¡¡¡-Hola-!!!"
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «¡¡¡-Hola!!!».",
+        "code": "print('¡¡¡', 'Hola', sep='-', end='!!!')",
+        "codeLanguage": "Python"
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-64",
+        "section": "test-oficial",
+        "prompt": "¿Qué operador de Python se utiliza para la división entera?",
+        "options": [
+          {
+            "id": "a",
+            "label": "/"
+          },
+          {
+            "id": "b",
+            "label": "//"
+          },
+          {
+            "id": "c",
+            "label": "%"
+          },
+          {
+            "id": "d",
+            "label": "%%"
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «//»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-65",
+        "section": "test-oficial",
+        "prompt": "Indique la respuesta INCORRECTA sobre Python:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Las tuplas son secuencias ordenadas de objetos del mismo tipo."
+          },
+          {
+            "id": "b",
+            "label": "Las tuplas son inmutables."
+          },
+          {
+            "id": "c",
+            "label": "Se representan mediante paréntesis y los elementos se separan por comas."
+          },
+          {
+            "id": "d",
+            "label": "Las tuplas son de tipo tuple."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Las tuplas son secuencias ordenadas de objetos del mismo tipo.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-66",
+        "section": "test-oficial",
+        "prompt": "En Python, ¿qué salida produce el siguiente código?",
+        "options": [
+          {
+            "id": "a",
+            "label": "ejercicio"
+          },
+          {
+            "id": "b",
+            "label": "Ejercicio"
+          },
+          {
+            "id": "c",
+            "label": "EJERCICIO"
+          },
+          {
+            "id": "d",
+            "label": "EJercicio"
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Ejercicio».",
+        "code": "'ejercicio'.title()",
+        "codeLanguage": "Python"
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-67",
+        "section": "test-oficial",
+        "prompt": "En Python, ¿qué salida produce el siguiente código?",
+        "options": [
+          {
+            "id": "a",
+            "label": "c"
+          },
+          {
+            "id": "b",
+            "label": "d"
+          },
+          {
+            "id": "c",
+            "label": "l"
+          },
+          {
+            "id": "d",
+            "label": "f"
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «f».",
+        "code": "a = list(\"confidencial\")\nprint(a[-9])",
+        "codeLanguage": "Python"
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-68",
+        "section": "test-oficial",
+        "prompt": "En Python, ¿qué salida produce el siguiente código?",
+        "options": [
+          {
+            "id": "a",
+            "label": "con"
+          },
+          {
+            "id": "b",
+            "label": "fid"
+          },
+          {
+            "id": "c",
+            "label": "den"
+          },
+          {
+            "id": "d",
+            "label": "ial"
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «con».",
+        "code": "a = list(\"confidencial\")\nprint(a[:-9])",
+        "codeLanguage": "Python"
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-69",
+        "section": "test-oficial",
+        "prompt": "En Python, ¿qué función devuelve la longitud de una tupla t?",
+        "options": [
+          {
+            "id": "a",
+            "label": "lenght(t)"
+          },
+          {
+            "id": "b",
+            "label": "long(t)"
+          },
+          {
+            "id": "c",
+            "label": "len(t)"
+          },
+          {
+            "id": "d",
+            "label": "leng(t)"
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «len(t)»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-70",
+        "section": "test-oficial",
+        "prompt": "En Python, ¿qué respuesta NO es correcta en relación con los diccionarios?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Son objetos inmutables."
+          },
+          {
+            "id": "b",
+            "label": "Se representan con llaves, los pares separados por comas y cada par contiene una clave y un objeto asociado separado por dos puntos."
+          },
+          {
+            "id": "c",
+            "label": "Es una colección de pares."
+          },
+          {
+            "id": "d",
+            "label": "Las claves han de ser únicas."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Son objetos inmutables.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-71",
+        "section": "test-oficial",
+        "prompt": "En Python, ¿qué sentencia para crear un diccionario es correcta?",
+        "options": [
+          {
+            "id": "a",
+            "label": "a = {'clave1': 1, 'clave2': 2, 'clave3': 'valor3'}"
+          },
+          {
+            "id": "b",
+            "label": "a = {'clave1': 1, 'clave2': 2, 'clave3': valor3}"
+          },
+          {
+            "id": "c",
+            "label": "a = {clave1: 1, clave2: 2, clave3: valor3}"
+          },
+          {
+            "id": "d",
+            "label": "a = {'clave1': 1; 'clave2': 2; 'clave3': 'valor3'}"
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «a = {'clave1': 1, 'clave2': 2, 'clave3': 'valor3'}»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-72",
+        "section": "test-oficial",
+        "prompt": "En Python, ¿qué sentencia para crear una función es correcta?",
+        "options": [
+          {
+            "id": "a",
+            "label": "def area_cuadrado(lado):\n    return lado**2"
+          },
+          {
+            "id": "b",
+            "label": "def area_cuadrado(lado)\n    return lado**2"
+          },
+          {
+            "id": "c",
+            "label": "function area_cuadrado(lado):\n    return lado**2"
+          },
+          {
+            "id": "d",
+            "label": "function area_cuadrado(lado)\n    return lado**2"
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «def area_cuadrado(lado):\n    return lado**2»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-73",
+        "section": "test-oficial",
+        "prompt": "En Python, ¿qué respuesta NO es correcta?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Los módulos predefinidos no necesitan importación explícita."
+          },
+          {
+            "id": "b",
+            "label": "Los módulos no están relacionados con el concepto de reutilización."
+          },
+          {
+            "id": "c",
+            "label": "Los módulos pueden contener funciones y variables."
+          },
+          {
+            "id": "d",
+            "label": "Los módulos pueden ser importados de forma completa o parcial."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Los módulos no están relacionados con el concepto de reutilización.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-74",
+        "section": "test-oficial",
+        "prompt": "ECMAScript 2016 se corresponde con la versión:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Quinta."
+          },
+          {
+            "id": "b",
+            "label": "Sexta."
+          },
+          {
+            "id": "c",
+            "label": "Séptima."
+          },
+          {
+            "id": "d",
+            "label": "Octava."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Séptima.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-75",
+        "section": "test-oficial",
+        "prompt": "¿Qué versión de ECMAScript incorpora la iteración asincrónica?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Sexta."
+          },
+          {
+            "id": "b",
+            "label": "Séptima."
+          },
+          {
+            "id": "c",
+            "label": "Octava."
+          },
+          {
+            "id": "d",
+            "label": "Novena."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Novena.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-76",
+        "section": "test-oficial",
+        "prompt": "¿Qué respuesta NO es correcta respecto a JavaScript?",
+        "options": [
+          {
+            "id": "a",
+            "label": "var declara una variable global."
+          },
+          {
+            "id": "b",
+            "label": "let permite declarar una variable local o global."
+          },
+          {
+            "id": "c",
+            "label": "const declara una constante."
+          },
+          {
+            "id": "d",
+            "label": "Los nombres de las variables solo pueden estar formados por números, letras, $ y _"
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «let permite declarar una variable local o global.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-77",
+        "section": "test-oficial",
+        "prompt": "¿Qué tipo de dato en JavaScript admite un valor único e inmutable denominado átomo?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Undefined."
+          },
+          {
+            "id": "b",
+            "label": "Null."
+          },
+          {
+            "id": "c",
+            "label": "Object."
+          },
+          {
+            "id": "d",
+            "label": "Symbol."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Symbol.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-78",
+        "section": "test-oficial",
+        "prompt": "¿Qué finalidad tiene la operación slice() sobre un array en JavaScript?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Crea un array."
+          },
+          {
+            "id": "b",
+            "label": "Convierte un array en una cadena de caracteres."
+          },
+          {
+            "id": "c",
+            "label": "Elimina el último elemento del array."
+          },
+          {
+            "id": "d",
+            "label": "Copia un array."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Copia un array.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-79",
+        "section": "test-oficial",
+        "prompt": "¿Qué evento se dispara cuando se selecciona un ítem de una lista desplegable en JavaScript?",
+        "options": [
+          {
+            "id": "a",
+            "label": "onselect."
+          },
+          {
+            "id": "b",
+            "label": "onchange."
+          },
+          {
+            "id": "c",
+            "label": "onfocus."
+          },
+          {
+            "id": "d",
+            "label": "onblur."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «onchange.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-80",
+        "section": "test-oficial",
+        "prompt": "¿Cómo se denomina el objeto principal relacionado con AJAX?",
+        "options": [
+          {
+            "id": "a",
+            "label": "HttpRequest."
+          },
+          {
+            "id": "b",
+            "label": "XMLHttpRequest."
+          },
+          {
+            "id": "c",
+            "label": "AJAXHttpRequest."
+          },
+          {
+            "id": "d",
+            "label": "AJAXRequest."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «XMLHttpRequest.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-81",
+        "section": "test-oficial",
+        "prompt": "El atributo readyState (relacionado con AJAX) puede tomar valores, ¿qué significa que dicho atributo tenga el valor 2?",
+        "options": [
+          {
+            "id": "a",
+            "label": "No se ha iniciado la operación"
+          },
+          {
+            "id": "b",
+            "label": "Se ha enviado la petición, pero el servidor aún no ha contestado."
+          },
+          {
+            "id": "c",
+            "label": "Se han comenzado a recibir datos."
+          },
+          {
+            "id": "d",
+            "label": "Respuesta del servidor recibida completamente."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Se ha enviado la petición, pero el servidor aún no ha contestado.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-82",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de los siguientes NO es un framework JavScript?",
+        "options": [
+          {
+            "id": "a",
+            "label": "jQuery."
+          },
+          {
+            "id": "b",
+            "label": "React."
+          },
+          {
+            "id": "c",
+            "label": "Yii."
+          },
+          {
+            "id": "d",
+            "label": "Node.js."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Yii.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-83",
+        "section": "test-oficial",
+        "prompt": "En Ruby, indique la respuesta INCORRECTA sobre los Símbolos:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Van precedidos de dos puntos."
+          },
+          {
+            "id": "b",
+            "label": "No contienen valores."
+          },
+          {
+            "id": "c",
+            "label": "Son el objeto más básico de Ruby."
+          },
+          {
+            "id": "d",
+            "label": "No son más eficientes que las cadenas."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «No son más eficientes que las cadenas.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-84",
+        "section": "test-oficial",
+        "prompt": "¿Qué clase utiliza Ruby on Rails para la Vista?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Active Record."
+          },
+          {
+            "id": "b",
+            "label": "Action View."
+          },
+          {
+            "id": "c",
+            "label": "Ruby Record."
+          },
+          {
+            "id": "d",
+            "label": "Ruby View."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Action View.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-85",
+        "section": "test-oficial",
+        "prompt": "Seleccione la respuesta correcta sobre las aplicaciones híbridas:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Permite acceder a todas las características hardware del dispositivo."
+          },
+          {
+            "id": "b",
+            "label": "La aplicación desarrollada se visualiza en el navegador."
+          },
+          {
+            "id": "c",
+            "label": "Se desarrollan con el framework Ionic."
+          },
+          {
+            "id": "d",
+            "label": "Las aplicaciones no son distribuidas en las tiendas de aplicaciones."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Se desarrollan con el framework Ionic.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-86",
+        "section": "test-oficial",
+        "prompt": "¿Qué es Capacitor?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Un framework para desarrollo de interfaces de usuario."
+          },
+          {
+            "id": "b",
+            "label": "Un ORM."
+          },
+          {
+            "id": "c",
+            "label": "Un framework que permite acceder a las capacidades de los dispositivos."
+          },
+          {
+            "id": "d",
+            "label": "Un plugin destinado a las notificaciones push."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Un framework que permite acceder a las capacidades de los dispositivos.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-87",
+        "section": "test-oficial",
+        "prompt": "¿Qué extensión corresponde con un archivo de un paquete del sistema operativo Android?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Lib."
+          },
+          {
+            "id": "b",
+            "label": "Apk."
+          },
+          {
+            "id": "c",
+            "label": "Arm."
+          },
+          {
+            "id": "d",
+            "label": "App."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Arm.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-88",
+        "section": "test-oficial",
+        "prompt": "Dado el siguiente código PHP, ¿cuál es el error de sintaxis?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Falta un punto y coma después del echo."
+          },
+          {
+            "id": "b",
+            "label": "Falta una comilla doble para cerrar la cadena en la asignación de Juan."
+          },
+          {
+            "id": "c",
+            "label": "El operador de concatenación (.) está mal utilizado."
+          },
+          {
+            "id": "d",
+            "label": "No existe ningún error de sintaxis."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Falta una comilla doble para cerrar la cadena en la asignación de Juan.».",
+        "code": "<?php\n$nombre=\"Juan;\necho \"Hola, \" . $nombre;\n?>",
+        "codeLanguage": "PHP"
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-89",
+        "section": "test-oficial",
+        "prompt": "¿Cuál es una diferencia clave entre JSON y XML como formatos de intercambio de datos en Internet?",
+        "options": [
+          {
+            "id": "a",
+            "label": "JSON no admite estructuras jerárquicas de datos, mientras que XML sí las permite."
+          },
+          {
+            "id": "b",
+            "label": "JSON requiere etiquetas de apertura y cierre para definir estructuras, mientras que XML no las necesita."
+          },
+          {
+            "id": "c",
+            "label": "JSON es más legible y ligero que XML, pero XML admite atributos y una mayor capacidad de descripción de datos."
+          },
+          {
+            "id": "d",
+            "label": "No existe diferencia entre ambos formatos de intercambio de datos."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «JSON es más legible y ligero que XML, pero XML admite atributos y una mayor capacidad de descripción de datos.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-90",
+        "section": "test-oficial",
+        "prompt": "¿Qué lenguaje de programación es más común para desarrollar aplicaciones Android nativas?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Kotlin."
+          },
+          {
+            "id": "b",
+            "label": "Swift."
+          },
+          {
+            "id": "c",
+            "label": "JavaScript."
+          },
+          {
+            "id": "d",
+            "label": "C."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Kotlin.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-91",
+        "section": "test-oficial",
+        "prompt": "Para diseñar el estilo de los campos de entrada obligatorios del formulario de solicitud se va a hacer uso del siguiente selector CSS: “::first-letter”. ¿Cuál es su especificidad?",
+        "options": [
+          {
+            "id": "a",
+            "label": "0-1-0."
+          },
+          {
+            "id": "b",
+            "label": "0-0-1."
+          },
+          {
+            "id": "c",
+            "label": "1-0-1."
+          },
+          {
+            "id": "d",
+            "label": "1-0-0."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «0-0-1.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-92",
+        "section": "test-oficial",
+        "prompt": "¿Cuál es la función principal de XSLT?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Transformar documentos XML en otros formatos."
+          },
+          {
+            "id": "b",
+            "label": "Definir el tipo de datos de los elementos."
+          },
+          {
+            "id": "c",
+            "label": "Validar la estructura de un documento XML."
+          },
+          {
+            "id": "d",
+            "label": "Especificar el contenido en formato estructurado."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Transformar documentos XML en otros formatos.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-93",
+        "section": "test-oficial",
+        "prompt": "En relación a los DTD y XML Schemas, ¿cuál es la respuesta correcta?",
+        "options": [
+          {
+            "id": "a",
+            "label": "XML Schema tiene sintaxis propia."
+          },
+          {
+            "id": "b",
+            "label": "DTD permite definir nuevos tipos de datos."
+          },
+          {
+            "id": "c",
+            "label": "DTD es extensible."
+          },
+          {
+            "id": "d",
+            "label": "XML Schema es fuertemente tipado."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «XML Schema es fuertemente tipado.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-94",
+        "section": "test-oficial",
+        "prompt": "El aprendizaje profundo (deep learning) es una rama del aprendizaje automático que modela a alto nivel el mundo real mediante redes neuronales, aprendiendo de manera continua e iterativa de los resultados obtenidos en la aplicación de modelos de aprendizaje automático sin la necesidad de intervención humana. ¿Cuál de las siguientes NO es una biblioteca usada para operar con redes neuronales?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Keras."
+          },
+          {
+            "id": "b",
+            "label": "AutomaticDL."
+          },
+          {
+            "id": "c",
+            "label": "TensorFlow."
+          },
+          {
+            "id": "d",
+            "label": "PyTorch."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «AutomaticDL.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-95",
+        "section": "test-oficial",
+        "prompt": "Si un XML cumple con la sintaxis pero no tiene ningún XML Schema se dice que:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Está bien formado."
+          },
+          {
+            "id": "b",
+            "label": "Está bien formado y es válido."
+          },
+          {
+            "id": "c",
+            "label": "No está bien formado."
+          },
+          {
+            "id": "d",
+            "label": "No está bien formado pero es válido."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Está bien formado.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-96",
+        "section": "test-oficial",
+        "prompt": "¿Qué evento de HTML utilizaría para producir un efecto cuando el puntero del ratón sale de la superficie de un elemento?",
+        "options": [
+          {
+            "id": "a",
+            "label": "onclick."
+          },
+          {
+            "id": "b",
+            "label": "onmouseover."
+          },
+          {
+            "id": "c",
+            "label": "onmousedown."
+          },
+          {
+            "id": "d",
+            "label": "onmouseout."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «onmouseout.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-97",
+        "section": "test-oficial",
+        "prompt": "AJAX es una tecnología de desarrollo web que se caracteriza por la siguiente afirmación:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Es un metalenguaje extensible de etiquetas desarrollado por el World Wide Web Consortium al igual que HTML."
+          },
+          {
+            "id": "b",
+            "label": "Es una aplicación de creación y manipulación de gráficos vectoriales con posibilidades de manejo de código mediante un lenguaje de scripting."
+          },
+          {
+            "id": "c",
+            "label": "Es un lenguaje de scripting basado en objetos no tipado y ligero, utilizado para acceder a objetos en aplicaciones."
+          },
+          {
+            "id": "d",
+            "label": "Es una técnica de desarrollo web creada con el fin de implementar aplicaciones interactivas que se ejecutan en el navegador de los usuarios y mantienen comunicación asíncrona con el servidor en segundo plano."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Es una técnica de desarrollo web creada con el fin de implementar aplicaciones interactivas que se ejecutan en el navegador de los usuarios y mantienen comunicación asíncrona con el servidor en segundo plano.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-98",
+        "section": "test-oficial",
+        "prompt": "Un preprocesador de CSS compila todo el código fuente en un archivo CSS plano. ¿Cuál de las siguientes opciones se corresponde con preprocesadores CSS?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Stylesheet, flex y grid."
+          },
+          {
+            "id": "b",
+            "label": "Padding, margin y display."
+          },
+          {
+            "id": "c",
+            "label": "CSS-Edit, inline y block."
+          },
+          {
+            "id": "d",
+            "label": "Sass, Less y Stylus."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Sass, Less y Stylus.»."
+      },
+      {
+        "id": "b3t8-test-oficial-aplicaciones-web-99",
+        "section": "test-oficial",
+        "prompt": "¿Cuál es el motor de renderizado del navegador web Safari?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Webkit."
+          },
+          {
+            "id": "b",
+            "label": "Blink."
+          },
+          {
+            "id": "c",
+            "label": "Gecko."
+          },
+          {
+            "id": "d",
+            "label": "Trident."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Webkit.»."
+      }
+    ]
+  },
+  {
+    "code": "B3T9",
+    "slug": "b3t9-test-oficial-accesibilidad",
+    "title": "Test oficial Accesibilidad",
+    "description": "Versión interactiva del test oficial del profesor con soluciones incorporadas.",
+    "focusSections": [
+      "test-oficial"
+    ],
+    "sourceFilename": "Bloque 3/Tema 9/B3T9Test Accesibilidad.pdf",
+    "assetPath": "/test-oficial/B3T9/b3t9-test-oficial-accesibilidad.pdf",
+    "questions": [
+      {
+        "id": "b3t9-test-oficial-accesibilidad-1",
+        "section": "test-oficial",
+        "prompt": "¿Qué pauta definida por el WAI NO es de accesibilidad?",
+        "options": [
+          {
+            "id": "a",
+            "label": "ATAG."
+          },
+          {
+            "id": "b",
+            "label": "UAAG."
+          },
+          {
+            "id": "c",
+            "label": "WCAG."
+          },
+          {
+            "id": "d",
+            "label": "ACAG."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «ACAG.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-2",
+        "section": "test-oficial",
+        "prompt": "¿Cuántas pautas se definen en WCAG 2.2?",
+        "options": [
+          {
+            "id": "a",
+            "label": "11."
+          },
+          {
+            "id": "b",
+            "label": "12."
+          },
+          {
+            "id": "c",
+            "label": "13."
+          },
+          {
+            "id": "d",
+            "label": "14."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «13.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-3",
+        "section": "test-oficial",
+        "prompt": "¿A quién NO se dirige principalmente WCAG 2.2?",
+        "options": [
+          {
+            "id": "a",
+            "label": "A usuarios de aplicaciones."
+          },
+          {
+            "id": "b",
+            "label": "A desarrolladores de contenidos web."
+          },
+          {
+            "id": "c",
+            "label": "A desarrolladores de herramientas para la evaluación de la accesibilidad web."
+          },
+          {
+            "id": "d",
+            "label": "A desarrolladores de navegadores."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «A usuarios de aplicaciones.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-4",
+        "section": "test-oficial",
+        "prompt": "¿Qué principio de WCAG 2.2 se corresponde \"la información y los componentes de la interfaz de usuario deben ser mostrados a los usuarios en formas que ellos puedan entender?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Perceptible."
+          },
+          {
+            "id": "b",
+            "label": "Operable."
+          },
+          {
+            "id": "c",
+            "label": "Comprensible."
+          },
+          {
+            "id": "d",
+            "label": "Robusto."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Perceptible.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-5",
+        "section": "test-oficial",
+        "prompt": "El criterio de conformidad \"Orientación\" se encuadra en la pauta de WCAG 2.2:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Distinguible."
+          },
+          {
+            "id": "b",
+            "label": "Operable."
+          },
+          {
+            "id": "c",
+            "label": "Adaptable."
+          },
+          {
+            "id": "d",
+            "label": "Visible."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Adaptable.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-6",
+        "section": "test-oficial",
+        "prompt": "En WCAG 2.2, el criterio de conformidad Contraste de contenido no textual de al menos 3:1 en elementos como botones, campos de formulario, gráficos iconos… es de:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Nivel A."
+          },
+          {
+            "id": "b",
+            "label": "Nivel AA."
+          },
+          {
+            "id": "c",
+            "label": "Nivel AAA."
+          },
+          {
+            "id": "d",
+            "label": "Nivel AAAA."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Nivel AA.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-7",
+        "section": "test-oficial",
+        "prompt": "La pauta \"Ataques epilépticos\" de WCAG 2.2 pertenece al principio:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Perceptible."
+          },
+          {
+            "id": "b",
+            "label": "Operable."
+          },
+          {
+            "id": "c",
+            "label": "Comprensible."
+          },
+          {
+            "id": "d",
+            "label": "Robusto."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Operable.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-8",
+        "section": "test-oficial",
+        "prompt": "En WCAG 2.2, el criterio de conformidad \"Tres destellos\" es de:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Nivel A."
+          },
+          {
+            "id": "b",
+            "label": "Nivel AA."
+          },
+          {
+            "id": "c",
+            "label": "Nivel AAA."
+          },
+          {
+            "id": "d",
+            "label": "Nivel AAAA."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Nivel AAA.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-9",
+        "section": "test-oficial",
+        "prompt": "En WCAG 2.2, el criterio de conformidad \"Titulado de páginas\" es de:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Nivel A."
+          },
+          {
+            "id": "b",
+            "label": "Nivel AA."
+          },
+          {
+            "id": "c",
+            "label": "Nivel AAA."
+          },
+          {
+            "id": "d",
+            "label": "Nivel AAAA."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Nivel A.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-10",
+        "section": "test-oficial",
+        "prompt": "En WCAG 2.2, el criterio de conformidad \"Idioma de la página\" es de:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Nivel A."
+          },
+          {
+            "id": "b",
+            "label": "Nivel AA."
+          },
+          {
+            "id": "c",
+            "label": "Nivel AAA."
+          },
+          {
+            "id": "d",
+            "label": "Nivel AAAA."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Nivel A.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-11",
+        "section": "test-oficial",
+        "prompt": "En WCAG 2.2, el criterio de conformidad \"Abreviaturas\" es de:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Nivel A."
+          },
+          {
+            "id": "b",
+            "label": "Nivel AA."
+          },
+          {
+            "id": "c",
+            "label": "Nivel AAA."
+          },
+          {
+            "id": "d",
+            "label": "Nivel AAAA."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Nivel AAA.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-12",
+        "section": "test-oficial",
+        "prompt": "En WCAG 2.2, en relación al Nivel AAA señale la respuesta INCORRECTA:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Son los criterios de menor importancia."
+          },
+          {
+            "id": "b",
+            "label": "Si se cumplen confieren a la página web un buen nivel de accesibilidad."
+          },
+          {
+            "id": "c",
+            "label": "Se deben satisfacer los criterios de Nivel A, Nivel AA y Nivel AAA."
+          },
+          {
+            "id": "d",
+            "label": "Eliminan importantes barreras de acceso."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Eliminan importantes barreras de acceso.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-13",
+        "section": "test-oficial",
+        "prompt": "Señale la respuesta INCORRECTA sobre WAI-ARIA:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Su significado es Aplicaciones de Internet Enriquecidas Accesibles."
+          },
+          {
+            "id": "b",
+            "label": "Permite transmitir comportamientos de la IU a las tecnologías de apoyo."
+          },
+          {
+            "id": "c",
+            "label": "Establece ontologías de roles, estados y propiedades."
+          },
+          {
+            "id": "d",
+            "label": "No pertenece a WAI, es una biblioteca para la Web Semántica."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «No pertenece a WAI, es una biblioteca para la Web Semántica.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-14",
+        "section": "test-oficial",
+        "prompt": "Indique un criterio de conformidad nuevo incluido en el borrador de WCAG 2.2:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Entrada redundante."
+          },
+          {
+            "id": "b",
+            "label": "Tamaño del objetivo."
+          },
+          {
+            "id": "c",
+            "label": "Gestor del puntero."
+          },
+          {
+            "id": "d",
+            "label": "Reajuste."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Entrada redundante.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-15",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de las siguientes NO es una herramienta de evaluación de la accesibilidad?",
+        "options": [
+          {
+            "id": "a",
+            "label": "TAW."
+          },
+          {
+            "id": "b",
+            "label": "HERA."
+          },
+          {
+            "id": "c",
+            "label": "eXaminator."
+          },
+          {
+            "id": "d",
+            "label": "Wave."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «HERA.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-16",
+        "section": "test-oficial",
+        "prompt": "Una herramienta de evaluación de la accesibilidad:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Realiza siempre un chequeo automático de todos los criterios de conformidad."
+          },
+          {
+            "id": "b",
+            "label": "Solo puede comprobar de forma automática una parte de los criterios de conformidad."
+          },
+          {
+            "id": "c",
+            "label": "Es de uso opcional en la Administración General del Estado."
+          },
+          {
+            "id": "d",
+            "label": "Es un servicio de pago en línea."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Solo puede comprobar de forma automática una parte de los criterios de conformidad.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-17",
+        "section": "test-oficial",
+        "prompt": "¿Qué norma española legisla sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Real Decreto 1112/2018."
+          },
+          {
+            "id": "b",
+            "label": "Real Decreto 1112/2019."
+          },
+          {
+            "id": "c",
+            "label": "Real Decreto 1121/2018."
+          },
+          {
+            "id": "d",
+            "label": "Real Decreto 1121/2019."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Real Decreto 1112/2018.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-18",
+        "section": "test-oficial",
+        "prompt": "¿En qué fecha las aplicaciones móviles desarrolladas por las Administraciones Públicas deberán ser accesibles?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Antes de 2021."
+          },
+          {
+            "id": "b",
+            "label": "Antes del 23 de diciembre de 2020."
+          },
+          {
+            "id": "c",
+            "label": "Antes del 23 de junio de 2021."
+          },
+          {
+            "id": "d",
+            "label": "Antes del 23 de septiembre de 2020."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Antes del 23 de junio de 2021.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-19",
+        "section": "test-oficial",
+        "prompt": "En relación con el diseño universal o diseño para todos, ¿qué principio tiene como objetivo que el diseño minimice los riesgos y las consecuencias adversas de acciones involuntarias o accidentales?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Uso flexible."
+          },
+          {
+            "id": "b",
+            "label": "Uso equiparable."
+          },
+          {
+            "id": "c",
+            "label": "Con tolerancia al error."
+          },
+          {
+            "id": "d",
+            "label": "Simple e intuitivo."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Con tolerancia al error.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-20",
+        "section": "test-oficial",
+        "prompt": "¿En qué norma ISO se define la usabilidad como la capacidad de un software de ser comprendido, aprendido, usado y ser atractivo para el usuario, en condiciones específicas de uso?",
+        "options": [
+          {
+            "id": "a",
+            "label": "ISO/IEC 9126."
+          },
+          {
+            "id": "b",
+            "label": "ISO/IEC 9216."
+          },
+          {
+            "id": "c",
+            "label": "ISO/IEC 9241."
+          },
+          {
+            "id": "d",
+            "label": "ISO/IEC 9421."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «ISO/IEC 9126.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-21",
+        "section": "test-oficial",
+        "prompt": "¿Qué norma de AENOR trata sobre accesibilidad hardware?",
+        "options": [
+          {
+            "id": "a",
+            "label": "UNE 139801:2003."
+          },
+          {
+            "id": "b",
+            "label": "UNE 139802:2009."
+          },
+          {
+            "id": "c",
+            "label": "UNE 139803:2012."
+          },
+          {
+            "id": "d",
+            "label": "UNE 139804:2015."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «UNE 139801:2003.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-22",
+        "section": "test-oficial",
+        "prompt": "Respecto a los esquemas de autenticación de usuarios, señale la respuesta correcta:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Un SMS que recibe el usuario es algo que sabe."
+          },
+          {
+            "id": "b",
+            "label": "El reconocimiento ocular es algo que tiene el usuario."
+          },
+          {
+            "id": "c",
+            "label": "Un PIN es algo que posee el usuario."
+          },
+          {
+            "id": "d",
+            "label": "El reconocimiento facial es algo que es del usuario."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «El reconocimiento facial es algo que es del usuario.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-23",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de los siguientes NO es un principio de seguridad en el desarrollo de sistemas?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Mínima funcionalidad."
+          },
+          {
+            "id": "b",
+            "label": "Máximo privilegio."
+          },
+          {
+            "id": "c",
+            "label": "Defensa en profundidad."
+          },
+          {
+            "id": "d",
+            "label": "Resiliencia."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Máximo privilegio.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-24",
+        "section": "test-oficial",
+        "prompt": "Cuando varios procesos acceden al mismo tiempo a un recurso compartido cambiando su estado y obtenido un valor no esperado, es una vulnerabilidad de:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Desbordamiento de buffer."
+          },
+          {
+            "id": "b",
+            "label": "Condición de carrera."
+          },
+          {
+            "id": "c",
+            "label": "Error de formato de cadena."
+          },
+          {
+            "id": "d",
+            "label": "Cross-Site Scripting."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Condición de carrera.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-25",
+        "section": "test-oficial",
+        "prompt": "Para el desarrollo seguro de aplicaciones web se recomienda:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Uso del método POST para consulta de información."
+          },
+          {
+            "id": "b",
+            "label": "Uso del método GET para envío de información."
+          },
+          {
+            "id": "c",
+            "label": "El cifrado de las comunicaciones entre las partes."
+          },
+          {
+            "id": "d",
+            "label": "El uso de cabeceras HTTP como método de validación."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «El cifrado de las comunicaciones entre las partes.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-26",
+        "section": "test-oficial",
+        "prompt": "En relación a los estándares de documentación, ¿cuál está relacionado con la usabilidad?",
+        "options": [
+          {
+            "id": "a",
+            "label": "ISO 9241."
+          },
+          {
+            "id": "b",
+            "label": "ISO 9127."
+          },
+          {
+            "id": "c",
+            "label": "BS 7649."
+          },
+          {
+            "id": "d",
+            "label": "ISO 9240."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «ISO 9241.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-27",
+        "section": "test-oficial",
+        "prompt": "Según el Real Decreto 1112/2018, ¿cada cuánto tiempo hay que revisar la exactitud de toda la información contenida en la Declaración de accesibilidad?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Como mínimo cada tres años."
+          },
+          {
+            "id": "b",
+            "label": "Como mínimo una vez al año, pero solo hay que actualizar la fecha \"Última revisión de la declaración\" si se ha hecho algún cambio en la declaración."
+          },
+          {
+            "id": "c",
+            "label": "Como mínimo una vez al año."
+          },
+          {
+            "id": "d",
+            "label": "Como mínimo cada dos años."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Como mínimo una vez al año.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-28",
+        "section": "test-oficial",
+        "prompt": "¿Qué significa ARIA?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Accessible Rich Internet Applications."
+          },
+          {
+            "id": "b",
+            "label": "Augmented Real Interface for Accessibility."
+          },
+          {
+            "id": "c",
+            "label": "Application Rapid Interface for Accessibility."
+          },
+          {
+            "id": "d",
+            "label": "Ninguna de las respuestas anteriores es correcta."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Accessible Rich Internet Applications.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-29",
+        "section": "test-oficial",
+        "prompt": "TAW es:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Un lector de pantalla."
+          },
+          {
+            "id": "b",
+            "label": "Un magnificador de pantalla."
+          },
+          {
+            "id": "c",
+            "label": "Un teclado virtual en pantalla."
+          },
+          {
+            "id": "d",
+            "label": "Una herramienta de revisión automática de la accesibilidad web."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Una herramienta de revisión automática de la accesibilidad web.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-30",
+        "section": "test-oficial",
+        "prompt": "¿Cuáles son los cuatro principios de accesibilidad en los que se basa el estándar WCAG (Web Content Accesibility Guilines)?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Perceptible, comprensible, único y seguro."
+          },
+          {
+            "id": "b",
+            "label": "Perceptible, operable, comprensible y robusto."
+          },
+          {
+            "id": "c",
+            "label": "Perceptible, operable, seguro y robusto."
+          },
+          {
+            "id": "d",
+            "label": "Perceptible, operable, seguro y estético."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Perceptible, operable, comprensible y robusto.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-31",
+        "section": "test-oficial",
+        "prompt": "La norma UNE 139803:2012 regula:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Los requisitos de accesibilidad para los sistemas informáticos."
+          },
+          {
+            "id": "b",
+            "label": "Los requisitos de seguridad para contenidos en la web."
+          },
+          {
+            "id": "c",
+            "label": "Los requisitos de accesibilidad y seguridad para contenidos en la web."
+          },
+          {
+            "id": "d",
+            "label": "Los requisitos de accesibilidad para contenidos en la web."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Los requisitos de accesibilidad para contenidos en la web.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-32",
+        "section": "test-oficial",
+        "prompt": "La pauta WCAG 2.2 de Asistencia a la entrada de datos se relaciona con el principio:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Perceptible."
+          },
+          {
+            "id": "b",
+            "label": "Operable."
+          },
+          {
+            "id": "c",
+            "label": "Compresible."
+          },
+          {
+            "id": "d",
+            "label": "Robusto."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Compresible.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-33",
+        "section": "test-oficial",
+        "prompt": "La pauta WCAG 2.2 de Tiempo suficiente se relaciona con el principio:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Perceptible."
+          },
+          {
+            "id": "b",
+            "label": "Operable."
+          },
+          {
+            "id": "c",
+            "label": "Compresible."
+          },
+          {
+            "id": "d",
+            "label": "Robusto."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Operable.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-34",
+        "section": "test-oficial",
+        "prompt": "El Real Decreto 1112/2018 sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público aplica a los contenidos siguientes (señale la respuesta INCORRECTA):",
+        "options": [
+          {
+            "id": "a",
+            "label": "Información textual y no textual."
+          },
+          {
+            "id": "b",
+            "label": "Documentos y formularios que se puedan descargar."
+          },
+          {
+            "id": "c",
+            "label": "Formas de interacción entre la persona interesada y el sitio web o aplicación para dispositivos móviles."
+          },
+          {
+            "id": "d",
+            "label": "Contenido multimedia en directo (que se emite en directo) de base temporal."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Contenido multimedia en directo (que se emite en directo) de base temporal.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-35",
+        "section": "test-oficial",
+        "prompt": "En los enlaces de hipertexto, ¿qué recomiendan las normas de accesibilidad del W3C?",
+        "options": [
+          {
+            "id": "a",
+            "label": "No dar al usuario el control sobre los cambios de vista."
+          },
+          {
+            "id": "b",
+            "label": "Utilizar el literal “Pinche aquí”."
+          },
+          {
+            "id": "c",
+            "label": "Repetir el enlace cada vez que el texto de ese enlace aparezca dentro del documento."
+          },
+          {
+            "id": "d",
+            "label": "Usar texto para identificar el propósito del enlace que tenga sentido leído fuera de contexto."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Usar texto para identificar el propósito del enlace que tenga sentido leído fuera de contexto.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-36",
+        "section": "test-oficial",
+        "prompt": "En HTML y en relación con la accesibilidad Web, ¿qué atributo debe utilizar para describir la función de cada elemento visual?",
+        "options": [
+          {
+            "id": "a",
+            "label": "attrib."
+          },
+          {
+            "id": "b",
+            "label": "image."
+          },
+          {
+            "id": "c",
+            "label": "alt."
+          },
+          {
+            "id": "d",
+            "label": "vision."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «alt.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-37",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de los siguientes ejemplos es una barrera de accesibilidad en páginas web?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Imágenes con texto alternativo."
+          },
+          {
+            "id": "b",
+            "label": "Ubicación de las páginas mediante “migas de pan”."
+          },
+          {
+            "id": "c",
+            "label": "Colocar información importante en una ventana emergente."
+          },
+          {
+            "id": "d",
+            "label": "Creación de páginas web haciendo uso de media queries."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Colocar información importante en una ventana emergente.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-38",
+        "section": "test-oficial",
+        "prompt": "El Real Decreto 1112/2018, de 7 de septiembre, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Tiene por objeto garantizar los requisitos de accesibilidad de los sitios web y aplicaciones para dispositivos móviles de los organismos del sector público."
+          },
+          {
+            "id": "b",
+            "label": "Se aplica a todo el sector público estatal, autonómico y local con la excepción de la Administración de Justicia."
+          },
+          {
+            "id": "c",
+            "label": "Define accesibilidad como el conjunto de principios y técnicas que se deben respetar al diseñar, construir y mantener los sitios web exclusivamente."
+          },
+          {
+            "id": "d",
+            "label": "No incluye como contenido accesible de los sitios web y de las aplicaciones para dispositivos móviles los procesos de identificación, autenticación, firma y pago."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Tiene por objeto garantizar los requisitos de accesibilidad de los sitios web y aplicaciones para dispositivos móviles de los organismos del sector público.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-39",
+        "section": "test-oficial",
+        "prompt": "Según el artículo 15 del Real Decreto 1112/2018, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público, indique la respuesta correcta sobre la declaración de accesibilidad:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Será actualizada periódicamente, como mínimo una vez cada dos años, desde la primera revisión de accesibilidad."
+          },
+          {
+            "id": "b",
+            "label": "Será revisada periódicamente por la Red de Contactos de Accesibilidad Digital de las Administraciones Públicas, como mínimo una vez cada dos años."
+          },
+          {
+            "id": "c",
+            "label": "Será actualizada periódicamente, como mínimo una vez al año, o cada vez que se realice una revisión de accesibilidad."
+          },
+          {
+            "id": "d",
+            "label": "Será actualizada periódicamente, como mínimo una vez cada tres años, o cada vez que se realice una revisión de accesibilidad."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Será actualizada periódicamente, como mínimo una vez al año, o cada vez que se realice una revisión de accesibilidad.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-40",
+        "section": "test-oficial",
+        "prompt": "El artículo 3.1 del Real Decreto 1112/2018, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público, indica como ámbito objetivo de aplicación:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Sitios web, independientemente del dispositivo empleado para acceder a ellos, y las aplicaciones para dispositivos móviles de los organismos del sector público y otros obligados."
+          },
+          {
+            "id": "b",
+            "label": "Sitios web, únicamente cuando se accede a ellos desde dispositivos móviles, y las aplicaciones para dispositivos móviles del sector público y otros obligados."
+          },
+          {
+            "id": "c",
+            "label": "Solo a sitios web para dispositivos móviles del sector público y otros obligados."
+          },
+          {
+            "id": "d",
+            "label": "Solo a las aplicaciones para dispositivos móviles del sector público y otros obligados."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Sitios web, independientemente del dispositivo empleado para acceder a ellos, y las aplicaciones para dispositivos móviles de los organismos del sector público y otros obligados.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-41",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de las siguientes características de una web NO se ajusta a los principios de accesibilidad del W3C?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Toda la funcionalidad que está disponible con ratón también está disponible con teclado."
+          },
+          {
+            "id": "b",
+            "label": "Contiene breves descripciones del contenido no textual, como archivos de audio y vídeo."
+          },
+          {
+            "id": "c",
+            "label": "Sólo hay un camino para encontrar las páginas relevantes en un conjunto de páginas web."
+          },
+          {
+            "id": "d",
+            "label": "El color no se utiliza como única forma de transmitir información o identificar el contenido."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Sólo hay un camino para encontrar las páginas relevantes en un conjunto de páginas web.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-42",
+        "section": "test-oficial",
+        "prompt": "De acuerdo con el Real Decreto 1112/2018, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público, en relación a los mecanismos de comunicación relativos a las solicitudes de información accesible y quejas en sitios webs ya publicados, ¿cuál es la fecha de entrada en vigor?",
+        "options": [
+          {
+            "id": "a",
+            "label": "En el momento de publicación en el BOE del Real Decreto 1112/2018."
+          },
+          {
+            "id": "b",
+            "label": "Al año de la entrada en vigor del Real Decreto 1112/2018."
+          },
+          {
+            "id": "c",
+            "label": "A los dos años de la entrada en vigor del Real Decreto 1112/2018."
+          },
+          {
+            "id": "d",
+            "label": "A los cuatro años de la entrada en vigor del Real Decreto 1112/2018."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «A los dos años de la entrada en vigor del Real Decreto 1112/2018.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-43",
+        "section": "test-oficial",
+        "prompt": "De acuerdo con el artículo 10 del Real Decreto 1112/2018, recibidas las solicitudes de información accesible y quejas, la entidad obligada deberá responder a la persona interesada en el plazo de:",
+        "options": [
+          {
+            "id": "a",
+            "label": "10 días naturales."
+          },
+          {
+            "id": "b",
+            "label": "20 días naturales."
+          },
+          {
+            "id": "c",
+            "label": "10 días hábiles."
+          },
+          {
+            "id": "d",
+            "label": "20 días hábiles."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «20 días hábiles.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-44",
+        "section": "test-oficial",
+        "prompt": "En relación con el Real Decreto 1112/2018, sobre accesibilidad de los sitios web y aplicaciones para dispositivos móviles del sector público, indique qué respuesta es INCORRECTA:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Los criterios de accesibilidad recogidos en el presente real decreto no serán de aplicación a los sitios web y aplicaciones para dispositivos móviles del Banco de España."
+          },
+          {
+            "id": "b",
+            "label": "Las entidades obligadas deberán ofrecer un mecanismo de comunicación para presentar sugerencias y quejas."
+          },
+          {
+            "id": "c",
+            "label": "La primera revisión de accesibilidad deberá haberse realizado en el caso de los sitios web antes de dos años desde la entrada en vigor de este real decreto."
+          },
+          {
+            "id": "d",
+            "label": "La primera revisión de accesibilidad deberá haberse realizado en el caso de las aplicaciones móviles, antes de tres años desde la entrada en vigor de este real decreto."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Los criterios de accesibilidad recogidos en el presente real decreto no serán de aplicación a los sitios web y aplicaciones para dispositivos móviles del Banco de España.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-45",
+        "section": "test-oficial",
+        "prompt": "Según las Pautas de Accesibilidad para el Contenido Web 2.2, ¿cuál es el objetivo de que un contenido sea Distinguible?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Crear contenido que pueda presentarse de diferentes formas (por ejemplo, con una disposición más simple) sin perder información o estructura."
+          },
+          {
+            "id": "b",
+            "label": "Facilitar a los usuarios ver y oír el contenido, incluyendo la separación entre el primer plano y el fondo."
+          },
+          {
+            "id": "c",
+            "label": "Proporcionar alternativas textuales para todo contenido no textual de modo que se pueda convertir a otros formatos que las personas necesiten, tales como textos ampliados, braille, voz, símbolos o en un lenguaje más simple."
+          },
+          {
+            "id": "d",
+            "label": "Proporcionar alternativas para los medios tempodependientes."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Facilitar a los usuarios ver y oír el contenido, incluyendo la separación entre el primer plano y el fondo.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-46",
+        "section": "test-oficial",
+        "prompt": "El principio de la accesibilidad web que exige que la información y los componentes de la IU deben ser mostrados a los usuarios en formas que ellos puedan entender es:",
+        "options": [
+          {
+            "id": "a",
+            "label": "La perceptibilidad."
+          },
+          {
+            "id": "b",
+            "label": "La comprensibilidad."
+          },
+          {
+            "id": "c",
+            "label": "La robustez."
+          },
+          {
+            "id": "d",
+            "label": "La operabilidad."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «La perceptibilidad.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-47",
+        "section": "test-oficial",
+        "prompt": "Según el artículo 3 del Real Decreto 1112/2018, el contenido accesible de los sitios web y de las aplicaciones para dispositivos móviles incluye (señale la respuesta INCORRECTA):",
+        "options": [
+          {
+            "id": "a",
+            "label": "Las formas de interacción bidireccional."
+          },
+          {
+            "id": "b",
+            "label": "El tratamiento de formularios digitales."
+          },
+          {
+            "id": "c",
+            "label": "La cumplimentación de los procesos de identificación, autenticación, firma y pago con independencia de la plataforma tecnológica que se use para su puesta a disposición del público."
+          },
+          {
+            "id": "d",
+            "label": "Los documentos y formularios que no se pueden descargar."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Los documentos y formularios que no se pueden descargar.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-48",
+        "section": "test-oficial",
+        "prompt": "Según el artículo 7 del Real Decreto 1112/2018, relacionado con la carga desproporcionada, señale la respuesta INCORRECTA:",
+        "options": [
+          {
+            "id": "a",
+            "label": "La excepción al cumplimiento de los requisitos de accesibilidad deberá ser motivada y se limitará al contenido concreto y a lo estrictamente necesario para reducir la carga."
+          },
+          {
+            "id": "b",
+            "label": "La carga desproporcionada es aquella carga que impone a la entidad obligada una carga financiera y organizativa excesiva, o que compromete su capacidad para cumplir su cometido o para publicar la información necesaria y pertinente para sus tareas y servicios, teniendo en cuenta al mismo tiempo el posible beneficio o perjuicio para los ciudadanos, en particular para las personas con discapacidad y personas mayores."
+          },
+          {
+            "id": "c",
+            "label": "Se consideran motivos que permitan apreciar la excepción de la carga desproporcionada la falta de prioridad, de tiempo o de conocimientos."
+          },
+          {
+            "id": "d",
+            "label": "En todo caso, en la declaración de accesibilidad para el sitio web concreto o la aplicación para dispositivos móviles concreta, después de realizar la correspondiente evaluación, se hará constar las partes de los requisitos de accesibilidad que no puede cumplir y, en su caso, se ofrecerá alternativas accesibles."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Se consideran motivos que permitan apreciar la excepción de la carga desproporcionada la falta de prioridad, de tiempo o de conocimientos.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-49",
+        "section": "test-oficial",
+        "prompt": "Según el artículo 4 del Real Decreto 1112/2018, el principio de la accesibilidad que exige que los contenidos sean suficientemente sólidos para poder ser interpretados de forma fiable por una gran variedad de agentes de usuario, incluidas las tecnologías de asistencia, se corresponde con la:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Perceptibilidad."
+          },
+          {
+            "id": "b",
+            "label": "Operabilidad."
+          },
+          {
+            "id": "c",
+            "label": "Compresibilidad."
+          },
+          {
+            "id": "d",
+            "label": "Robustez."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Robustez.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-50",
+        "section": "test-oficial",
+        "prompt": "Establece el artículo 15 del Real Decreto 1112/2018, que la declaración de accesibilidad comprenderá, como mínimo, la siguiente información (señale la respuesta INCORRECTA):",
+        "options": [
+          {
+            "id": "a",
+            "label": "La Unidad responsable de accesibilidad."
+          },
+          {
+            "id": "b",
+            "label": "Un enlace y descripción del mecanismo de comunicación."
+          },
+          {
+            "id": "c",
+            "label": "Una explicación sobre aquellas partes del contenido que no sean accesibles y las razones de dicha inaccesibilidad, así como, en su caso, las alternativas accesibles que se ofrezcan."
+          },
+          {
+            "id": "d",
+            "label": "Un enlace al procedimiento de reclamación al que cualquier persona interesada pueda recurrir en caso de que la respuesta a la comunicación o a la solicitud sea insatisfactoria."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «La Unidad responsable de accesibilidad.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-51",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de las siguientes es una herramienta relacionada con la accesibilidad en dispositivos móviles con sistema operativo iOS?",
+        "options": [
+          {
+            "id": "a",
+            "label": "A11yUITests."
+          },
+          {
+            "id": "b",
+            "label": "Lint."
+          },
+          {
+            "id": "c",
+            "label": "Accessibility Scanner."
+          },
+          {
+            "id": "d",
+            "label": "UI Automator Viewer."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «A11yUITests.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-52",
+        "section": "test-oficial",
+        "prompt": "La pauta WCAG 2.2 Legible se relaciona con el principio:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Perceptible."
+          },
+          {
+            "id": "b",
+            "label": "Operable."
+          },
+          {
+            "id": "c",
+            "label": "Compresible."
+          },
+          {
+            "id": "d",
+            "label": "Robusto."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Compresible.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-53",
+        "section": "test-oficial",
+        "prompt": "WCAG 2.2 se compone de:",
+        "options": [
+          {
+            "id": "a",
+            "label": "4 principios, 13 pautas y 86 criterios de conformidad."
+          },
+          {
+            "id": "b",
+            "label": "4 principios, 12 pautas y 85 criterios de conformidad."
+          },
+          {
+            "id": "c",
+            "label": "3 principios, 14 pautas y 84 criterios de conformidad."
+          },
+          {
+            "id": "d",
+            "label": "5 principios, 12 pautas y 87 criterios de conformidad."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «4 principios, 13 pautas y 86 criterios de conformidad.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-54",
+        "section": "test-oficial",
+        "prompt": "¿Cómo se denomina la guía para aplicar WCAG a las tecnologías de la información y comunicaciones no web?",
+        "options": [
+          {
+            "id": "a",
+            "label": "WCAGNOTIC."
+          },
+          {
+            "id": "b",
+            "label": "WCAG2ICT."
+          },
+          {
+            "id": "c",
+            "label": "WCAG2TIC."
+          },
+          {
+            "id": "d",
+            "label": "WCAGCIT2."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «WCAG2ICT.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-55",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de las siguientes herramientas relacionadas con la accesibilidad para aplicaciones móviles en sistemas Android está orientada a la exploración de componentes gráficos?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Espresso."
+          },
+          {
+            "id": "b",
+            "label": "Accessibility Insights."
+          },
+          {
+            "id": "c",
+            "label": "Accessibility Snapshot."
+          },
+          {
+            "id": "d",
+            "label": "Accessibility Inspector."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Accessibility Insights.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-56",
+        "section": "test-oficial",
+        "prompt": "En los sistemas biométricos, ¿qué parámetro hace referencia a la tasa de falos positivos?",
+        "options": [
+          {
+            "id": "a",
+            "label": "FRR."
+          },
+          {
+            "id": "b",
+            "label": "EER."
+          },
+          {
+            "id": "c",
+            "label": "EAR."
+          },
+          {
+            "id": "d",
+            "label": "FAR."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «FAR.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-57",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de los siguientes rasgos biométricos NO cumple con la característica de la distintividad?",
+        "options": [
+          {
+            "id": "a",
+            "label": "La geometría de la mano."
+          },
+          {
+            "id": "b",
+            "label": "La firma."
+          },
+          {
+            "id": "c",
+            "label": "El rostro."
+          },
+          {
+            "id": "d",
+            "label": "La huella dactilar."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «La geometría de la mano.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-58",
+        "section": "test-oficial",
+        "prompt": "En relación con el desarrollo seguro de aplicaciones web, ¿qué técnica de validación NO es una recomendación para la validación de los datos de entrada?",
+        "options": [
+          {
+            "id": "a",
+            "label": "La sanitización de consultas."
+          },
+          {
+            "id": "b",
+            "label": "El formato."
+          },
+          {
+            "id": "c",
+            "label": "El tipo de datos."
+          },
+          {
+            "id": "d",
+            "label": "Los valores mínimos y máximos."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «La sanitización de consultas.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-59",
+        "section": "test-oficial",
+        "prompt": "El ataque que fuerza al navegador validado de una víctima a enviar una petición a una aplicación web vulnerable, la cual entonces realiza la acción elegida por el atacante a través de la víctima, se denomina:",
+        "options": [
+          {
+            "id": "a",
+            "label": "XSS."
+          },
+          {
+            "id": "b",
+            "label": "CSRF."
+          },
+          {
+            "id": "c",
+            "label": "Inyección SQL."
+          },
+          {
+            "id": "d",
+            "label": "RFI."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «CSRF.»."
+      },
+      {
+        "id": "b3t9-test-oficial-accesibilidad-60",
+        "section": "test-oficial",
+        "prompt": "Para detectar, eliminar y/o mitigar las debilidades de una aplicación se pueden realizar diferentes análisis de seguridad durante el ciclo de vida del desarrollo de software, entre los que NO se encuentra:",
+        "options": [
+          {
+            "id": "a",
+            "label": "SAST (Static Application Security Testing)."
+          },
+          {
+            "id": "b",
+            "label": "S-SDLC (Secure Software Development Liability Control)."
+          },
+          {
+            "id": "c",
+            "label": "DAST (Dynamic Application Security Testing)."
+          },
+          {
+            "id": "d",
+            "label": "SCA (Software Composition Analysis)."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «S-SDLC (Secure Software Development Liability Control).»."
+      }
+    ]
   }
 ]

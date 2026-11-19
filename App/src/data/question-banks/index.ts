@@ -18,6 +18,7 @@ import { b3t4SqlQuestionBank } from "./b3t4-sql";
 import { b3t5ProgramacionOrientadaObjetosQuestionBank } from "./b3t5-programacion-orientada-objetos";
 import { b3t7ArquitecturasServiciosWebQuestionBank } from "./b3t7-arquitecturas-servicios-web";
 import { b3t6PlataformasLenguajesQuestionBank } from "./b3t6-plataformas-lenguajes";
+import { b3t8QuestionBank, b3t9QuestionBank } from "../b3t8-b3t9-practice.mjs";
 import { withTemarioReference } from "../temario-explanation-references.mjs";
 import { scenarioQuestions } from "../scenario-questions.mjs";
 
@@ -41,6 +42,8 @@ const rawQuestionBanksByCode: Record<string, QuizQuestion[]> = {
   B3T5: b3t5ProgramacionOrientadaObjetosQuestionBank,
   B3T7: b3t7ArquitecturasServiciosWebQuestionBank,
   B3T6: b3t6PlataformasLenguajesQuestionBank,
+  B3T8: b3t8QuestionBank,
+  B3T9: b3t9QuestionBank,
 };
 
 export const questionBanksByCode: Record<string, QuizQuestion[]> = Object.fromEntries(

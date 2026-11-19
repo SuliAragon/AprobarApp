@@ -1,11 +1,13 @@
 import type { TestPreset } from "./question-bank";
 import { b3t6PracticeGroups } from "./b3t6-config.mjs";
+import { b3t8PracticeGroups, b3t9PracticePresets, b3t9Sections } from "./b3t8-config.mjs";
 
 export interface TopicPracticeGroup {
   slug: string;
   title: string;
   description: string;
   sourceFilename: string;
+  reviewSourceFilename?: string;
   testPresets: TestPreset[];
 }
 
@@ -29,6 +31,37 @@ export interface TopicOverride {
 }
 
 export const topicOverrides: Record<string, TopicOverride> = {
+  B3T8: {
+    title: "Aplicaciones web: arquitecturas, marcado y lenguajes de scripting",
+    shortTitle: "Aplicaciones web",
+    description: "Siete apartados independientes con temario, repaso en PDF y diez tests propios por apartado. Incluye práctica de marcado, estilos y lectura de código.",
+    summary: [
+      "Aplicaciones nativas, web, híbridas y PWA; arquitecturas de presentación, renderizado y XML.",
+      "HTML: estructura, semántica, contenidos, tablas y formularios. CSS: selectores, cascada, cajas y diseño adaptable.",
+      "JavaScript: sintaxis, funciones, clases, DOM, eventos y AJAX.",
+      "PHP, Python y Ruby: tipos, funciones, colecciones, orientación a objetos y ecosistemas web.",
+      "El test de academia se corrige con su plantilla original y es independiente de los tests propios.",
+    ],
+    sections: b3t8PracticeGroups.map((group) => group.title),
+    accent: "azure",
+    testPresets: [],
+    practiceGroups: b3t8PracticeGroups,
+  },
+  B3T9: {
+    title: "Accesibilidad, diseño universal, usabilidad y seguridad de las aplicaciones",
+    shortTitle: "Accesibilidad y seguridad",
+    description: "Accesibilidad web y móvil, diseño universal, usabilidad, confidencialidad y disponibilidad de la información, y desarrollo seguro.",
+    summary: [
+      "WAI y WCAG: principios, criterios y niveles de conformidad del temario.",
+      "Evaluación automática y manual, lectores de pantalla, magnificación, diseño universal y usabilidad.",
+      "Real Decreto 1112/2018: ámbito, revisión, declaración y comunicación según el material facilitado.",
+      "Confidencialidad, disponibilidad, autenticación, factores y biometría.",
+      "Seguridad desde el diseño, validación, controles de acceso y análisis SAST, DAST y SCA.",
+    ],
+    sections: b3t9Sections.map(([, title]) => title),
+    accent: "emerald",
+    testPresets: b3t9PracticePresets,
+  },
   B1T7: {
     title: "Políticas de igualdad y contra la violencia de género. Discapacidad y dependencia",
     shortTitle: "Igualdad, discapacidad y dependencia",

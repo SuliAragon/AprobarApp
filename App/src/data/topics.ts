@@ -60,6 +60,7 @@ export interface Topic {
     title: string;
     description: string;
     documentPath: string;
+    reviewPath?: string;
     tests: TopicTest[];
   }[];
   officialMaterials: OfficialMaterial[];
@@ -149,9 +150,12 @@ export const topics: Topic[] = (generatedTopics as GeneratedTopic[])
       const document = officialMaterials.find((item) => item.sourceFilename === group.sourceFilename);
       const documentPath = group.sourceFilename === topic.sourceFilename ? topic.pdfPath : document?.assetPath;
       if (!documentPath) throw new Error(`Falta el documento de ${topic.code}: ${group.sourceFilename}`);
+      const review = officialMaterials.find((item) => item.sourceFilename === group.reviewSourceFilename);
+      if (group.reviewSourceFilename && !review) throw new Error(`Falta el repaso de ${topic.code}: ${group.reviewSourceFilename}`);
       return {
         slug: group.slug, title: group.title, description: group.description,
         documentPath: buildVersionedAssetPath(documentPath, group.sourceFilename),
+        reviewPath: review ? buildVersionedAssetPath(review.assetPath, review.sourceFilename) : undefined,
         tests: tests.filter((test) => test.slug.startsWith(`${group.slug}-`)),
       };
     }),

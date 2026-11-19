@@ -398,5 +398,133 @@
     "sourceFilename": "Bloque 3/Tema 7/OPO-TAI-B3-T07-REPASO-v1.0-2026.06.pdf",
     "title": "OPO-TAI-B3-T07-REPASO-v1.0-2026.06",
     "assetPath": "/test-oficial/B3T7/b3t7-opo-tai-b3-t07-repaso-v1-0-2026-06.pdf"
+  },
+  {
+    "code": "B3T8",
+    "slug": "b3t8-documento-css",
+    "kind": "resource",
+    "sourceFilename": "Bloque 3/Tema 8 /B3T8 CSS.pdf",
+    "title": "Temario de CSS",
+    "assetPath": "/test-oficial/B3T8/b3t8-documento-css.pdf"
+  },
+  {
+    "code": "B3T8",
+    "slug": "b3t8-documento-html",
+    "kind": "resource",
+    "sourceFilename": "Bloque 3/Tema 8 /B3T8 HTML.pdf",
+    "title": "Temario de HTML",
+    "assetPath": "/test-oficial/B3T8/b3t8-documento-html.pdf"
+  },
+  {
+    "code": "B3T8",
+    "slug": "b3t8-documento-javascript",
+    "kind": "resource",
+    "sourceFilename": "Bloque 3/Tema 8 /B3T8 JavaScript.pdf",
+    "title": "Temario de JavaScript",
+    "assetPath": "/test-oficial/B3T8/b3t8-documento-javascript.pdf"
+  },
+  {
+    "code": "B3T8",
+    "slug": "b3t8-documento-php",
+    "kind": "resource",
+    "sourceFilename": "Bloque 3/Tema 8 /B3T8 PHP.pdf",
+    "title": "Temario de PHP",
+    "assetPath": "/test-oficial/B3T8/b3t8-documento-php.pdf"
+  },
+  {
+    "code": "B3T8",
+    "slug": "b3t8-documento-python",
+    "kind": "resource",
+    "sourceFilename": "Bloque 3/Tema 8 /B3T8 Python.pdf",
+    "title": "Temario de Python",
+    "assetPath": "/test-oficial/B3T8/b3t8-documento-python.pdf"
+  },
+  {
+    "code": "B3T8",
+    "slug": "b3t8-documento-ruby",
+    "kind": "resource",
+    "sourceFilename": "Bloque 3/Tema 8 /B3T8 Ruby.pdf",
+    "title": "Temario de Ruby",
+    "assetPath": "/test-oficial/B3T8/b3t8-documento-ruby.pdf"
+  },
+  {
+    "code": "B3T8",
+    "slug": "b3t8-test-oficial-aplicaciones-web",
+    "kind": "official-test",
+    "sourceFilename": "Bloque 3/Tema 8 /B3T8Test Aplicaciones web.pdf",
+    "title": "Test oficial Aplicaciones web",
+    "assetPath": "/test-oficial/B3T8/b3t8-test-oficial-aplicaciones-web.pdf"
+  },
+  {
+    "code": "B3T8",
+    "slug": "b3t8-repaso-web",
+    "kind": "resource",
+    "sourceFilename": "Bloque 3/Tema 8 /OPO-TAI-B3-T08-REPASO APLICACIONES WEB-v1.0-2026.06_7.pdf",
+    "title": "Repaso de Aplicaciones web",
+    "assetPath": "/test-oficial/B3T8/b3t8-repaso-web.pdf"
+  },
+  {
+    "code": "B3T8",
+    "slug": "b3t8-repaso-css",
+    "kind": "resource",
+    "sourceFilename": "Bloque 3/Tema 8 /OPO-TAI-B3-T08-REPASO CSS-v1.0-2026.06_1.pdf",
+    "title": "Repaso de CSS",
+    "assetPath": "/test-oficial/B3T8/b3t8-repaso-css.pdf"
+  },
+  {
+    "code": "B3T8",
+    "slug": "b3t8-repaso-html",
+    "kind": "resource",
+    "sourceFilename": "Bloque 3/Tema 8 /OPO-TAI-B3-T08-REPASO HTML-v1.0-2026.06.pdf",
+    "title": "Repaso de HTML",
+    "assetPath": "/test-oficial/B3T8/b3t8-repaso-html.pdf"
+  },
+  {
+    "code": "B3T8",
+    "slug": "b3t8-repaso-javascript",
+    "kind": "resource",
+    "sourceFilename": "Bloque 3/Tema 8 /OPO-TAI-B3-T08-REPASO JAVASCRIPT-v1.0-2026.06_2.pdf",
+    "title": "Repaso de JavaScript",
+    "assetPath": "/test-oficial/B3T8/b3t8-repaso-javascript.pdf"
+  },
+  {
+    "code": "B3T8",
+    "slug": "b3t8-repaso-php",
+    "kind": "resource",
+    "sourceFilename": "Bloque 3/Tema 8 /OPO-TAI-B3-T08-REPASO PHP.pdf",
+    "title": "Repaso de PHP",
+    "assetPath": "/test-oficial/B3T8/b3t8-repaso-php.pdf"
+  },
+  {
+    "code": "B3T8",
+    "slug": "b3t8-repaso-python",
+    "kind": "resource",
+    "sourceFilename": "Bloque 3/Tema 8 /OPO-TAI-B3-T08-REPASO PYTHON-v1.0-2026.06_3.pdf",
+    "title": "Repaso de Python",
+    "assetPath": "/test-oficial/B3T8/b3t8-repaso-python.pdf"
+  },
+  {
+    "code": "B3T8",
+    "slug": "b3t8-repaso-ruby",
+    "kind": "resource",
+    "sourceFilename": "Bloque 3/Tema 8 /OPO-TAI-B3-T08-REPASO RUBY-v1.0-2026.06_6.pdf",
+    "title": "Repaso de Ruby",
+    "assetPath": "/test-oficial/B3T8/b3t8-repaso-ruby.pdf"
+  },
+  {
+    "code": "B3T9",
+    "slug": "b3t9-test-oficial-accesibilidad",
+    "kind": "official-test",
+    "sourceFilename": "Bloque 3/Tema 9/B3T9Test Accesibilidad.pdf",
+    "title": "Test oficial Accesibilidad",
+    "assetPath": "/test-oficial/B3T9/b3t9-test-oficial-accesibilidad.pdf"
+  },
+  {
+    "code": "B3T9",
+    "slug": "b3t9-repaso-accesibilidad-y-seguridad",
+    "kind": "resource",
+    "sourceFilename": "Bloque 3/Tema 9/OPO-TAI-B3-T09-REPASO-v1.0-2026.06.pdf",
+    "title": "Repaso de accesibilidad y seguridad",
+    "assetPath": "/test-oficial/B3T9/b3t9-repaso-accesibilidad-y-seguridad.pdf"
   }
 ]

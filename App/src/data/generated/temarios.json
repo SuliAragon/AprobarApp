@@ -268,5 +268,21 @@
         "assetPath": "/podcast/B3T7/del-monolito-a-los-microservicios.m4a"
       }
     ]
+  },
+  {
+    "code": "B3T8",
+    "slug": "b3t8-aplicaciones-web",
+    "sourceFilename": "Bloque 3/Tema 8 /B3T8 Aplicaciones web.pdf",
+    "title": "B3T8 Aplicaciones web",
+    "pdfPath": "/temario/b3t8-aplicaciones-web.pdf",
+    "podcasts": []
+  },
+  {
+    "code": "B3T9",
+    "slug": "b3t9-accesibilidad",
+    "sourceFilename": "Bloque 3/Tema 9/B3T9 Accesibilidad.pdf",
+    "title": "B3T9 Accesibilidad",
+    "pdfPath": "/temario/b3t9-accesibilidad.pdf",
+    "podcasts": []
   }
 ]
