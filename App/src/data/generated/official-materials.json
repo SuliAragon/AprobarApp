@@ -526,5 +526,29 @@
     "sourceFilename": "Bloque 3/Tema 9/OPO-TAI-B3-T09-REPASO-v1.0-2026.06.pdf",
     "title": "Repaso de accesibilidad y seguridad",
     "assetPath": "/test-oficial/B3T9/b3t9-repaso-accesibilidad-y-seguridad.pdf"
+  },
+  {
+    "code": "B3T10",
+    "slug": "b3t10-esquema",
+    "kind": "resource",
+    "sourceFilename": "Bloque 3/Tema 10/B3T10_Metodologias_Pruebas_Colaboracion_Esquema_3_paginas.pdf",
+    "title": "Esquema de metodologías, pruebas y colaboración · 3 páginas",
+    "assetPath": "/test-oficial/B3T10/b3t10-esquema.pdf"
+  },
+  {
+    "code": "B3T10",
+    "slug": "b3t10-test-oficial-metodologias-pruebas-colaboracion",
+    "kind": "official-test",
+    "sourceFilename": "Bloque 3/Tema 10/B3T10Test Metodologias pruebas colaboracion.pdf",
+    "title": "Test oficial Metodologias pruebas colaboracion",
+    "assetPath": "/test-oficial/B3T10/b3t10-test-oficial-metodologias-pruebas-colaboracion.pdf"
+  },
+  {
+    "code": "B3T10",
+    "slug": "b3t10-repaso",
+    "kind": "resource",
+    "sourceFilename": "Bloque 3/Tema 10/OPO-TAI-B3-T10-REPASO-v1.0-2026.06.pdf",
+    "title": "Repaso de metodologías, pruebas y colaboración",
+    "assetPath": "/test-oficial/B3T10/b3t10-repaso.pdf"
   }
 ]

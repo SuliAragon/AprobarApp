@@ -1376,7 +1376,7 @@ export function extractOfficialAnswerKey(source) {
 
 export function parseOfficialTestText(source, meta) {
   const [questionsSource = "", solutionsSource = ""] = splitQuestionsAndSolutions(source);
-  if (meta.code === "B3T8" || meta.code === "B3T9") {
+  if (["B3T8", "B3T9", "B3T10"].includes(meta.code)) {
     return parseLayoutOfficialTest(questionsSource, solutionsSource, meta);
   }
   const solutions = extractSolutions(solutionsSource);

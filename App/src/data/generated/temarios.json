@@ -284,5 +284,13 @@
     "title": "B3T9 Accesibilidad",
     "pdfPath": "/temario/b3t9-accesibilidad.pdf",
     "podcasts": []
+  },
+  {
+    "code": "B3T10",
+    "slug": "b3t10-metodologias-pruebas-colaboracion",
+    "sourceFilename": "Bloque 3/Tema 10/B3T10 Metodologias pruebas colaboracion.pdf",
+    "title": "B3T10 Metodologias pruebas colaboracion",
+    "pdfPath": "/temario/b3t10-metodologias-pruebas-colaboracion.pdf",
+    "podcasts": []
   }
 ]

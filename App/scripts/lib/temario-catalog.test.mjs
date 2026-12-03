@@ -4,6 +4,21 @@ import assert from "node:assert/strict";
 import { buildTemarioCatalog } from "./temario-catalog.mjs";
 import * as catalogApi from "./temario-catalog.mjs";
 
+test("B3T10 conserva su esquema como apoyo sin sustituir el PDF principal", () => {
+  const dir = "Bloque 3/Tema 10/";
+  const main = dir + "B3T10 Metodologias pruebas colaboracion.pdf";
+  const scheme = dir + "B3T10_Metodologias_Pruebas_Colaboracion_Esquema_3_paginas.pdf";
+  const review = dir + "OPO-TAI-B3-T10-REPASO-v1.0-2026.06.pdf";
+  const official = dir + "B3T10Test Metodologias pruebas colaboracion.pdf";
+  assert.ok(catalogApi.isSupportedTemarioFile(scheme));
+  const [topic] = buildTemarioCatalog([main, scheme, review, official]);
+  assert.equal(topic.code, "B3T10");
+  assert.equal(topic.sourceFilename, main);
+  assert.deepEqual(new Set(topic.relatedPdfFiles), new Set([scheme, review, official]));
+  assert.match(catalogApi.getTemarioResourceMetadata("B3T10", scheme).title, /Esquema.*3 páginas/);
+  assert.match(catalogApi.getTemarioResourceMetadata("B3T10", review).title, /Repaso/);
+});
+
 test("los documentos C, C# y C++ del B3T6 tienen nombres y destinos distintos", () => {
   assert.equal(typeof catalogApi.getTemarioResourceMetadata, "function");
   const files = ["B3T6_Resumen_C.pdf", "B3T6_Resumen_C_.pdf", "B3T6_Resumen_C__.pdf"];

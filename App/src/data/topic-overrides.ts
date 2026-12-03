@@ -1,6 +1,7 @@
 import type { TestPreset } from "./question-bank";
 import { b3t6PracticeGroups } from "./b3t6-config.mjs";
 import { b3t8PracticeGroups, b3t9PracticePresets, b3t9Sections } from "./b3t8-config.mjs";
+import { b3t10PracticePresets, b3t10Sections } from "./b3t10-practice.mjs";
 
 export interface TopicPracticeGroup {
   slug: string;
@@ -31,6 +32,21 @@ export interface TopicOverride {
 }
 
 export const topicOverrides: Record<string, TopicOverride> = {
+  B3T10: {
+    title: "Metodologías de desarrollo, pruebas y colaboración de software",
+    shortTitle: "Metodologías, pruebas y colaboración",
+    description: "Herramientas CASE y de desarrollo, mantenimiento, Métrica v3, métodos ágiles, pruebas de software, Git y plataformas colaborativas.",
+    summary: [
+      "Repositorios y herramientas CASE, generación de código y documentación, ingeniería inversa, reingeniería y refactorización.",
+      "RAD, Proceso Unificado, Scrum, Kanban y XP. Procesos e interfaces de Métrica v3.",
+      "Caja negra, caja blanca, particiones de equivalencia, valores límite y cobertura.",
+      "Pruebas unitarias, integración, sistema, implantación, aceptación y regresión.",
+      "Control de versiones centralizado y distribuido, ramas y remotos Git, revisión de cambios y CI/CD.",
+    ],
+    sections: b3t10Sections.map(([, title]) => title),
+    accent: "azure",
+    testPresets: b3t10PracticePresets,
+  },
   B3T8: {
     title: "Aplicaciones web: arquitecturas, marcado y lenguajes de scripting",
     shortTitle: "Aplicaciones web",

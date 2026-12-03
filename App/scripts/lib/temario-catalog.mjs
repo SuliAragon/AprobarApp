@@ -2,6 +2,8 @@ import { basename, dirname, extname } from "node:path";
 import { b3t6Documents } from "../../src/data/b3t6-config.mjs";
 import { b3t8Documents } from "../../src/data/b3t8-config.mjs";
 
+const b3t10Scheme = "B3T10_Metodologias_Pruebas_Colaboracion_Esquema_3_paginas.pdf";
+
 export function getTemarioResourceMetadata(code, sourceFilename) {
   const filename = basename(sourceFilename);
   if (code === "B3T8") {
@@ -12,6 +14,12 @@ export function getTemarioResourceMetadata(code, sourceFilename) {
   }
   if (code === "B3T9" && /^OPO-TAI-B3-T09-REPASO-/i.test(filename)) {
     return { title: "Repaso de accesibilidad y seguridad", slug: "b3t9-repaso-accesibilidad-y-seguridad" };
+  }
+  if (code === "B3T10") {
+    if (filename === b3t10Scheme) return { title: "Esquema de metodologías, pruebas y colaboración · 3 páginas", slug: "b3t10-esquema" };
+    if (/^OPO-TAI-B3-T10-REPASO-/i.test(filename)) {
+      return { title: "Repaso de metodologías, pruebas y colaboración", slug: "b3t10-repaso" };
+    }
   }
   if (code !== "B3T6") return undefined;
   const doc = b3t6Documents.find((entry) => entry.filename === filename);
@@ -62,12 +70,16 @@ function prettifyPodcastFilename(filename) {
     .trim();
 }
 
-function isIgnoredPdf(filePath) {
+function isSchemePdf(filePath) {
   return extname(filePath).toLowerCase() === ".pdf" && /esquema/i.test(basename(filePath));
 }
 
+function isIgnoredPdf(filePath) {
+  return isSchemePdf(filePath) && basename(filePath) !== b3t10Scheme;
+}
+
 function pickPreferredPdf(files) {
-  const pdfFiles = files.filter((file) => extname(file).toLowerCase() === ".pdf" && !isIgnoredPdf(file));
+  const pdfFiles = files.filter((file) => extname(file).toLowerCase() === ".pdf" && !isSchemePdf(file));
 
   if (pdfFiles.length <= 1) {
     return pdfFiles[0] ?? null;

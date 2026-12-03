@@ -1,5 +1,7 @@
+import { b3t10OfficialNotes } from "./b3t10-official-explanations.mjs";
+
 const optionIds = ["a", "b", "c", "d"];
-const pageFurniture = /^(?:B3T[89]\s+test\s+(?:APLICACIONES WEB|ACCESIBILIDAD Y SEGURIDAD)\s+TAI|PABLO ARELLANO\s+www\.theglobeformacion\.com\s+Página \d+)$/i;
+const pageFurniture = /^(?:B3T(?:8|9|10)\s+test\s+(?:APLICACIONES WEB|ACCESIBILIDAD Y SEGURIDAD|METODOLOGÍAS, PRUEBAS Y COLABORACIÓN)\s+TAI|PABLO ARELLANO\s+www\.theglobeformacion\.com\s+Página \d+)$/i;
 
 const webCode = {
   39: [/^\s*Opción 1\s*$/m, "CSS"],
@@ -55,13 +57,17 @@ export function parseLayoutOfficialTest(questionText, solutionText, meta) {
       return { id: optionIds[slot], label };
     });
     const correctLabel = options.find(({ id }) => id === correctOption).label;
+    const note = meta.slug === "b3t10-test-oficial-metodologias-pruebas-colaboracion"
+      ? b3t10OfficialNotes[number]
+      : undefined;
+    const detail = note ? "\n" + (note.startsWith("Nota de revisión:") ? note : "Por qué: " + note) : "";
     questions.push({
       id: `${meta.slug}-${number}`,
       section: "test-oficial",
       prompt: prose(codeStart >= 0 ? promptSource.slice(0, codeStart) : promptSource),
       options,
       correctOption,
-      explanation: `La plantilla del PDF marca la opción ${correctOption.toUpperCase()}: «${correctLabel}».`,
+      explanation: `La plantilla del PDF marca la opción ${correctOption.toUpperCase()}: «${correctLabel}».${detail}`,
       ...(spec ? { code: codeBlock(promptSource.slice(codeStart)), codeLanguage: spec[1] } : {}),
     });
   }

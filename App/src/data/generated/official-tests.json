@@ -37178,5 +37178,1668 @@
         "explanation": "La plantilla del PDF marca la opción B: «S-SDLC (Secure Software Development Liability Control).»."
       }
     ]
+  },
+  {
+    "code": "B3T10",
+    "slug": "b3t10-test-oficial-metodologias-pruebas-colaboracion",
+    "title": "Test oficial Metodologias pruebas colaboracion",
+    "description": "Versión interactiva del test oficial del profesor con soluciones incorporadas.",
+    "focusSections": [
+      "test-oficial"
+    ],
+    "sourceFilename": "Bloque 3/Tema 10/B3T10Test Metodologias pruebas colaboracion.pdf",
+    "assetPath": "/test-oficial/B3T10/b3t10-test-oficial-metodologias-pruebas-colaboracion.pdf",
+    "questions": [
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-1",
+        "section": "test-oficial",
+        "prompt": "¿Qué herramienta CASE permite la definición de otras herramientas CASE?",
+        "options": [
+          {
+            "id": "a",
+            "label": "U-CASE."
+          },
+          {
+            "id": "b",
+            "label": "M-CASE."
+          },
+          {
+            "id": "c",
+            "label": "MetaCASE."
+          },
+          {
+            "id": "d",
+            "label": "I-CASE."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «MetaCASE.».\nPor qué: Una herramienta MetaCASE permite definir el metamodelo, las reglas y las técnicas con las que se construyen otras herramientas CASE."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-2",
+        "section": "test-oficial",
+        "prompt": "¿Qué herramienta permite hacer un seguimiento de errores y bugs?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Jira."
+          },
+          {
+            "id": "b",
+            "label": "FishEye."
+          },
+          {
+            "id": "c",
+            "label": "IntelliJ IDEA."
+          },
+          {
+            "id": "d",
+            "label": "Crucible."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Jira.».\nPor qué: Jira permite registrar incidencias, asignarlas y seguir su estado. FishEye y Crucible se asocian en el temario a la inspección de repositorios y la revisión de código."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-3",
+        "section": "test-oficial",
+        "prompt": "¿Qué herramienta permite comparar diferencias entre versiones de un archivo?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Redmine."
+          },
+          {
+            "id": "b",
+            "label": "JDiff."
+          },
+          {
+            "id": "c",
+            "label": "MDiff."
+          },
+          {
+            "id": "d",
+            "label": "Gerrit."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «JDiff.».\nNota de revisión: el temario incluye JDiff entre las herramientas de comparación. Su caso de uso es comparar versiones de una API Java, no comparar de forma general cualquier archivo."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-4",
+        "section": "test-oficial",
+        "prompt": "¿Qué herramienta permite integración continua?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ant."
+          },
+          {
+            "id": "b",
+            "label": "Gradle."
+          },
+          {
+            "id": "c",
+            "label": "Trac."
+          },
+          {
+            "id": "d",
+            "label": "Jenkins."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Jenkins.».\nPor qué: Jenkins orquesta tareas automatizadas de compilación y prueba tras integrar cambios. Ant y Gradle se centran en construir el proyecto, aunque formen parte de una canalización."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-5",
+        "section": "test-oficial",
+        "prompt": "¿Qué herramienta permite la revisión de código?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Crucible."
+          },
+          {
+            "id": "b",
+            "label": "Bamboo."
+          },
+          {
+            "id": "c",
+            "label": "Lux."
+          },
+          {
+            "id": "d",
+            "label": "Chef."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Crucible.».\nPor qué: Crucible sirve para revisar cambios de código y registrar comentarios durante esa revisión. Bamboo se clasifica en el temario como herramienta de integración."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-6",
+        "section": "test-oficial",
+        "prompt": "¿Qué herramienta permite la revisión de logs?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Grafana."
+          },
+          {
+            "id": "b",
+            "label": "Kibana."
+          },
+          {
+            "id": "c",
+            "label": "Piwik."
+          },
+          {
+            "id": "d",
+            "label": "ATF."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Kibana.».\nPor qué: Kibana permite explorar y visualizar registros indexados, por ejemplo, filtrarlos por periodo o por campos para investigar un evento."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-7",
+        "section": "test-oficial",
+        "prompt": "¿Qué herramienta permite la generación automática de código?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Visual Paradigm."
+          },
+          {
+            "id": "b",
+            "label": "Telegraf."
+          },
+          {
+            "id": "c",
+            "label": "KVM."
+          },
+          {
+            "id": "d",
+            "label": "CruiseControl."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Visual Paradigm.».\nPor qué: Visual Paradigm figura entre las herramientas que generan esqueletos de implementación a partir de modelos, como diagramas de clases UML."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-8",
+        "section": "test-oficial",
+        "prompt": "Respecto al mantenimiento en Métrica v3, señale la respuesta INCORRECTA:",
+        "options": [
+          {
+            "id": "a",
+            "label": "El mantenimiento correctivo está excluido de Métrica v3."
+          },
+          {
+            "id": "b",
+            "label": "El mantenimiento adaptativo son las modificaciones que afectan a los entornos en los que el sistema opera."
+          },
+          {
+            "id": "c",
+            "label": "El mantenimiento perfectivo son las acciones llevadas a cabo para mejorar la calidad interna de los sistemas en cualquiera de sus aspectos."
+          },
+          {
+            "id": "d",
+            "label": "El mantenimiento evolutivo son las incorporaciones, modificaciones y eliminaciones necesarias en un producto software para cubrir la expansión o cambio en las necesidades del usuario."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «El mantenimiento correctivo está excluido de Métrica v3.».\nPor qué: El proceso de mantenimiento de Métrica v3 sí contempla el correctivo, que atiende defectos detectados, además del evolutivo."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-9",
+        "section": "test-oficial",
+        "prompt": "¿Qué herramienta permite la generación automática de documentación en el lenguaje Ruby?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Sphinx."
+          },
+          {
+            "id": "b",
+            "label": "Telegraf."
+          },
+          {
+            "id": "c",
+            "label": "DocFX."
+          },
+          {
+            "id": "d",
+            "label": "YARD."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «YARD.».\nPor qué: YARD obtiene documentación de Ruby a partir del código y de sus anotaciones. Sphinx y DocFX se asocian en el temario a Python y .NET, respectivamente."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-10",
+        "section": "test-oficial",
+        "prompt": "El examen y modificación de un sistema para ser reconstruido de una forma nueva y además derivada de esa nueva forma se conoce como:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ingeniería inversa."
+          },
+          {
+            "id": "b",
+            "label": "Ingeniería directa."
+          },
+          {
+            "id": "c",
+            "label": "Reingeniería."
+          },
+          {
+            "id": "d",
+            "label": "Reestructuración."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Reingeniería.».\nPor qué: La ingeniería inversa analiza y reconstruye una representación del sistema. La reingeniería utiliza ese conocimiento para modificar o reconstruir el sistema en otra forma."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-11",
+        "section": "test-oficial",
+        "prompt": "¿Qué problema del código hace referencia a aquel código mal diseñado candidato a ser reestructurado o refactorizado?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Code smell."
+          },
+          {
+            "id": "b",
+            "label": "Código lasaña."
+          },
+          {
+            "id": "c",
+            "label": "Código espagueti."
+          },
+          {
+            "id": "d",
+            "label": "Código pizza."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Code smell.».\nPor qué: Un code smell es un indicio de un problema de diseño, como duplicación o métodos excesivamente largos. Puede motivar refactorizar aun cuando el programa funcione."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-12",
+        "section": "test-oficial",
+        "prompt": "¿Qué problema del código se conoce como código ravioli?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Es el formado por clases simples y comprensibles que al interactuar entre sí se vuelven muy complejas desde un punto de vista global."
+          },
+          {
+            "id": "b",
+            "label": "Es el compuesto por muchas capas complejas e interconectadas entre sí que ante un cambio en una capa conlleva cambios en otras capas."
+          },
+          {
+            "id": "c",
+            "label": "Es aquel que tiene una arquitectura plana."
+          },
+          {
+            "id": "d",
+            "label": "Es el compuesto por complejas estructuras de control de flujo."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Es el formado por clases simples y comprensibles que al interactuar entre sí se vuelven muy complejas desde un punto de vista global.».\nPor qué: La metáfora ravioli describe piezas pequeñas y simples por separado cuya fragmentación e interacciones vuelven difícil entender el conjunto."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-13",
+        "section": "test-oficial",
+        "prompt": "El proceso de Desarrollo de Sistemas de Información de Métrica v3 incorpora los siguientes procesos:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Análisis del Sistema de Información, Diseño del Sistema de Información y Mantenimiento del Sistema de Información."
+          },
+          {
+            "id": "b",
+            "label": "Estudio de la Viabilidad del Sistema, Construcción del Sistema de Información e Implantación y Aceptación del Sistema."
+          },
+          {
+            "id": "c",
+            "label": "Análisis del Sistema de Información, Seguridad y Aseguramiento de la Calidad."
+          },
+          {
+            "id": "d",
+            "label": "Diseño del Sistema de Información, Construcción del Sistema de Información y Seguridad."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Estudio de la Viabilidad del Sistema, Construcción del Sistema de Información e Implantación y Aceptación del Sistema.».\nPor qué: Desarrollo en Métrica v3 comprende EVS, ASI, DSI, CSI e IAS. La opción reúne tres procesos de ese grupo; mantenimiento e interfaces como Seguridad no pertenecen a la lista."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-14",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de las siguientes es una interfaz Métrica v3?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Gestión de versiones."
+          },
+          {
+            "id": "b",
+            "label": "Planificación de proyectos."
+          },
+          {
+            "id": "c",
+            "label": "Gestión de la configuración."
+          },
+          {
+            "id": "d",
+            "label": "Aseguramiento del nivel de calidad."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Gestión de la configuración.».\nPor qué: La gestión de la configuración se aplica transversalmente para identificar los elementos del sistema y controlar cambios y versiones a lo largo del desarrollo y el mantenimiento."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-15",
+        "section": "test-oficial",
+        "prompt": "Las particiones de equivalencia son una técnica de pruebas de:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Integración."
+          },
+          {
+            "id": "b",
+            "label": "Implantación."
+          },
+          {
+            "id": "c",
+            "label": "Aceptación."
+          },
+          {
+            "id": "d",
+            "label": "Unitarias."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Unitarias.».\nPor qué: En el temario se presenta dentro de las técnicas de caja negra aplicables a pruebas unitarias. Divide los datos en clases que se esperan tratar de forma equivalente; no es exclusiva de ese nivel."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-16",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de las siguientes técnicas de prueba son de caja blanca?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pruebas de comparación."
+          },
+          {
+            "id": "b",
+            "label": "De interfaz."
+          },
+          {
+            "id": "c",
+            "label": "Análisis de los valores límite."
+          },
+          {
+            "id": "d",
+            "label": "Grafo causa-efecto."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «De interfaz.».\nPor qué: El temario incluye la inspección de interfaces de un módulo entre las verificaciones estructurales unitarias. Los valores límite y el grafo causa-efecto se derivan de la especificación."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-17",
+        "section": "test-oficial",
+        "prompt": "Las pruebas que tienen como objetivo verificar el correcto ensamblaje entre los distintos componentes una vez que han sido probados unitariamente con el fin de comprobar que interactúan correctamente a través de sus interfaces:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pruebas unitarias."
+          },
+          {
+            "id": "b",
+            "label": "Pruebas de integración."
+          },
+          {
+            "id": "c",
+            "label": "Pruebas del sistema."
+          },
+          {
+            "id": "d",
+            "label": "Pruebas de regresión."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Pruebas de integración.».\nPor qué: Las pruebas de integración observan cómo se ensamblan los componentes y si sus llamadas, datos y mensajes cruzan correctamente las interfaces."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-18",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de los siguientes tipos de prueba NO pertenecen a las pruebas del sistema?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pruebas de volumen."
+          },
+          {
+            "id": "b",
+            "label": "Pruebas de sobrecarga."
+          },
+          {
+            "id": "c",
+            "label": "Pruebas de entorno."
+          },
+          {
+            "id": "d",
+            "label": "Pruebas de recuperación."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Pruebas de recuperación.».\nPor qué: En la clasificación del tema, volumen, sobrecarga y entorno se listan como pruebas del sistema. La comprobación de procedimientos de copia y recuperación se describe en implantación."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-19",
+        "section": "test-oficial",
+        "prompt": "¿Cuál es el objetivo de las pruebas de regresión?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Eliminar el efecto onda, es decir, comprobar que los cambios sobre un componente de un sistema de información no introducen un comportamiento no deseado o errores adicionales en otros componentes no modificado."
+          },
+          {
+            "id": "b",
+            "label": "Validar que un sistema cumple con el funcionamiento esperado y permitir al usuario de dicho sistema que determine su aceptación, desde el punto de vista de su funcionalidad y rendimiento."
+          },
+          {
+            "id": "c",
+            "label": "Comprobar el funcionamiento correcto del sistema integrado de hardware y software en el entorno de operación."
+          },
+          {
+            "id": "d",
+            "label": "Ejercitar profundamente el sistema comprobando la integración del sistema de información globalmente."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Eliminar el efecto onda, es decir, comprobar que los cambios sobre un componente de un sistema de información no introducen un comportamiento no deseado o errores adicionales en otros componentes no modificado.».\nPor qué: Una regresión ocurre si un cambio rompe un comportamiento que antes funcionaba. Repetir pruebas relevantes permite detectar ese efecto en el componente modificado o en otros."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-20",
+        "section": "test-oficial",
+        "prompt": "¿Qué herramienta de pruebas unitarias del software es para JavaScript?",
+        "options": [
+          {
+            "id": "a",
+            "label": "xUnit."
+          },
+          {
+            "id": "b",
+            "label": "TestNG."
+          },
+          {
+            "id": "c",
+            "label": "QUnit."
+          },
+          {
+            "id": "d",
+            "label": "Postman."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «QUnit.».\nPor qué: QUnit es un marco de pruebas para JavaScript. Agrupa casos y permite expresar aserciones sobre el resultado esperado."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-21",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de los siguientes sistemas de control de versiones tiene una arquitectura centralizada?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Perforce."
+          },
+          {
+            "id": "b",
+            "label": "Bazaar."
+          },
+          {
+            "id": "c",
+            "label": "Mercurial."
+          },
+          {
+            "id": "d",
+            "label": "Darcs."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Perforce.».\nPor qué: El modelo habitual de Perforce Helix Core gira en torno a un servidor que conserva el depósito de versiones; los usuarios trabajan desde espacios asociados."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-22",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de los siguientes sistemas de control de versiones NO es de código abierto?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Perforce."
+          },
+          {
+            "id": "b",
+            "label": "Bazaar."
+          },
+          {
+            "id": "c",
+            "label": "Mercurial."
+          },
+          {
+            "id": "d",
+            "label": "Darcs."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Perforce.».\nPor qué: El producto Perforce que menciona la pregunta se distribuye con licencia propietaria, aunque existan modalidades de uso gratuito."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-23",
+        "section": "test-oficial",
+        "prompt": "En Git, para añadir los cambios del fichero hola.java del directorio de trabajo a la zona de intercambio temporal ejecutaremos:",
+        "options": [
+          {
+            "id": "a",
+            "label": "git commit hola.java."
+          },
+          {
+            "id": "b",
+            "label": "git commit -d hola.java."
+          },
+          {
+            "id": "c",
+            "label": "git add hola.java."
+          },
+          {
+            "id": "d",
+            "label": "git index hola.java."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «git add hola.java.».\nPor qué: git add copia al índice el contenido actual de hola.java. El próximo commit ordinario toma del índice esa versión, no necesariamente la edición posterior del archivo."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-24",
+        "section": "test-oficial",
+        "prompt": "En Git, crear una nueva rama denominada pruebas, ejecutaremos:",
+        "options": [
+          {
+            "id": "a",
+            "label": "git branch."
+          },
+          {
+            "id": "b",
+            "label": "git branch pruebas."
+          },
+          {
+            "id": "c",
+            "label": "git checkout pruebas."
+          },
+          {
+            "id": "d",
+            "label": "git clone pruebas."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «git branch pruebas.».\nPor qué: Con un nombre como argumento, git branch crea una referencia al commit de partida sin cambiar la rama que se tiene activa."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-25",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de las siguientes NO es una plataforma de desarrollo colaborativo de software?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Bitbucket."
+          },
+          {
+            "id": "b",
+            "label": "DevOps."
+          },
+          {
+            "id": "c",
+            "label": "Forja del CTT."
+          },
+          {
+            "id": "d",
+            "label": "GitHub."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «DevOps.».\nPor qué: DevOps agrupa prácticas de colaboración entre desarrollo y operación. No es el nombre de una plataforma concreta de alojamiento o colaboración."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-26",
+        "section": "test-oficial",
+        "prompt": "Las pruebas alfa son pruebas de:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Aceptación."
+          },
+          {
+            "id": "b",
+            "label": "Regresión."
+          },
+          {
+            "id": "c",
+            "label": "Validación."
+          },
+          {
+            "id": "d",
+            "label": "Implantación."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Aceptación.».\nPor qué: Las pruebas alfa son una modalidad de aceptación que se realiza en un entorno controlado del desarrollador con personas distintas de quienes desarrollan el producto."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-27",
+        "section": "test-oficial",
+        "prompt": "Las pruebas de campo son también conocidas como:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pruebas de humo."
+          },
+          {
+            "id": "b",
+            "label": "Pruebas de integración."
+          },
+          {
+            "id": "c",
+            "label": "Pruebas beta."
+          },
+          {
+            "id": "d",
+            "label": "Pruebas alfa."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Pruebas beta.».\nPor qué: En las pruebas beta, usuarios prueban el software en sus propios entornos. De ahí que también se denominen pruebas de campo."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-28",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de las siguientes es un tipo de prueba de implantación?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pruebas de volumen."
+          },
+          {
+            "id": "b",
+            "label": "Pruebas de gestión de copias de seguridad y recuperación."
+          },
+          {
+            "id": "c",
+            "label": "Pruebas de sobrecarga."
+          },
+          {
+            "id": "d",
+            "label": "Pruebas de fiabilidad."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Pruebas de gestión de copias de seguridad y recuperación.».\nPor qué: La implantación comprueba si el sistema se puede operar en el entorno de destino, incluida la capacidad de preservar y recuperar datos según sus procedimientos."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-29",
+        "section": "test-oficial",
+        "prompt": "Las pruebas que consisten en comprobar la correcta implementación de los procedimientos de operación, incluyendo la planificación y control de trabajos y arranque y rearranque del sistema se denominan:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pruebas de entorno."
+          },
+          {
+            "id": "b",
+            "label": "Pruebas de seguridad."
+          },
+          {
+            "id": "c",
+            "label": "Pruebas de backup."
+          },
+          {
+            "id": "d",
+            "label": "Pruebas de operación."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Pruebas de operación.».\nPor qué: Las pruebas de operación comprueban las tareas del funcionamiento cotidiano: planificar trabajos, supervisarlos y arrancar o reiniciar el sistema."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-30",
+        "section": "test-oficial",
+        "prompt": "La técnica de prueba de condiciones límite son un tipo de prueba:",
+        "options": [
+          {
+            "id": "a",
+            "label": "De validación."
+          },
+          {
+            "id": "b",
+            "label": "De aceptación."
+          },
+          {
+            "id": "c",
+            "label": "Unitaria."
+          },
+          {
+            "id": "d",
+            "label": "Regresión."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Unitaria.».\nPor qué: El documento incluye los valores límite entre las técnicas de caja negra aplicables a pruebas unitarias. Seleccionan valores en las fronteras de los rangos y alrededor de ellas."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-31",
+        "section": "test-oficial",
+        "prompt": "¿Qué es Scrum?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Una metodología ágil para el desarrollo de sistemas software."
+          },
+          {
+            "id": "b",
+            "label": "Un gestor de proyectos."
+          },
+          {
+            "id": "c",
+            "label": "Una buena práctica de desarrollo software."
+          },
+          {
+            "id": "d",
+            "label": "Un paradigma de programación."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Una metodología ágil para el desarrollo de sistemas software.».\nPor qué: Scrum organiza trabajo complejo mediante incrementos e inspección y adaptación. La Guía Scrum lo denomina marco de trabajo, aunque la alternativa utilice «metodología»."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-32",
+        "section": "test-oficial",
+        "prompt": "Según Métrica v3, ¿qué tipo de prueba ha de realizarse en primer lugar?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pruebas validación."
+          },
+          {
+            "id": "b",
+            "label": "Pruebas del sistema."
+          },
+          {
+            "id": "c",
+            "label": "Pruebas de aceptación."
+          },
+          {
+            "id": "d",
+            "label": "Pruebas de implantación."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Pruebas del sistema.».\nNota de revisión: las pruebas del sistema preceden a las de implantación y aceptación, pero Métrica v3 también sitúa las unitarias y de integración antes de probar el sistema completo."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-33",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de las siguientes herramientas para pruebas de software está dirigida a aplicaciones web?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Cypress."
+          },
+          {
+            "id": "b",
+            "label": "JMeter."
+          },
+          {
+            "id": "c",
+            "label": "Postman."
+          },
+          {
+            "id": "d",
+            "label": "TestNG."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Cypress.».\nPor qué: Cypress permite automatizar comprobaciones de una aplicación web en el navegador, incluida la interacción con la interfaz y la verificación de sus resultados."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-34",
+        "section": "test-oficial",
+        "prompt": "¿Cuál de las siguientes herramientas NO está enfocada a las pruebas unitarias?",
+        "options": [
+          {
+            "id": "a",
+            "label": "TestNG."
+          },
+          {
+            "id": "b",
+            "label": "Mockito."
+          },
+          {
+            "id": "c",
+            "label": "PyUnit."
+          },
+          {
+            "id": "d",
+            "label": "Cucumber."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Cucumber.».\nPor qué: Cucumber se orienta a describir y ejecutar ejemplos de comportamiento, habitualmente mediante escenarios Gherkin, no a ser un marco específico de pruebas unitarias."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-35",
+        "section": "test-oficial",
+        "prompt": "Nexus 3 es:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Una herramienta de IaC."
+          },
+          {
+            "id": "b",
+            "label": "Un servidor de integración continua."
+          },
+          {
+            "id": "c",
+            "label": "Un repositorio de artefactos."
+          },
+          {
+            "id": "d",
+            "label": "Una herramienta de monitorización."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Un repositorio de artefactos.».\nPor qué: Nexus Repository aloja paquetes y resultados de compilación para que otros procesos puedan publicarlos, versionarlos o descargarlos."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-36",
+        "section": "test-oficial",
+        "prompt": "Según Métrica v3, ¿qué tipo de pruebas son las que permiten comprobar el funcionamiento correcto del sistema integrado de hardware y software en el entorno de operación, y permitir al usuario que, desde el punto de vista de operación, realice la aceptación del sistema una vez instalado en su entorno real?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pruebas integración."
+          },
+          {
+            "id": "b",
+            "label": "Pruebas del implantación."
+          },
+          {
+            "id": "c",
+            "label": "Pruebas de aceptación."
+          },
+          {
+            "id": "d",
+            "label": "Pruebas de regresión."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Pruebas del implantación.».\nPor qué: Estas pruebas comprueban el conjunto de hardware y software en su entorno de operación real, atendiendo a los requisitos necesarios para implantarlo."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-37",
+        "section": "test-oficial",
+        "prompt": "¿Cómo se denominan las pruebas de caja negra permiten descubrir errores de implementación mediante la introducción de datos al azar, inválidos o malformados?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Pruebas de humo."
+          },
+          {
+            "id": "b",
+            "label": "Pruebas lazy."
+          },
+          {
+            "id": "c",
+            "label": "Fuzzy testing."
+          },
+          {
+            "id": "d",
+            "label": "Pruebas de implementación."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Fuzzy testing.».\nPor qué: La denominación habitual es fuzz testing o fuzzing. La técnica usa entradas inesperadas para observar si el programa responde de manera robusta."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-38",
+        "section": "test-oficial",
+        "prompt": "Testlink es:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Un repositorio de objetos."
+          },
+          {
+            "id": "b",
+            "label": "Un servidor de integración continua."
+          },
+          {
+            "id": "c",
+            "label": "Una solución para la construcción de proyectos."
+          },
+          {
+            "id": "d",
+            "label": "Una herramienta para gestión de pruebas."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Una herramienta para gestión de pruebas.».\nPor qué: TestLink sirve para administrar casos y planes de prueba, registrar ejecuciones y consultar resultados. La gestión es distinta de ejecutar pruebas unitarias por sí misma."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-39",
+        "section": "test-oficial",
+        "prompt": "La plataforma de control de versiones de Microsoft es:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Plastic SCM."
+          },
+          {
+            "id": "b",
+            "label": "Azure Devops Server."
+          },
+          {
+            "id": "c",
+            "label": "Azure CVS Server."
+          },
+          {
+            "id": "d",
+            "label": "Bazaar."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Azure Devops Server.».\nPor qué: Azure DevOps Server es la edición que puede alojar una organización y que incorpora repositorios y servicios para coordinar el trabajo de desarrollo."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-40",
+        "section": "test-oficial",
+        "prompt": "En Git, ¿cuál de los siguientes NO es un estado en el que se puedan encontrar los archivos del usuario?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Rastreado."
+          },
+          {
+            "id": "b",
+            "label": "Modificado."
+          },
+          {
+            "id": "c",
+            "label": "Confirmado."
+          },
+          {
+            "id": "d",
+            "label": "Preparado."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Rastreado.».\nPor qué: El temario distingue la categoría de seguimiento de los estados que lista: modificado, preparado y confirmado. Un archivo rastreado puede pasar por esos estados."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-41",
+        "section": "test-oficial",
+        "prompt": "En Git, selecciona la respuesta correcta en relación con la ejecución del comando git init:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Crea el directorio oculto .git que contiene la base de datos donde se registran los cambios en el repositorio."
+          },
+          {
+            "id": "b",
+            "label": "Inicia el servidor de base de datos."
+          },
+          {
+            "id": "c",
+            "label": "Levanta un repositorio."
+          },
+          {
+            "id": "d",
+            "label": "Descarga ficheros de un repositorio remoto."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Crea el directorio oculto .git que contiene la base de datos donde se registran los cambios en el repositorio.».\nPor qué: En un repositorio no bare, git init inicializa habitualmente .git, donde Git guarda los objetos y metadatos. No confirma por sí solo los archivos del proyecto."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-42",
+        "section": "test-oficial",
+        "prompt": "En Git, para copiar un repositorio ubicado en miservidor, se debe ejecutar el comando:",
+        "options": [
+          {
+            "id": "a",
+            "label": "git copy miservidor."
+          },
+          {
+            "id": "b",
+            "label": "git clone miservidor."
+          },
+          {
+            "id": "c",
+            "label": "git pull miservidor."
+          },
+          {
+            "id": "d",
+            "label": "git checkout miservidor."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «git clone miservidor.».\nPor qué: git clone crea un repositorio local a partir del indicado y obtiene su historial. git init, en cambio, no copia ese repositorio."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-43",
+        "section": "test-oficial",
+        "prompt": "El proceso que consiste en mejorar el código una vez escrito cambiando su estructura interna sin modificar su comportamiento externo se denomina:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Ofuscación."
+          },
+          {
+            "id": "b",
+            "label": "Encapsular."
+          },
+          {
+            "id": "c",
+            "label": "Refactorización."
+          },
+          {
+            "id": "d",
+            "label": "Comprimir."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Refactorización.».\nPor qué: Refactorizar cambia el diseño interno, por ejemplo para eliminar duplicación, con la condición de preservar el comportamiento observable."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-44",
+        "section": "test-oficial",
+        "prompt": "¿Qué tipo de migración de aplicaciones consiste en sustituir la aplicación de forma completa por una o varias aplicaciones nuevas?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Retirada."
+          },
+          {
+            "id": "b",
+            "label": "Refronting."
+          },
+          {
+            "id": "c",
+            "label": "Refactoring."
+          },
+          {
+            "id": "d",
+            "label": "Replacement."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Replacement.».\nPor qué: Replacement sustituye el sistema existente por uno o varios nuevos. No se limita a trasladar los mismos binarios a otra infraestructura."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-45",
+        "section": "test-oficial",
+        "prompt": "¿Qué tipo de migración de aplicaciones consiste en mover la aplicación de un entorno hardware a otro entorno más moderno, sin modificar el código ni la arquitectura?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Refacing."
+          },
+          {
+            "id": "b",
+            "label": "Rearchiteting."
+          },
+          {
+            "id": "c",
+            "label": "Rehosting."
+          },
+          {
+            "id": "d",
+            "label": "Retain."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Rehosting.».\nPor qué: Rehosting cambia dónde se ejecuta la aplicación y conserva esencialmente su código y arquitectura, a diferencia de una migración que rediseña sus componentes."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-46",
+        "section": "test-oficial",
+        "prompt": "El tipo de migración de aplicaciones interoperation consiste en:",
+        "options": [
+          {
+            "id": "a",
+            "label": "No migrar una aplicación a la nube."
+          },
+          {
+            "id": "b",
+            "label": "Encapsular la aplicación o algunos de sus componentes para que sean utilizados por otras aplicaciones o infraestructura con tecnología más moderna."
+          },
+          {
+            "id": "c",
+            "label": "Modificar únicamente la interfaz gráfica de una aplicación, sin necesidad de reescribir la aplicación completa."
+          },
+          {
+            "id": "d",
+            "label": "Desarrollar de nuevo la aplicación utilizando nuevos paradigmas de programación."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Encapsular la aplicación o algunos de sus componentes para que sean utilizados por otras aplicaciones o infraestructura con tecnología más moderna.».\nPor qué: El wrapping, denominado aquí interoperation, añade una capa que permite a un sistema nuevo usar componentes existentes sin reescribirlos."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-47",
+        "section": "test-oficial",
+        "prompt": "En Scrum, ¿qué es el backlog del producto?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Son los requisitos del proyecto software pendientes de hacer."
+          },
+          {
+            "id": "b",
+            "label": "Son los requisitos del proyecto software ya implementados."
+          },
+          {
+            "id": "c",
+            "label": "Son los requisitos del proyecto software a desarrollar en el siguiente sprint."
+          },
+          {
+            "id": "d",
+            "label": "Son los requisitos del proyecto software no planificados para las siguientes iteraciones."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Son los requisitos del proyecto software pendientes de hacer.».\nPor qué: El Product Backlog es la lista ordenada y cambiante de trabajo necesario para mejorar el producto. No debe confundirse con el trabajo que se selecciona para un sprint."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-48",
+        "section": "test-oficial",
+        "prompt": "En Extreme Programming, NO es un rol:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Consultor."
+          },
+          {
+            "id": "b",
+            "label": "Tester."
+          },
+          {
+            "id": "c",
+            "label": "Tracker."
+          },
+          {
+            "id": "d",
+            "label": "Usuario."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Usuario.».\nPor qué: El temario enumera papeles de XP como cliente, programador y tester. «Usuario» no aparece en su lista de roles diferenciados."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-49",
+        "section": "test-oficial",
+        "prompt": "¿Qué proceso de Métrica v3 tiene como propósito analizar un conjunto concreto de necesidades, con la idea de proponer una solución a corto plazo. Los criterios con los que se hace esta propuesta no serán estratégicos sino tácticos y relacionados con aspectos económicos, técnicos, legales y operativos?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Análisis de Sistema de Información."
+          },
+          {
+            "id": "b",
+            "label": "Planificación del Sistema de Información."
+          },
+          {
+            "id": "c",
+            "label": "Estudio de la Viabilidad del Sistema."
+          },
+          {
+            "id": "d",
+            "label": "Diseño del Sistema de Información."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Estudio de la Viabilidad del Sistema.».\nPor qué: El EVS compara soluciones a una necesidad acotada y evalúa su viabilidad económica, técnica, legal y operativa antes de proponer una alternativa."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-50",
+        "section": "test-oficial",
+        "prompt": "Métrica v3, contempla los siguientes tipos de mantenimiento:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Perfectivo y evolutivo."
+          },
+          {
+            "id": "b",
+            "label": "Adaptativo y perfectivo."
+          },
+          {
+            "id": "c",
+            "label": "Adaptativo y correctivo."
+          },
+          {
+            "id": "d",
+            "label": "Correctivo y evolutivo."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Correctivo y evolutivo.».\nPor qué: Métrica v3 trata en su proceso MSI las correcciones de defectos y las evoluciones por cambios de necesidades. Otras taxonomías de mantenimiento pueden incluir más tipos."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-51",
+        "section": "test-oficial",
+        "prompt": "En Git, el fichero en que se indican aquellos ficheros que NO deben ser tenidos en cuenta en el control de versiones se denomina:",
+        "options": [
+          {
+            "id": "a",
+            "label": ".gitignore."
+          },
+          {
+            "id": "b",
+            "label": ".gitexclude."
+          },
+          {
+            "id": "c",
+            "label": ".gituntruck."
+          },
+          {
+            "id": "d",
+            "label": ".gitread."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «.gitignore.».\nPor qué: Un .gitignore define patrones para omitir archivos no rastreados, como resultados locales de compilación. No deja de rastrear por sí solo un archivo ya versionado."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-52",
+        "section": "test-oficial",
+        "prompt": "¿Qué significa en Git hacer un checkout?",
+        "options": [
+          {
+            "id": "a",
+            "label": "La acción de descargar una rama de un repositorio central."
+          },
+          {
+            "id": "b",
+            "label": "La acción de cambiar de una rama a otra."
+          },
+          {
+            "id": "c",
+            "label": "La acción de subir una rama a un repositorio remoto."
+          },
+          {
+            "id": "d",
+            "label": "La acción de eliminar todos los cambios desde el último commit."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «La acción de cambiar de una rama a otra.».\nPor qué: Un uso de git checkout es cambiar la rama activa y actualizar el árbol de trabajo. El comando admite también otras formas que actúan sobre archivos."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-53",
+        "section": "test-oficial",
+        "prompt": "¿Qué significa en Git hacer un reset?",
+        "options": [
+          {
+            "id": "a",
+            "label": "La acción de descargar una rama de un repositorio central."
+          },
+          {
+            "id": "b",
+            "label": "La acción de cambiar de una rama a otra."
+          },
+          {
+            "id": "c",
+            "label": "La acción de subir una rama a un repositorio remoto."
+          },
+          {
+            "id": "d",
+            "label": "La acción de eliminar todos los cambios desde el último commit."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «La acción de eliminar todos los cambios desde el último commit.».\nNota de revisión: git reset tiene distintas modalidades; no todas descartan cambios del árbol de trabajo. La formulación de la opción no describe el comando en general."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-54",
+        "section": "test-oficial",
+        "prompt": "En Git, ¿qué comando permite guardar directamente los cambios del directorio de trabajo en el HEAD sin hacer uso del área de preparación?",
+        "options": [
+          {
+            "id": "a",
+            "label": "git commit -s."
+          },
+          {
+            "id": "b",
+            "label": "git commit -a."
+          },
+          {
+            "id": "c",
+            "label": "git add -a."
+          },
+          {
+            "id": "d",
+            "label": "git add -s."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «git commit -a.».\nPor qué: La opción -a prepara automáticamente modificaciones y eliminaciones de archivos rastreados y luego confirma. Se evita un git add manual, no el índice interno; los archivos nuevos no se incluyen solos."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-55",
+        "section": "test-oficial",
+        "prompt": "La interfaz de Gestión de la Configuración consiste en:",
+        "options": [
+          {
+            "id": "a",
+            "label": "La aplicación de procedimientos administrativos y técnicos durante el desarrollo del sistema de información y su posterior mantenimiento."
+          },
+          {
+            "id": "b",
+            "label": "El análisis de los riesgos para el diseño y desarrollo de sistemas de información seguros."
+          },
+          {
+            "id": "c",
+            "label": "Proporcionar un marco común de referencia para la definición y puesta en marcha de planes específicos de aseguramiento de calidad aplicables a proyectos concretos."
+          },
+          {
+            "id": "d",
+            "label": "La planificación, el seguimiento y control de las actividades y de los recursos humanos y materiales que intervienen en el desarrollo de un sistema de información."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «La aplicación de procedimientos administrativos y técnicos durante el desarrollo del sistema de información y su posterior mantenimiento.».\nPor qué: La interfaz aplica procedimientos técnicos y administrativos para identificar versiones y controlar sus cambios durante el desarrollo y el mantenimiento."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-56",
+        "section": "test-oficial",
+        "prompt": "¿Qué es SandCastle?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Una herramienta para la ejecución de pruebas del sistema."
+          },
+          {
+            "id": "b",
+            "label": "Una biblioteca de Java para la gestión de las pruebas de un sistema."
+          },
+          {
+            "id": "c",
+            "label": "Un gestor de paquetes para macOS."
+          },
+          {
+            "id": "d",
+            "label": "Una herramienta de generación automática de la documentación del código fuente."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Una herramienta de generación automática de la documentación del código fuente.».\nPor qué: Sandcastle se usa para generar documentación de referencia de .NET a partir de ensamblados y comentarios XML de documentación."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-57",
+        "section": "test-oficial",
+        "prompt": "En relación a DevOps y a CI/CD, señale la respuesta correcta:",
+        "options": [
+          {
+            "id": "a",
+            "label": "La entrega continua permite desplegar el sistema en el entorno de producción."
+          },
+          {
+            "id": "b",
+            "label": "El despliegue continuo permite desplegar el sistema en el entorno de preproducción."
+          },
+          {
+            "id": "c",
+            "label": "DevOps incluye una última fase de monitorización del sistema en el entorno de producción."
+          },
+          {
+            "id": "d",
+            "label": "La integración continua no permite automatizar el análisis estático del código fuente del sistema."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «DevOps incluye una última fase de monitorización del sistema en el entorno de producción.».\nPor qué: La monitorización en producción aporta señales sobre el servicio una vez desplegado. En DevOps, esa información vuelve al equipo para orientar cambios posteriores."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-58",
+        "section": "test-oficial",
+        "prompt": "CI/CD aporta una serie de ventajas, ¿cuál de las siguientes NO es una de ellas?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Mejora la calidad del código fuente."
+          },
+          {
+            "id": "b",
+            "label": "Los incrementos del código fuente suponen un bajo riesgo."
+          },
+          {
+            "id": "c",
+            "label": "Reduce el time to market."
+          },
+          {
+            "id": "d",
+            "label": "Aumenta el coste económico al basarse en metodologías ágiles."
+          }
+        ],
+        "correctOption": "d",
+        "explanation": "La plantilla del PDF marca la opción D: «Aumenta el coste económico al basarse en metodologías ágiles.».\nPor qué: La automatización requiere inversión, pero aumentar el coste no es una ventaja de CI/CD. Sus objetivos incluyen reducir tareas manuales y acortar el tiempo hasta recibir información sobre un cambio."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-59",
+        "section": "test-oficial",
+        "prompt": "NO es una herramienta para la gestión de la configuración:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Artifactory."
+          },
+          {
+            "id": "b",
+            "label": "Puppet."
+          },
+          {
+            "id": "c",
+            "label": "Chef."
+          },
+          {
+            "id": "d",
+            "label": "Vagrant."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «Artifactory.».\nPor qué: Artifactory se clasifica como repositorio de paquetes y artefactos generados. No tiene como propósito principal aplicar una configuración a los entornos."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-60",
+        "section": "test-oficial",
+        "prompt": "¿Cuál es el propósito de SonarQube?",
+        "options": [
+          {
+            "id": "a",
+            "label": "El análisis dinámico de la calidad del código fuente."
+          },
+          {
+            "id": "b",
+            "label": "El análisis estático de la calidad del código fuente."
+          },
+          {
+            "id": "c",
+            "label": "El análisis estático de la calidad del código objeto."
+          },
+          {
+            "id": "d",
+            "label": "El análisis dinámico de la calidad del código objeto."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «El análisis estático de la calidad del código fuente.».\nPor qué: SonarQube examina propiedades del código sin tener que ejecutar la aplicación como parte del análisis. Puede señalar problemas de calidad y mantenibilidad."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-61",
+        "section": "test-oficial",
+        "prompt": "Scrum define una serie de roles. Indique cuál de los siguientes NO es uno de ellos:",
+        "options": [
+          {
+            "id": "a",
+            "label": "Scrum Master."
+          },
+          {
+            "id": "b",
+            "label": "Scrum Team."
+          },
+          {
+            "id": "c",
+            "label": "Stakeholders."
+          },
+          {
+            "id": "d",
+            "label": "Product Owner."
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «Stakeholders.».\nPor qué: Stakeholders son personas interesadas que colaboran, por ejemplo, en la Sprint Review. La Guía Scrum distingue sus aportaciones de las responsabilidades del Scrum Team."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-62",
+        "section": "test-oficial",
+        "prompt": "¿Qué tienen en común las siguientes tecnologías y/o programas: GIT, SVN, Mercurial, CVS?",
+        "options": [
+          {
+            "id": "a",
+            "label": "Todos son sistemas de gestión de publicación web (Gestores de contenidos)."
+          },
+          {
+            "id": "b",
+            "label": "Todos son software de control de versiones."
+          },
+          {
+            "id": "c",
+            "label": "Todas son tecnologías desarrolladas en la Administración Pública española."
+          },
+          {
+            "id": "d",
+            "label": "Todos son sistemas de gestión de bases de datos"
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «Todos son software de control de versiones.».\nPor qué: Todos conservan un historial de revisiones de archivos. Se diferencian en la arquitectura: Git y Mercurial son distribuidos; CVS y SVN suelen centralizar el historial."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-63",
+        "section": "test-oficial",
+        "prompt": "Dos programadores están trabajando en funcionalidades y ramas distintas. ¿Qué operación del sistema de control de versiones Git permitirá mezclar ambas funcionalidades?",
+        "options": [
+          {
+            "id": "a",
+            "label": "git reset"
+          },
+          {
+            "id": "b",
+            "label": "git checkout"
+          },
+          {
+            "id": "c",
+            "label": "git merge"
+          },
+          {
+            "id": "d",
+            "label": "git stash"
+          }
+        ],
+        "correctOption": "c",
+        "explanation": "La plantilla del PDF marca la opción C: «git merge».\nPor qué: git merge incorpora a la rama actual el historial de otra rama. Si los cambios son incompatibles en la misma zona, hay que resolver los conflictos antes de terminar la fusión."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-64",
+        "section": "test-oficial",
+        "prompt": "Suponiendo el uso de SCRUM, si durante un sprint, se da cuenta de que se está aplicando una mala práctica que puede enlentecer el proyecto, ¿en qué reunión comentará esa mala práctica, para buscar la mejora continua y evitar aplicarla en los siguientes sprints?",
+        "options": [
+          {
+            "id": "a",
+            "label": "En la Sprint Review."
+          },
+          {
+            "id": "b",
+            "label": "En la Sprint Retrospective."
+          },
+          {
+            "id": "c",
+            "label": "En la Sprint Planning."
+          },
+          {
+            "id": "d",
+            "label": "En la Daily Scrum."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «En la Sprint Retrospective.».\nPor qué: La Sprint Retrospective inspecciona el modo de trabajar y acuerda mejoras para elevar calidad y efectividad en el siguiente ciclo."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-65",
+        "section": "test-oficial",
+        "prompt": "En relación con SCRUM, ¿en qué reunión se deciden los ítems del Product Backlog que formarán parte del Sprint Backlog?",
+        "options": [
+          {
+            "id": "a",
+            "label": "En la Sprint Planning."
+          },
+          {
+            "id": "b",
+            "label": "En la Sprint Review."
+          },
+          {
+            "id": "c",
+            "label": "En la Daily Scrum."
+          },
+          {
+            "id": "d",
+            "label": "En la Sprint Retrospective."
+          }
+        ],
+        "correctOption": "a",
+        "explanation": "La plantilla del PDF marca la opción A: «En la Sprint Planning.».\nPor qué: En Sprint Planning, los Developers seleccionan con el Product Owner los elementos a realizar y acuerdan cómo abordarlos para cumplir el objetivo."
+      },
+      {
+        "id": "b3t10-test-oficial-metodologias-pruebas-colaboracion-66",
+        "section": "test-oficial",
+        "prompt": "Según SCRUM, ¿en qué reunión se inspecciona el resultado del sprint y se verifica si el incremento de producto satisface las expectativas del propietario del producto?",
+        "options": [
+          {
+            "id": "a",
+            "label": "En la Sprint Planning."
+          },
+          {
+            "id": "b",
+            "label": "En la Sprint Review."
+          },
+          {
+            "id": "c",
+            "label": "En la Daily Scrum."
+          },
+          {
+            "id": "d",
+            "label": "En la Sprint Retrospective."
+          }
+        ],
+        "correctOption": "b",
+        "explanation": "La plantilla del PDF marca la opción B: «En la Sprint Review.».\nPor qué: La Sprint Review inspecciona el resultado con las partes interesadas y permite adaptar el Product Backlog. No es la reunión para examinar cómo trabajó internamente el equipo."
+      }
+    ]
   }
 ]

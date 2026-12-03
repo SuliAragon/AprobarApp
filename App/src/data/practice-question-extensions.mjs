@@ -3,6 +3,7 @@ import { b3t7PracticeEntries } from "./b3t7-practice-entries.mjs";
 import { b3t6QuestionBank } from "./b3t6-practice.mjs";
 import { b1t7QuestionBank } from "./b1t7-practice.mjs";
 import { b3t8QuestionBank, b3t9QuestionBank } from "./b3t8-b3t9-practice.mjs";
+import { b3t10QuestionBank } from "./b3t10-practice.mjs";
 
 const optionIds = ["a", "b", "c", "d"];
 
@@ -25,6 +26,7 @@ export const practiceQuestionExtensionsByCode = {
   B3T7: [],
   B3T8: b3t8QuestionBank,
   B3T9: b3t9QuestionBank,
+  B3T10: b3t10QuestionBank,
   B1T6: [],
   B1T3: [
     question("b1t3-practice-01", "marco-constitucional-y-composicion", "Segun el articulo 97 de la Constitucion, el Gobierno ejerce:", ["La funcion jurisdiccional y la potestad legislativa", "La funcion ejecutiva y la potestad reglamentaria", "Solo la direccion de la Administracion civil", "La representacion ordinaria de las Cortes"], 1, "El articulo 97 atribuye al Gobierno la direccion de la politica interior y exterior, la Administracion civil y militar y la defensa del Estado; tambien le atribuye la funcion ejecutiva y la potestad reglamentaria."),
