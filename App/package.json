@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
+    "sync:simulations": "node scripts/sync-temario.mjs --simulations-only",
     "predev": "node scripts/sync-temario.mjs",
     "dev": "astro dev",
     "prebuild": "node scripts/sync-temario.mjs",

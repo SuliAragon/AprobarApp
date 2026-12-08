@@ -1,7 +1,29 @@
+import { b2t3OfficialNotes } from "./b2t3-official-explanations.mjs";
 import { b3t10OfficialNotes } from "./b3t10-official-explanations.mjs";
+import { b3t8OfficialNotes } from "./b3t8-official-explanations.mjs";
+import { b3t9OfficialNotes } from "./b3t9-official-explanations.mjs";
+import { blockFourOfficialNotes } from "./bloque-4-official-notes.mjs";
+import { formatOfficialExplanation } from "./official-question-note.mjs";
+
+const reviews = {
+  ...blockFourOfficialNotes,
+  "b2t3-test-oficial-estructuras-de-datos": b2t3OfficialNotes,
+  "b3t8-test-oficial-aplicaciones-web": b3t8OfficialNotes,
+  "b3t9-test-oficial-accesibilidad": b3t9OfficialNotes,
+  "b3t10-test-oficial-metodologias-pruebas-colaboracion": b3t10OfficialNotes,
+};
 
 const optionIds = ["a", "b", "c", "d"];
-const pageFurniture = /^(?:B3T(?:8|9|10)\s+test\s+(?:APLICACIONES WEB|ACCESIBILIDAD Y SEGURIDAD|METODOLOGÍAS, PRUEBAS Y COLABORACIÓN)\s+TAI|PABLO ARELLANO\s+www\.theglobeformacion\.com\s+Página \d+)$/i;
+const pageFurniture = /^(?:(?:B2T3|B3T(?:8|9|10))\s+test\s+(?:ESTRUCTURAS DE DATOS|APLICACIONES WEB|ACCESIBILIDAD Y SEGURIDAD|METODOLOGÍAS, PRUEBAS Y COLABORACIÓN)\s+TAI|PABLO ARELLANO\s+www\.theglobeformacion\.com\s+Página \d+)$/i;
+const blockFourHeader = /^B4T\d+\s+test\s+.+\s+TAI$/i;
+
+// Superscripts verified against the printed test; pdftotext flattens them.
+const dataStructuresMath = {
+  19: { "O(n3).": "O(n³).", "O(n2).": "O(n²)." },
+  27: { "2i-1": "2ⁱ⁻¹", "2i": "2ⁱ", "2i- 1": "2ⁱ- 1" },
+  29: { N2: "N²" },
+};
+const subnetExponents = { 11: /^2(16|24)\b/, 14: /^2(10|12|20|22)\b/ };
 
 const webCode = {
   39: [/^\s*Opción 1\s*$/m, "CSS"],
@@ -34,8 +56,8 @@ export function parseLayoutOfficialTest(questionText, solutionText, meta) {
   }
   if (!answers.size) return { ...meta, questions };
 
-  const body = questionText.split(/[\n\f]/).filter((line) => !pageFurniture.test(line.trim())).join("\n");
-  const starts = [...body.matchAll(/^(\d+)\.[ \t]+/gm)];
+  const body = questionText.split(/[\n\f]/).filter((line) => !pageFurniture.test(line.trim()) && !blockFourHeader.test(line.trim())).join("\n");
+  const starts = [...body.matchAll(/^[ \t]*(\d+)\.[ \t]+/gm)];
   for (const [index, start] of starts.entries()) {
     const number = Number(start[1]);
     const correctOption = answers.get(number);
@@ -54,20 +76,21 @@ export function parseLayoutOfficialTest(questionText, solutionText, meta) {
       const label = meta.code === "B3T8" && number === 72
         ? text.normalize("NFC").replace(/\n +/g, "\n    ")
         : prose(text);
-      return { id: optionIds[slot], label };
+      if (meta.code === "B4T7" && subnetExponents[number]) {
+        return { id: optionIds[slot], label: label.replace(subnetExponents[number], (_, exponent) =>
+          "2" + [...exponent].map((digit) => "⁰¹²³⁴⁵⁶⁷⁸⁹"[Number(digit)]).join("")) };
+      }
+      return { id: optionIds[slot], label: (meta.code === "B2T3" && dataStructuresMath[number]?.[label]) || label };
     });
     const correctLabel = options.find(({ id }) => id === correctOption).label;
-    const note = meta.slug === "b3t10-test-oficial-metodologias-pruebas-colaboracion"
-      ? b3t10OfficialNotes[number]
-      : undefined;
-    const detail = note ? "\n" + (note.startsWith("Nota de revisión:") ? note : "Por qué: " + note) : "";
+    const note = reviews[meta.slug]?.[number];
     questions.push({
       id: `${meta.slug}-${number}`,
       section: "test-oficial",
       prompt: prose(codeStart >= 0 ? promptSource.slice(0, codeStart) : promptSource),
       options,
       correctOption,
-      explanation: `La plantilla del PDF marca la opción ${correctOption.toUpperCase()}: «${correctLabel}».${detail}`,
+      explanation: formatOfficialExplanation(meta.code, correctOption, correctLabel, note),
       ...(spec ? { code: codeBlock(promptSource.slice(codeStart)), codeLanguage: spec[1] } : {}),
     });
   }

@@ -1,8 +1,9 @@
 import { spawnSync } from "node:child_process";
-import { cpSync, existsSync, mkdirSync, readdirSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { basename, dirname, extname, join, relative, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { extractOfficialAnswerKey, parseOfficialTestText } from "./lib/official-tests-parser.mjs";
+import { parseAcademySimulation, parseSimulationPracticalParts } from "./lib/academy-simulation.mjs";
 import { buildTemarioCatalog, getTemarioResourceMetadata, isSupportedTemarioFile } from "./lib/temario-catalog.mjs";
 
 const projectRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -18,6 +19,8 @@ const simulationSourceDirs = [resolve(officialSourceDir, "Simulacros"), resolve(
 const simulationPublicDir = resolve(projectRoot, "public", "simulacros");
 const simulationManifestFile = resolve(projectRoot, "src", "data", "generated", "simulacros.json");
 const interactiveSimulationsFile = resolve(projectRoot, "src", "data", "generated", "interactive-simulacros.json");
+const blockFourOnly = process.argv.includes("--block-4-only");
+const inBlockFour = (path) => relative(sourceDir, path).startsWith("Bloque 4/");
 
 function slugify(value) {
   return value
@@ -102,6 +105,13 @@ function prettifySimulationFilename(filename) {
 
 function writeJsonFile(filePath, value) {
   writeFileSync(filePath, `${JSON.stringify(value, null, 2)}\n`);
+}
+
+function writeTemarioManifest(filePath, value) {
+  const kept = blockFourOnly && existsSync(filePath)
+    ? JSON.parse(readFileSync(filePath, "utf8")).filter(({ code }) => !/^B4T\d+$/.test(code))
+    : [];
+  writeJsonFile(filePath, [...kept, ...value]);
 }
 
 const simulationQuestionRepairs = {
@@ -218,6 +228,104 @@ function repairSimulationQuestions(parsed, slug, officialAnswers) {
     .map(([, question]) => question);
 }
 
+function syncSimulations() {
+  mkdirSync(simulationPublicDir, { recursive: true });
+  mkdirSync(dirname(simulationManifestFile), { recursive: true });
+  mkdirSync(dirname(interactiveSimulationsFile), { recursive: true });
+  const simulationFiles = simulationSourceDirs.flatMap((directory) =>
+    existsSync(directory)
+      ? collectFilesRecursively(directory)
+          .filter((file) => [".pdf", ".doc", ".docx"].includes(extname(file).toLowerCase()) && /^simulacro[_\s-]*\d+/i.test(basename(file)))
+          .map((filePath) => ({ filePath, sourceDirectory: directory }))
+      : [],
+  ).sort((left, right) => left.filePath.localeCompare(right.filePath, "es"));
+
+  const simulationsManifest = simulationFiles.map(({ filePath, sourceDirectory }) => {
+    const relativePath = relative(sourceDirectory, filePath);
+    const extension = extname(filePath).toLowerCase();
+    const title = prettifySimulationFilename(basename(relativePath));
+    const slug = slugify(title);
+    const destinationName = `${slug}${extension}`;
+
+    cpSync(filePath, join(simulationPublicDir, destinationName), { force: true });
+
+    return {
+      slug,
+      title,
+      sourceFilename: relativePath,
+      assetPath: `/simulacros/${destinationName}`,
+    };
+  });
+
+  writeJsonFile(simulationManifestFile, simulationsManifest);
+  console.log(`[sync-temario] Sincronizados ${simulationsManifest.length} simulacros globales.`);
+
+  const interactiveSimulations = [];
+  let simulationParserUnavailable = false;
+
+  for (const simulation of simulationsManifest) {
+    if (!simulation.assetPath.endsWith(".pdf")) {
+      continue;
+    }
+
+    const source = simulationFiles.find(({ filePath, sourceDirectory }) =>
+      relative(sourceDirectory, filePath) === simulation.sourceFilename,
+    );
+
+    if (!source) {
+      continue;
+    }
+
+    // The academy simulations put answer options in side-by-side columns. Keeping
+    // the PDF layout prevents pdftotext from merging those options into one line.
+    const extraction = spawnSync("pdftotext", ["-layout", source.filePath, "-"], { encoding: "utf8" });
+
+    if (extraction.status !== 0 || extraction.error) {
+      if (extraction.error?.code === "ENOENT") {
+        simulationParserUnavailable = true;
+        break;
+      }
+
+      console.warn(`[sync-temario] No se pudo extraer el simulacro ${simulation.sourceFilename}.`);
+      continue;
+    }
+
+    const meta = {
+      code: "SIMULACRO",
+      slug: simulation.slug,
+      title: simulation.title,
+      description: "Simulacro global de la academia con correccion inmediata y plantilla integrada.",
+    };
+    // Preserve published imports; newer PDFs use the reserve-aware importer.
+    const strictImport = Number(simulation.slug.split("-")[1]) >= 5;
+    const parsed = strictImport ? parseAcademySimulation(extraction.stdout, meta) : parseOfficialTestText(extraction.stdout, meta);
+    const questions = strictImport ? parsed.questions : repairSimulationQuestions(parsed, simulation.slug, extractOfficialAnswerKey(extraction.stdout));
+
+    const expectedSize = simulation.slug === "simulacro-12-bis" ? 80 : 100;
+    if (questions.length === expectedSize) {
+      const cover = extraction.stdout.split("\f", 1)[0];
+      const coveredTopicCodes = [...new Set(cover.match(/\bB\d+T\d+\b/g) ?? [])]
+        .sort((a, b) => a.localeCompare(b, "es", { numeric: true }));
+      interactiveSimulations.push({ ...parsed, questions, coveredTopicCodes });
+      interactiveSimulations.push(...parseSimulationPracticalParts(extraction.stdout, meta));
+    } else {
+      console.warn(`[sync-temario] ${simulation.sourceFilename}: se esperaban ${expectedSize} preguntas principales.`);
+    }
+  }
+
+  if (simulationParserUnavailable && existsSync(interactiveSimulationsFile)) {
+    console.warn("[sync-temario] pdftotext no disponible; se conserva el manifest de simulacros interactivos ya generado.");
+  } else {
+    writeJsonFile(interactiveSimulationsFile, interactiveSimulations);
+    console.log(`[sync-temario] Generados ${interactiveSimulations.length} simulacros interactivos.`);
+  }
+}
+
+if (process.argv.includes("--simulations-only")) {
+  syncSimulations();
+  process.exit(0);
+}
+
 mkdirSync(publicDir, { recursive: true });
 mkdirSync(podcastPublicDir, { recursive: true });
 mkdirSync(dirname(manifestFile), { recursive: true });
@@ -233,6 +341,7 @@ if (!existsSync(sourceDir)) {
   console.warn("[sync-temario] No existe la carpeta Temario. Se genera un manifest vacío.");
 } else {
   const temarioFiles = collectFilesRecursively(sourceDir)
+    .filter((file) => !blockFourOnly || inBlockFour(file))
     .filter((file) => !relative(sourceDir, file).startsWith("Simulacros/"))
     .filter((file) => isSupportedTemarioFile(file))
     .sort((left, right) => left.localeCompare(right, "es"));
@@ -267,11 +376,11 @@ if (!existsSync(sourceDir)) {
     };
   });
 
-  writeJsonFile(manifestFile, manifest);
+  writeTemarioManifest(manifestFile, manifest);
   console.log(`[sync-temario] Sincronizados ${manifest.length} temas.`);
 }
 
-if (!existsSync(officialSourceDir)) {
+if (!blockFourOnly && !existsSync(officialSourceDir)) {
   writeJsonFile(officialManifestFile, []);
   writeJsonFile(officialTestsFile, []);
   writeJsonFile(simulationManifestFile, []);
@@ -279,7 +388,7 @@ if (!existsSync(officialSourceDir)) {
   process.exit(0);
 }
 
-const officialFiles = collectFilesRecursively(officialSourceDir)
+const officialFiles = (blockFourOnly ? [] : collectFilesRecursively(officialSourceDir))
   .filter((file) => !relative(officialSourceDir, file).startsWith("Simulacros/"))
   .filter((file) => [".pdf", ".doc", ".docx", ".png", ".jpg", ".jpeg", ".sql", ".xlsx"].includes(extname(file).toLowerCase()))
   .sort((a, b) => a.localeCompare(b, "es"));
@@ -320,6 +429,7 @@ const officialEntries = officialFiles.map((filePath) => {
 
 if (existsSync(sourceDir)) {
   const temarioFiles = collectFilesRecursively(sourceDir)
+    .filter((file) => !blockFourOnly || inBlockFour(file))
     .filter((file) => !relative(sourceDir, file).startsWith("Simulacros/"))
     .filter((file) => isSupportedTemarioFile(file))
     .sort((left, right) => left.localeCompare(right, "es"));
@@ -348,89 +458,10 @@ if (existsSync(sourceDir)) {
 
 const officialManifest = officialEntries.map(({ absolutePath, extension, ...entry }) => entry);
 
-writeJsonFile(officialManifestFile, officialManifest);
+writeTemarioManifest(officialManifestFile, officialManifest);
 console.log(`[sync-temario] Sincronizados ${officialManifest.length} materiales oficiales.`);
 
-const simulationFiles = simulationSourceDirs.flatMap((directory) =>
-  existsSync(directory)
-    ? collectFilesRecursively(directory)
-        .filter((file) => [".pdf", ".doc", ".docx"].includes(extname(file).toLowerCase()))
-        .map((filePath) => ({ filePath, sourceDirectory: directory }))
-    : [],
-).sort((left, right) => left.filePath.localeCompare(right.filePath, "es"));
-
-const simulationsManifest = simulationFiles.map(({ filePath, sourceDirectory }) => {
-  const relativePath = relative(sourceDirectory, filePath);
-  const extension = extname(filePath).toLowerCase();
-  const title = prettifySimulationFilename(basename(relativePath));
-  const slug = slugify(title);
-  const destinationName = `${slug}${extension}`;
-
-  cpSync(filePath, join(simulationPublicDir, destinationName), { force: true });
-
-  return {
-    slug,
-    title,
-    sourceFilename: relativePath,
-    assetPath: `/simulacros/${destinationName}`,
-  };
-});
-
-writeJsonFile(simulationManifestFile, simulationsManifest);
-console.log(`[sync-temario] Sincronizados ${simulationsManifest.length} simulacros globales.`);
-
-const interactiveSimulations = [];
-let simulationParserUnavailable = false;
-
-for (const simulation of simulationsManifest) {
-  if (!simulation.assetPath.endsWith(".pdf")) {
-    continue;
-  }
-
-  const source = simulationFiles.find(({ filePath, sourceDirectory }) =>
-    relative(sourceDirectory, filePath) === simulation.sourceFilename,
-  );
-
-  if (!source) {
-    continue;
-  }
-
-  // The academy simulations put answer options in side-by-side columns. Keeping
-  // the PDF layout prevents pdftotext from merging those options into one line.
-  const extraction = spawnSync("pdftotext", ["-layout", source.filePath, "-"], { encoding: "utf8" });
-
-  if (extraction.status !== 0 || extraction.error) {
-    if (extraction.error?.code === "ENOENT") {
-      simulationParserUnavailable = true;
-      break;
-    }
-
-    console.warn(`[sync-temario] No se pudo extraer el simulacro ${simulation.sourceFilename}.`);
-    continue;
-  }
-
-  const parsed = parseOfficialTestText(extraction.stdout, {
-    code: "SIMULACRO",
-    slug: simulation.slug,
-    title: simulation.title,
-    description: "Simulacro global de la academia con correccion inmediata y plantilla integrada.",
-  });
-
-  const questions = repairSimulationQuestions(parsed, simulation.slug, extractOfficialAnswerKey(extraction.stdout));
-
-  if (questions.length === 100) {
-    interactiveSimulations.push({ ...parsed, questions });
-  } else {
-    console.warn(`[sync-temario] El simulacro ${simulation.sourceFilename} no alcanza las 100 preguntas principales.`);
-  }
-}
-
-if (simulationParserUnavailable && existsSync(interactiveSimulationsFile)) {
-  console.warn("[sync-temario] pdftotext no disponible; se conserva el manifest de simulacros interactivos ya generado.");
-} else {
-  writeJsonFile(interactiveSimulationsFile, interactiveSimulations);
-  console.log(`[sync-temario] Generados ${interactiveSimulations.length} simulacros interactivos.`);
-}
+if (!blockFourOnly) syncSimulations();
 
 const interactiveOfficialTests = [];
 let parserUnavailable = false;
@@ -489,6 +520,6 @@ if (parserUnavailable) {
     ...new Map(interactiveOfficialTests.map((test) => [test.slug, test])).values(),
   ];
 
-  writeJsonFile(officialTestsFile, uniqueInteractiveOfficialTests);
+  writeTemarioManifest(officialTestsFile, uniqueInteractiveOfficialTests);
   console.log(`[sync-temario] Generados ${uniqueInteractiveOfficialTests.length} tests oficiales interactivos.`);
 }

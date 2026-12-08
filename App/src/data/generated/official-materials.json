@@ -550,5 +550,309 @@
     "sourceFilename": "Bloque 3/Tema 10/OPO-TAI-B3-T10-REPASO-v1.0-2026.06.pdf",
     "title": "Repaso de metodologías, pruebas y colaboración",
     "assetPath": "/test-oficial/B3T10/b3t10-repaso.pdf"
+  },
+  {
+    "code": "B4T1",
+    "slug": "b4t1-administracion-so-gpo",
+    "kind": "resource",
+    "sourceFilename": "Bloque 4/Tema 1/B4T1 Administracion SO - GPO.pdf",
+    "title": "Administracion SO - GPO",
+    "assetPath": "/test-oficial/B4T1/b4t1-administracion-so-gpo.pdf"
+  },
+  {
+    "code": "B4T1",
+    "slug": "b4t1-esquema",
+    "kind": "resource",
+    "sourceFilename": "Bloque 4/Tema 1/B4T1_Administracion_SO_Esquema_3_paginas.pdf",
+    "title": "Esquema de administración de sistemas · 3 páginas",
+    "assetPath": "/test-oficial/B4T1/b4t1-esquema.pdf"
+  },
+  {
+    "code": "B4T1",
+    "slug": "b4t1-ejercicios-soluciones",
+    "kind": "exercise",
+    "sourceFilename": "Bloque 4/Tema 1/B4T1Ejercicios soluciones.pdf",
+    "title": "Ejercicios · Soluciones de la academia",
+    "assetPath": "/test-oficial/B4T1/b4t1-ejercicios-soluciones.pdf"
+  },
+  {
+    "code": "B4T1",
+    "slug": "b4t1-ejercicios",
+    "kind": "exercise",
+    "sourceFilename": "Bloque 4/Tema 1/B4T1Ejercicios.pdf",
+    "title": "Ejercicios",
+    "assetPath": "/test-oficial/B4T1/b4t1-ejercicios.pdf"
+  },
+  {
+    "code": "B4T1",
+    "slug": "b4t1-test-oficial-administracion-so",
+    "kind": "official-test",
+    "sourceFilename": "Bloque 4/Tema 1/B4T1Test Administracion SO.pdf",
+    "title": "Test oficial Administracion SO",
+    "assetPath": "/test-oficial/B4T1/b4t1-test-oficial-administracion-so.pdf"
+  },
+  {
+    "code": "B4T1",
+    "slug": "b4t1-repaso",
+    "kind": "resource",
+    "sourceFilename": "Bloque 4/Tema 1/OPO-TAI-B4-T01-REPASO-v1.0-2026.06.pdf",
+    "title": "Repaso del tema",
+    "assetPath": "/test-oficial/B4T1/b4t1-repaso.pdf"
+  },
+  {
+    "code": "B4T10",
+    "slug": "b4t10-ejercicios-soluciones",
+    "kind": "exercise",
+    "sourceFilename": "Bloque 4/Tema 10/B4T10Ejercicios soluciones.pdf",
+    "title": "Ejercicios · Soluciones de la academia",
+    "assetPath": "/test-oficial/B4T10/b4t10-ejercicios-soluciones.pdf"
+  },
+  {
+    "code": "B4T10",
+    "slug": "b4t10-ejercicios",
+    "kind": "exercise",
+    "sourceFilename": "Bloque 4/Tema 10/B4T10Ejercicios.pdf",
+    "title": "Ejercicios",
+    "assetPath": "/test-oficial/B4T10/b4t10-ejercicios.pdf"
+  },
+  {
+    "code": "B4T10",
+    "slug": "b4t10-test-oficial-redes-locales",
+    "kind": "official-test",
+    "sourceFilename": "Bloque 4/Tema 10/B4T10Test Redes locales.pdf",
+    "title": "Test oficial Redes locales",
+    "assetPath": "/test-oficial/B4T10/b4t10-test-oficial-redes-locales.pdf"
+  },
+  {
+    "code": "B4T10",
+    "slug": "b4t10-repaso",
+    "kind": "resource",
+    "sourceFilename": "Bloque 4/Tema 10/OPO-TAI-B4-T10-REPASO-v1.1-2026.06.pdf",
+    "title": "Repaso del tema",
+    "assetPath": "/test-oficial/B4T10/b4t10-repaso.pdf"
+  },
+  {
+    "code": "B4T2",
+    "slug": "b4t2-administracion-bd-y-virtualizacion-subrayado",
+    "kind": "resource",
+    "sourceFilename": "Bloque 4/Tema 2/B4T2 Administracion BD y virtualizacion subrayado.pdf",
+    "title": "Administracion BD y virtualizacion subrayado",
+    "assetPath": "/test-oficial/B4T2/b4t2-administracion-bd-y-virtualizacion-subrayado.pdf"
+  },
+  {
+    "code": "B4T2",
+    "slug": "b4t2-ejercicios-soluciones",
+    "kind": "exercise",
+    "sourceFilename": "Bloque 4/Tema 2/B4T2Ejercicios soluciones.pdf",
+    "title": "Ejercicios · Soluciones de la academia",
+    "assetPath": "/test-oficial/B4T2/b4t2-ejercicios-soluciones.pdf"
+  },
+  {
+    "code": "B4T2",
+    "slug": "b4t2-ejercicios",
+    "kind": "exercise",
+    "sourceFilename": "Bloque 4/Tema 2/B4T2Ejercicios.pdf",
+    "title": "Ejercicios",
+    "assetPath": "/test-oficial/B4T2/b4t2-ejercicios.pdf"
+  },
+  {
+    "code": "B4T2",
+    "slug": "b4t2-test-oficial-administracion-bd-y-virtualizacion",
+    "kind": "official-test",
+    "sourceFilename": "Bloque 4/Tema 2/B4T2Test Administracion BD y virtualizacion.pdf",
+    "title": "Test oficial Administracion BD y virtualizacion",
+    "assetPath": "/test-oficial/B4T2/b4t2-test-oficial-administracion-bd-y-virtualizacion.pdf"
+  },
+  {
+    "code": "B4T2",
+    "slug": "b4t2-repaso",
+    "kind": "resource",
+    "sourceFilename": "Bloque 4/Tema 2/OPO-TAI-B4-T02-REPASO-v1.0-2026.06.pdf",
+    "title": "Repaso del tema",
+    "assetPath": "/test-oficial/B4T2/b4t2-repaso.pdf"
+  },
+  {
+    "code": "B4T3",
+    "slug": "b4t3-administracion-correo-electronico-subrayado",
+    "kind": "resource",
+    "sourceFilename": "Bloque 4/Tema 3/B4T3 Administracion correo electronico subrayado.pdf",
+    "title": "Administracion correo electronico subrayado",
+    "assetPath": "/test-oficial/B4T3/b4t3-administracion-correo-electronico-subrayado.pdf"
+  },
+  {
+    "code": "B4T3",
+    "slug": "b4t3-test-oficial-administracion-correo-electronico",
+    "kind": "official-test",
+    "sourceFilename": "Bloque 4/Tema 3/B4T3Test Administracion correo electronico.pdf",
+    "title": "Test oficial Administracion correo electronico",
+    "assetPath": "/test-oficial/B4T3/b4t3-test-oficial-administracion-correo-electronico.pdf"
+  },
+  {
+    "code": "B4T3",
+    "slug": "b4t3-repaso",
+    "kind": "resource",
+    "sourceFilename": "Bloque 4/Tema 3/OPO-TAI-B4-T03-REPASO-v1.0-2026.06.pdf",
+    "title": "Repaso del tema",
+    "assetPath": "/test-oficial/B4T3/b4t3-repaso.pdf"
+  },
+  {
+    "code": "B4T4",
+    "slug": "b4t4-administracion-lan-subrayado",
+    "kind": "resource",
+    "sourceFilename": "Bloque 4/Tema 4/B4T4 Administracion LAN subrayado.pdf",
+    "title": "Administracion LAN subrayado",
+    "assetPath": "/test-oficial/B4T4/b4t4-administracion-lan-subrayado.pdf"
+  },
+  {
+    "code": "B4T4",
+    "slug": "b4t4-ejercicios",
+    "kind": "exercise",
+    "sourceFilename": "Bloque 4/Tema 4/B4T4Ejercicios.pdf",
+    "title": "Ejercicios",
+    "assetPath": "/test-oficial/B4T4/b4t4-ejercicios.pdf"
+  },
+  {
+    "code": "B4T4",
+    "slug": "b4t4-test-oficial-administracion-lan",
+    "kind": "official-test",
+    "sourceFilename": "Bloque 4/Tema 4/B4T4Test Administracion LAN.pdf",
+    "title": "Test oficial Administracion LAN",
+    "assetPath": "/test-oficial/B4T4/b4t4-test-oficial-administracion-lan.pdf"
+  },
+  {
+    "code": "B4T4",
+    "slug": "b4t4-repaso",
+    "kind": "resource",
+    "sourceFilename": "Bloque 4/Tema 4/OPO-TAI-B4-T04-REPASO-v1.0-2026.06.pdf",
+    "title": "Repaso del tema",
+    "assetPath": "/test-oficial/B4T4/b4t4-repaso.pdf"
+  },
+  {
+    "code": "B4T5",
+    "slug": "b4t5-test-oficial-seguridad",
+    "kind": "official-test",
+    "sourceFilename": "Bloque 4/Tema 5/B4T5Test Seguridad.pdf",
+    "title": "Test oficial Seguridad",
+    "assetPath": "/test-oficial/B4T5/b4t5-test-oficial-seguridad.pdf"
+  },
+  {
+    "code": "B4T5",
+    "slug": "b4t5-repaso",
+    "kind": "resource",
+    "sourceFilename": "Bloque 4/Tema 5/OPO-TAI-B4-T05-REPASO-v1.0-2026.06.pdf",
+    "title": "Repaso del tema",
+    "assetPath": "/test-oficial/B4T5/b4t5-repaso.pdf"
+  },
+  {
+    "code": "B4T6",
+    "slug": "b4t6-test-oficial-comunicaciones-y-redes",
+    "kind": "official-test",
+    "sourceFilename": "Bloque 4/Tema 6/B4T6Test Comunicaciones y redes.pdf",
+    "title": "Test oficial Comunicaciones y redes",
+    "assetPath": "/test-oficial/B4T6/b4t6-test-oficial-comunicaciones-y-redes.pdf"
+  },
+  {
+    "code": "B4T6",
+    "slug": "b4t6-repaso",
+    "kind": "resource",
+    "sourceFilename": "Bloque 4/Tema 6/OPO-TAI-B4-T06-REPASO-v1.0-2026.06_1.pdf",
+    "title": "Repaso del tema",
+    "assetPath": "/test-oficial/B4T6/b4t6-repaso.pdf"
+  },
+  {
+    "code": "B4T7",
+    "slug": "b4t7-ejercicios-1-soluciones",
+    "kind": "exercise",
+    "sourceFilename": "Bloque 4/Tema 7/B4T7Ejercicios 1 soluciones.pdf",
+    "title": "Ejercicios 1 · Soluciones de la academia",
+    "assetPath": "/test-oficial/B4T7/b4t7-ejercicios-1-soluciones.pdf"
+  },
+  {
+    "code": "B4T7",
+    "slug": "b4t7-ejercicios-1",
+    "kind": "exercise",
+    "sourceFilename": "Bloque 4/Tema 7/B4T7Ejercicios 1.pdf",
+    "title": "Ejercicios 1",
+    "assetPath": "/test-oficial/B4T7/b4t7-ejercicios-1.pdf"
+  },
+  {
+    "code": "B4T7",
+    "slug": "b4t7-ejercicios-2-soluciones",
+    "kind": "exercise",
+    "sourceFilename": "Bloque 4/Tema 7/B4T7Ejercicios 2 soluciones.pdf",
+    "title": "Ejercicios 2 · Soluciones de la academia",
+    "assetPath": "/test-oficial/B4T7/b4t7-ejercicios-2-soluciones.pdf"
+  },
+  {
+    "code": "B4T7",
+    "slug": "b4t7-ejercicios-2",
+    "kind": "exercise",
+    "sourceFilename": "Bloque 4/Tema 7/B4T7Ejercicios 2.pdf",
+    "title": "Ejercicios 2",
+    "assetPath": "/test-oficial/B4T7/b4t7-ejercicios-2.pdf"
+  },
+  {
+    "code": "B4T7",
+    "slug": "b4t7-ejercicios-3-soluciones",
+    "kind": "exercise",
+    "sourceFilename": "Bloque 4/Tema 7/B4T7Ejercicios 3 soluciones.pdf",
+    "title": "Ejercicios 3 · Soluciones de la academia",
+    "assetPath": "/test-oficial/B4T7/b4t7-ejercicios-3-soluciones.pdf"
+  },
+  {
+    "code": "B4T7",
+    "slug": "b4t7-ejercicios-3",
+    "kind": "exercise",
+    "sourceFilename": "Bloque 4/Tema 7/B4T7Ejercicios 3.pdf",
+    "title": "Ejercicios 3",
+    "assetPath": "/test-oficial/B4T7/b4t7-ejercicios-3.pdf"
+  },
+  {
+    "code": "B4T7",
+    "slug": "b4t7-test-oficial-modelo-tcp-y-osi",
+    "kind": "official-test",
+    "sourceFilename": "Bloque 4/Tema 7/B4T7Test Modelo TCP y OSI.pdf",
+    "title": "Test oficial Modelo TCP y OSI",
+    "assetPath": "/test-oficial/B4T7/b4t7-test-oficial-modelo-tcp-y-osi.pdf"
+  },
+  {
+    "code": "B4T7",
+    "slug": "b4t7-repaso",
+    "kind": "resource",
+    "sourceFilename": "Bloque 4/Tema 7/OPO-TAI-B4-T07-REPASO-v1.0-2026.06.pdf",
+    "title": "Repaso del tema",
+    "assetPath": "/test-oficial/B4T7/b4t7-repaso.pdf"
+  },
+  {
+    "code": "B4T8",
+    "slug": "b4t8-test-oficial-internet",
+    "kind": "official-test",
+    "sourceFilename": "Bloque 4/Tema 8/B4T8Test Internet.pdf",
+    "title": "Test oficial Internet",
+    "assetPath": "/test-oficial/B4T8/b4t8-test-oficial-internet.pdf"
+  },
+  {
+    "code": "B4T8",
+    "slug": "b4t8-repaso",
+    "kind": "resource",
+    "sourceFilename": "Bloque 4/Tema 8/OPO-TAI-B4-T08-REPASO-v1.0-2026.06.pdf",
+    "title": "Repaso del tema",
+    "assetPath": "/test-oficial/B4T8/b4t8-repaso.pdf"
+  },
+  {
+    "code": "B4T9",
+    "slug": "b4t9-repaso",
+    "kind": "resource",
+    "sourceFilename": "Bloque 4/Tema 9/B4T9-REPASO_1.pdf",
+    "title": "Repaso del tema",
+    "assetPath": "/test-oficial/B4T9/b4t9-repaso.pdf"
+  },
+  {
+    "code": "B4T9",
+    "slug": "b4t9-test-oficial-seguridad-redes",
+    "kind": "official-test",
+    "sourceFilename": "Bloque 4/Tema 9/B4T9Test Seguridad redes.pdf",
+    "title": "Test oficial Seguridad redes",
+    "assetPath": "/test-oficial/B4T9/b4t9-test-oficial-seguridad-redes.pdf"
   }
 ]

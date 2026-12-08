@@ -3,9 +3,23 @@ import { b3t6Documents } from "../../src/data/b3t6-config.mjs";
 import { b3t8Documents } from "../../src/data/b3t8-config.mjs";
 
 const b3t10Scheme = "B3T10_Metodologias_Pruebas_Colaboracion_Esquema_3_paginas.pdf";
+const b4t1Scheme = "B4T1_Administracion_SO_Esquema_3_paginas.pdf";
 
 export function getTemarioResourceMetadata(code, sourceFilename) {
   const filename = basename(sourceFilename);
+  if (/^B4T\d+$/.test(code)) {
+    const slug = code.toLowerCase();
+    const exercise = filename.match(/^B4T\d+Ejercicios(?: (\d+))?(?: (soluciones))?\.pdf$/i);
+    if (exercise) {
+      const [, number, solutions] = exercise;
+      return {
+        title: `Ejercicios${number ? " " + number : ""}${solutions ? " · Soluciones de la academia" : ""}`,
+        slug: `${slug}-ejercicios${number ? "-" + number : ""}${solutions ? "-soluciones" : ""}`,
+      };
+    }
+    if (/repaso/i.test(filename)) return { title: "Repaso del tema", slug: `${slug}-repaso` };
+    if (filename === b4t1Scheme) return { title: "Esquema de administración de sistemas · 3 páginas", slug: "b4t1-esquema" };
+  }
   if (code === "B3T8") {
     const document = b3t8Documents.find((doc) => doc.filename === filename);
     if (document) return { title: `Temario de ${document.title}`, slug: `b3t8-documento-${document.slug}` };
@@ -75,11 +89,13 @@ function isSchemePdf(filePath) {
 }
 
 function isIgnoredPdf(filePath) {
-  return isSchemePdf(filePath) && basename(filePath) !== b3t10Scheme;
+  return isSchemePdf(filePath) && ![b3t10Scheme, b4t1Scheme].includes(basename(filePath));
 }
 
 function pickPreferredPdf(files) {
   const pdfFiles = files.filter((file) => extname(file).toLowerCase() === ".pdf" && !isSchemePdf(file));
+  const systemAdministration = pdfFiles.find((file) => basename(file) === "B4T1 Administracion SO.pdf");
+  if (systemAdministration) return systemAdministration;
 
   if (pdfFiles.length <= 1) {
     return pdfFiles[0] ?? null;

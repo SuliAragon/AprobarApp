@@ -23,6 +23,7 @@ test("B3T8 y B3T9 conservan la plantilla y el orden de las alternativas sin cabe
     const fixture = execFileSync("pdftotext", ["-layout", file, "-"], { encoding: "utf8" });
     const official = importer.parseOfficialTestText(fixture, { code, slug: code.toLowerCase() });
     assert.equal(official.questions.length, answerKey.length);
+    assert.doesNotMatch(official.questions[0].explanation, /Temario/);
     official.questions.forEach((question, index) => {
       assert.equal(question.id, `${code.toLowerCase()}-${index + 1}`);
       assert.equal(question.correctOption, answerKey[index], question.id);
@@ -43,4 +44,54 @@ test("B3T8 y B3T9 conservan la plantilla y el orden de las alternativas sin cabe
       assert.equal(official.questions[3].options[2].label, "Comprensible.");
     }
   }
+});
+
+test("B3T9 explica cada respuesta y cita páginas numeradas del temario", () => {
+  const extract = (name) => execFileSync("pdftotext", [
+    "-layout", fileURLToPath(new URL(`../../../Temario/Bloque 3/Tema 9/${name}`, import.meta.url)), "-",
+  ], { encoding: "utf8" });
+  const pages = extract("B3T9 Accesibilidad.pdf").split("\f");
+  const { questions } = importer.parseOfficialTestText(extract("B3T9Test Accesibilidad.pdf"), {
+    code: "B3T9", slug: "b3t9-test-oficial-accesibilidad",
+  });
+  assert.equal(questions.length, 60);
+  const notes = new Set();
+  for (const question of questions) {
+    const [note, reference] = question.explanation.split("\n").slice(-2);
+    assert.match(note ?? "", /^(Por qué|Nota de revisión): .{30,}/, question.id);
+    notes.add(note);
+    assert.match(reference ?? "", /^Temario B3T9 · páginas? \d+(?:(?:, | y )\d+)*\.$/, question.id);
+    for (const [, number] of reference.matchAll(/ (\d+)/g)) {
+      assert.match(pages[Number(number) - 1], new RegExp(`Página ${number}\\b`), question.id);
+    }
+  }
+  assert.equal(notes.size, 60);
+  assert.match(questions[14].explanation, /opción B:.*\nNota de revisión:.*Sidar/);
+  assert.match(questions[42].explanation, /opción D:.*\nNota de revisión:.*12\.3.*\nTemario B3T9 · página 38/);
+  assert.match(questions[56].explanation, /poco distintivo.*\nTemario B3T9 · página 62/);
+});
+
+test("B3T8 identifica el PDF de cada explicación y mantiene las respuestas discrepantes", () => {
+  const extract = (name) => execFileSync("pdftotext", [
+    "-layout", fileURLToPath(new URL(`../../../Temario/Bloque 3/Tema 8 /${name}`, import.meta.url)), "-",
+  ], { encoding: "utf8" });
+  const { questions } = importer.parseOfficialTestText(extract("B3T8Test Aplicaciones web.pdf"), {
+    code: "B3T8", slug: "b3t8-test-oficial-aplicaciones-web",
+  });
+  assert.equal(questions.length, 99);
+  const docs = new Map();
+  for (const question of questions) {
+    const [note, reference] = question.explanation.split("\n").slice(-2);
+    assert.match(note ?? "", /^(Por qué|Nota de revisión): .{30,}/, question.id);
+    const match = reference?.match(/^Temario B3T8 · (HTML|CSS|PHP|Python|JavaScript|Ruby|Aplicaciones web) · páginas? (\d+(?:(?:, | y )\d+)*)\.$/);
+    assert.ok(match, question.id);
+    const [, name, numbers] = match;
+    if (!docs.has(name)) docs.set(name, extract(`B3T8 ${name}.pdf`).split("\f"));
+    for (const [page] of numbers.matchAll(/\d+/g)) {
+      assert.match(docs.get(name)[Number(page) - 1], new RegExp(`Página ${page}\\b`), question.id);
+    }
+  }
+  assert.equal(docs.size, 7);
+  assert.match(questions[67].explanation, /opción A:.*\nNota de revisión:.*\['c', 'o', 'n'\].*\nTemario B3T8 · Python · páginas 8 y 9\./);
+  assert.match(questions[86].explanation, /opción C:.*\nNota de revisión:.*\.apk/);
 });

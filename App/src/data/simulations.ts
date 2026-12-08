@@ -11,6 +11,7 @@ export interface Simulation {
   studyLabel: string;
   coveredTopicCodes: string[];
   interactiveTest?: { questions: QuizQuestion[]; description: string };
+  practicalTests: GeneratedInteractiveSimulation[];
 }
 
 interface GeneratedSimulation {
@@ -22,8 +23,10 @@ interface GeneratedSimulation {
 
 interface GeneratedInteractiveSimulation {
   slug: string;
+  title: string;
   description: string;
   questions: QuizQuestion[];
+  coveredTopicCodes?: string[];
 }
 
 export const simulationOverrides: Record<
@@ -63,6 +66,33 @@ export const simulationOverrides: Record<
     studyLabel: "Repaso acumulado",
     coveredTopicCodes: ["B1T1", "B1T2", "B1T3", "B1T4", "B2T1", "B2T2", "B2T3", "B2T4", "B2T5", "B3T1", "B3T2", "B3T4"],
   },
+  "simulacro-5": {
+    title: "Simulacro 5 · Repaso de quince temas",
+    description:
+      "100 preguntas principales con la plantilla original de la academia. El PDF completo incluye además cinco preguntas de reserva y sus soluciones.",
+    studyLabel: "Repaso acumulado · 15 temas",
+    coveredTopicCodes: ["B1T1", "B1T2", "B1T3", "B1T4", "B1T5", "B2T1", "B2T2", "B2T3", "B2T4", "B2T5", "B3T1", "B3T2", "B3T3", "B3T4", "B3T5"],
+  },
+  "simulacro-6": {
+    title: "Simulacro 6 · Repaso de dieciocho temas",
+    description:
+      "100 preguntas principales con la plantilla original de la academia. El PDF completo incluye además cinco preguntas de reserva y sus soluciones.",
+    studyLabel: "Repaso acumulado · 18 temas",
+    coveredTopicCodes: ["B1T1", "B1T2", "B1T3", "B1T4", "B1T5", "B1T6", "B2T1", "B2T2", "B2T3", "B2T4", "B2T5", "B3T1", "B3T2", "B3T3", "B3T4", "B3T5", "B3T6", "B3T7"],
+  },
+  "simulacro-7": {
+    title: "Simulacro 7 · Repaso de veintiún temas",
+    description:
+      "100 preguntas principales con la plantilla original de la academia. El PDF completo incluye además cinco preguntas de reserva y sus soluciones.",
+    studyLabel: "Repaso acumulado · 21 temas",
+    coveredTopicCodes: ["B1T1", "B1T2", "B1T3", "B1T4", "B1T5", "B1T6", "B1T7", "B2T1", "B2T2", "B2T3", "B2T4", "B2T5", "B3T1", "B3T2", "B3T3", "B3T4", "B3T5", "B3T6", "B3T7", "B3T8", "B3T9"],
+  },
+  "simulacro-12-bis": {
+    title: "Simulacro 12 bis · Primera parte",
+    description: "Haz las 80 preguntas comunes y elige uno de los dos supuestos de 20 preguntas. Las reservas están en el PDF original.",
+    studyLabel: "Primera parte · 80 preguntas",
+    coveredTopicCodes: [],
+  },
 };
 
 export const simulations: Simulation[] = (generatedSimulations as GeneratedSimulation[])
@@ -77,10 +107,13 @@ export const simulations: Simulation[] = (generatedSimulations as GeneratedSimul
       title: override?.title ?? simulation.title,
       description:
         override?.description ??
-        "Simulacro global sincronizado desde la carpeta Test/Simulacros para repasar varios temas en una sola sesión.",
+        "Preguntas principales con la plantilla de la academia. El PDF original incluye también las preguntas de reserva.",
       studyLabel: override?.studyLabel ?? "Simulacro global",
-      coveredTopicCodes: override?.coveredTopicCodes ?? [],
+      coveredTopicCodes: override?.coveredTopicCodes.length ? override.coveredTopicCodes : interactiveTest?.coveredTopicCodes ?? [],
       interactiveTest,
+      practicalTests: (generatedInteractiveSimulations as GeneratedInteractiveSimulation[]).filter(
+        (test) => test.slug.startsWith(simulation.slug + "-supuesto-"),
+      ),
     };
   })
-  .sort((left, right) => left.title.localeCompare(right.title, "es"));
+  .sort((left, right) => left.slug.localeCompare(right.slug, "es", { numeric: true }));

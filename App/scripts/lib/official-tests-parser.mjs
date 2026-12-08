@@ -1,7 +1,8 @@
 import { b1t6FuentesReferences } from "../../src/data/b1t6-fuentes-references.mjs";
 import { buildB1T6Explanation } from "./b1t6-official-explanations.mjs";
 import { b3t7ArchitectureReferences } from "../../src/data/b3t7-architecture-references.mjs";
-import { buildB3T7OfficialExplanation } from "./b3t7-official-explanations.mjs";
+import { getB3T7OfficialNote } from "./b3t7-official-explanations.mjs";
+import { formatOfficialExplanation } from "./official-question-note.mjs";
 import { b3t6References } from "../../src/data/b3t6-references.mjs";
 import { buildB3T6OfficialExplanation } from "./b3t6-official-explanations.mjs";
 import { buildB1T7OfficialExplanation } from "./b1t7-official-explanations.mjs";
@@ -61,7 +62,7 @@ function extractSolutions(value) {
   return answers;
 }
 
-function splitQuestionBlocks(value) {
+function splitQuestionBlocks(value, spacedNumbering = false) {
   const lines = value
     .replace(/\r/g, "\n")
     .replace(/\f/g, "\n")
@@ -73,8 +74,9 @@ function splitQuestionBlocks(value) {
   const blocks = [];
   let currentBlock = [];
 
+  const startsQuestion = spacedNumbering ? /^\d+\.(?:\s|$)/ : /^\d+\./;
   for (const line of lines) {
-    if (/^\d+\.\s*/.test(line) || /^PREGUNTA\s+\d+\s*$/i.test(line)) {
+    if (startsQuestion.test(line) || /^PREGUNTA\s+\d+\s*$/i.test(line)) {
       if (currentBlock.length > 0) {
         blocks.push(currentBlock.join("\n"));
       }
@@ -1327,15 +1329,17 @@ function buildB3T5Explanation(prompt, correctLabel, options = []) {
   return specificReason + " La pista decisiva de esta pregunta es: «" + prompt.replace(/\s+/g, " ").trim() + "».";
 }
 
-function buildExplanation(code, prompt, _correctOptionId, correctLabel, options = [], context = {}) {
+function buildExplanation(code, prompt, correctOptionId, correctLabel, options = [], context = {}) {
+  if (code === "B3T7") {
+    const note = getB3T7OfficialNote(context.slug, context.questionNumber);
+    if (note) return formatOfficialExplanation(code, correctOptionId, correctLabel, note);
+  }
   if (code === "B1T7") {
     const explanation = buildB1T7OfficialExplanation(context.slug, context.questionNumber, correctLabel);
     if (explanation) return explanation;
   }
   const specificReason = code === "B3T6"
     ? buildB3T6OfficialExplanation(context.slug, context.questionNumber)
-    : code === "B3T7"
-    ? buildB3T7OfficialExplanation(context.slug, context.questionNumber)
     : code === "B1T6"
     ? buildB1T6Explanation(prompt)
     : code === "B1T4"
@@ -1376,13 +1380,14 @@ export function extractOfficialAnswerKey(source) {
 
 export function parseOfficialTestText(source, meta) {
   const [questionsSource = "", solutionsSource = ""] = splitQuestionsAndSolutions(source);
-  if (["B3T8", "B3T9", "B3T10"].includes(meta.code)) {
+  if (meta.slug === "b2t3-test-oficial-estructuras-de-datos" || ["B3T8", "B3T9", "B3T10"].includes(meta.code) || /^B4T\d+$/.test(meta.code)) {
     return parseLayoutOfficialTest(questionsSource, solutionsSource, meta);
   }
   const solutions = extractSolutions(solutionsSource);
   const questions = [];
 
-  for (const block of splitQuestionBlocks(questionsSource)) {
+  const spacedNumbering = meta.code === "SIMULACRO" && Number(meta.slug.split("-")[1]) >= 8;
+  for (const block of splitQuestionBlocks(questionsSource, spacedNumbering)) {
     const parsedBlock = extractOptions(block);
 
     if (!parsedBlock) {

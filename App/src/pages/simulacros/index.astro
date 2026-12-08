@@ -72,8 +72,11 @@ const topicsByCode = topics.reduce<Record<string, (typeof topics)[number]>>((acc
 
                   <div class="official-material__actions">
                     {simulation.interactiveTest && (
-                      <a class="button button--primary" href={withBase(`simulacros/${simulation.slug}/`)}>Hacer simulacro</a>
+                      <a class="button button--primary" href={withBase(`simulacros/${simulation.slug}/`)}>{simulation.practicalTests.length ? "Hacer primera parte" : "Hacer simulacro"}</a>
                     )}
+                    {simulation.practicalTests.map((test) => (
+                      <a class="button button--secondary" href={withBase(`simulacros/${test.slug}/`)}>{test.title}</a>
+                    ))}
                     <a class="button button--secondary" href={withBase(simulation.assetPath)} target="_blank" rel="noreferrer">
                       Abrir PDF
                     </a>

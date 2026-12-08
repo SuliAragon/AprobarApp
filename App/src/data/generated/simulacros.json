@@ -1,5 +1,65 @@
 [
   {
+    "slug": "simulacro-10-bis",
+    "title": "Simulacro 10 bis",
+    "sourceFilename": "Simulacro 10 bis.pdf",
+    "assetPath": "/simulacros/simulacro-10-bis.pdf"
+  },
+  {
+    "slug": "simulacro-10",
+    "title": "Simulacro 10",
+    "sourceFilename": "Simulacro 10.pdf",
+    "assetPath": "/simulacros/simulacro-10.pdf"
+  },
+  {
+    "slug": "simulacro-11-bis",
+    "title": "Simulacro 11 bis",
+    "sourceFilename": "Simulacro 11 bis.pdf",
+    "assetPath": "/simulacros/simulacro-11-bis.pdf"
+  },
+  {
+    "slug": "simulacro-11",
+    "title": "Simulacro 11",
+    "sourceFilename": "Simulacro 11.pdf",
+    "assetPath": "/simulacros/simulacro-11.pdf"
+  },
+  {
+    "slug": "simulacro-12-bis",
+    "title": "Simulacro 12 bis",
+    "sourceFilename": "Simulacro 12 bis.pdf",
+    "assetPath": "/simulacros/simulacro-12-bis.pdf"
+  },
+  {
+    "slug": "simulacro-12",
+    "title": "Simulacro 12",
+    "sourceFilename": "Simulacro 12.pdf",
+    "assetPath": "/simulacros/simulacro-12.pdf"
+  },
+  {
+    "slug": "simulacro-8-bis",
+    "title": "Simulacro 8 bis",
+    "sourceFilename": "Simulacro 8 bis.pdf",
+    "assetPath": "/simulacros/simulacro-8-bis.pdf"
+  },
+  {
+    "slug": "simulacro-8",
+    "title": "Simulacro 8",
+    "sourceFilename": "Simulacro 8.pdf",
+    "assetPath": "/simulacros/simulacro-8.pdf"
+  },
+  {
+    "slug": "simulacro-9-bis",
+    "title": "Simulacro 9 bis",
+    "sourceFilename": "Simulacro 9 bis.pdf",
+    "assetPath": "/simulacros/simulacro-9-bis.pdf"
+  },
+  {
+    "slug": "simulacro-9",
+    "title": "Simulacro 9",
+    "sourceFilename": "Simulacro 9.pdf",
+    "assetPath": "/simulacros/simulacro-9.pdf"
+  },
+  {
     "slug": "simulacro-2",
     "title": "Simulacro 2",
     "sourceFilename": "Simulacro_2 (1).pdf",
@@ -16,6 +76,24 @@
     "title": "Simulacro 4",
     "sourceFilename": "Simulacro_4.pdf",
     "assetPath": "/simulacros/simulacro-4.pdf"
+  },
+  {
+    "slug": "simulacro-5",
+    "title": "Simulacro 5",
+    "sourceFilename": "Simulacro_5 1.pdf",
+    "assetPath": "/simulacros/simulacro-5.pdf"
+  },
+  {
+    "slug": "simulacro-6",
+    "title": "Simulacro 6",
+    "sourceFilename": "Simulacro_6.pdf",
+    "assetPath": "/simulacros/simulacro-6.pdf"
+  },
+  {
+    "slug": "simulacro-7",
+    "title": "Simulacro 7",
+    "sourceFilename": "Simulacro_7.pdf",
+    "assetPath": "/simulacros/simulacro-7.pdf"
   },
   {
     "slug": "simulacro-1",

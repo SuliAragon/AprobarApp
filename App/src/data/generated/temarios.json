@@ -292,5 +292,85 @@
     "title": "B3T10 Metodologias pruebas colaboracion",
     "pdfPath": "/temario/b3t10-metodologias-pruebas-colaboracion.pdf",
     "podcasts": []
+  },
+  {
+    "code": "B4T1",
+    "slug": "b4t1-administracion-so",
+    "sourceFilename": "Bloque 4/Tema 1/B4T1 Administracion SO.pdf",
+    "title": "B4T1 Administracion SO",
+    "pdfPath": "/temario/b4t1-administracion-so.pdf",
+    "podcasts": []
+  },
+  {
+    "code": "B4T10",
+    "slug": "b4t10-redes-locales",
+    "sourceFilename": "Bloque 4/Tema 10/B4T10 Redes locales.pdf",
+    "title": "B4T10 Redes locales",
+    "pdfPath": "/temario/b4t10-redes-locales.pdf",
+    "podcasts": []
+  },
+  {
+    "code": "B4T2",
+    "slug": "b4t2-administracion-bd-y-virtualizacion",
+    "sourceFilename": "Bloque 4/Tema 2/B4T2 Administracion BD y virtualizacion.pdf",
+    "title": "B4T2 Administracion BD y virtualizacion",
+    "pdfPath": "/temario/b4t2-administracion-bd-y-virtualizacion.pdf",
+    "podcasts": []
+  },
+  {
+    "code": "B4T3",
+    "slug": "b4t3-administracion-correo-electronico",
+    "sourceFilename": "Bloque 4/Tema 3/B4T3 Administracion correo electronico.pdf",
+    "title": "B4T3 Administracion correo electronico",
+    "pdfPath": "/temario/b4t3-administracion-correo-electronico.pdf",
+    "podcasts": []
+  },
+  {
+    "code": "B4T4",
+    "slug": "b4t4-administracion-lan",
+    "sourceFilename": "Bloque 4/Tema 4/B4T4 Administracion LAN.pdf",
+    "title": "B4T4 Administracion LAN",
+    "pdfPath": "/temario/b4t4-administracion-lan.pdf",
+    "podcasts": []
+  },
+  {
+    "code": "B4T5",
+    "slug": "b4t5-seguridad",
+    "sourceFilename": "Bloque 4/Tema 5/B4T5 Seguridad.pdf",
+    "title": "B4T5 Seguridad",
+    "pdfPath": "/temario/b4t5-seguridad.pdf",
+    "podcasts": []
+  },
+  {
+    "code": "B4T6",
+    "slug": "b4t6-comunicaciones-y-redes",
+    "sourceFilename": "Bloque 4/Tema 6/B4T6 Comunicaciones y redes.pdf",
+    "title": "B4T6 Comunicaciones y redes",
+    "pdfPath": "/temario/b4t6-comunicaciones-y-redes.pdf",
+    "podcasts": []
+  },
+  {
+    "code": "B4T7",
+    "slug": "b4t7-modelo-tcp-y-osi",
+    "sourceFilename": "Bloque 4/Tema 7/B4T7 Modelo TCP y OSI.pdf",
+    "title": "B4T7 Modelo TCP y OSI",
+    "pdfPath": "/temario/b4t7-modelo-tcp-y-osi.pdf",
+    "podcasts": []
+  },
+  {
+    "code": "B4T8",
+    "slug": "b4t8-internet",
+    "sourceFilename": "Bloque 4/Tema 8/B4T8 Internet.pdf",
+    "title": "B4T8 Internet",
+    "pdfPath": "/temario/b4t8-internet.pdf",
+    "podcasts": []
+  },
+  {
+    "code": "B4T9",
+    "slug": "b4t9-seguridad-redes",
+    "sourceFilename": "Bloque 4/Tema 9/B4T9 Seguridad redes.pdf",
+    "title": "B4T9 Seguridad redes",
+    "pdfPath": "/temario/b4t9-seguridad-redes.pdf",
+    "podcasts": []
   }
 ]

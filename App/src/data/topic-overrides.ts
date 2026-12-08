@@ -2,6 +2,7 @@ import type { TestPreset } from "./question-bank";
 import { b3t6PracticeGroups } from "./b3t6-config.mjs";
 import { b3t8PracticeGroups, b3t9PracticePresets, b3t9Sections } from "./b3t8-config.mjs";
 import { b3t10PracticePresets, b3t10Sections } from "./b3t10-practice.mjs";
+import { blockFourOverrides } from "./bloque-4-practice.mjs";
 
 export interface TopicPracticeGroup {
   slug: string;
@@ -32,6 +33,7 @@ export interface TopicOverride {
 }
 
 export const topicOverrides: Record<string, TopicOverride> = {
+  ...(blockFourOverrides as Record<string, TopicOverride>),
   B3T10: {
     title: "Metodologías de desarrollo, pruebas y colaboración de software",
     shortTitle: "Metodologías, pruebas y colaboración",

@@ -20,10 +20,12 @@ import { b3t7ArquitecturasServiciosWebQuestionBank } from "./b3t7-arquitecturas-
 import { b3t6PlataformasLenguajesQuestionBank } from "./b3t6-plataformas-lenguajes";
 import { b3t8QuestionBank, b3t9QuestionBank } from "../b3t8-b3t9-practice.mjs";
 import { b3t10QuestionBank } from "../b3t10-practice.mjs";
+import { blockFourPractice } from "../bloque-4-practice.mjs";
 import { withTemarioReference } from "../temario-explanation-references.mjs";
 import { scenarioQuestions } from "../scenario-questions.mjs";
 
 const rawQuestionBanksByCode: Record<string, QuizQuestion[]> = {
+  ...(blockFourPractice as Record<string, QuizQuestion[]>),
   B1T1: b1t1ConstitutionQuestionBank,
   B1T2: b1t2CortesGeneralesQuestionBank,
   B1T3: b1t3GobiernoQuestionBank,

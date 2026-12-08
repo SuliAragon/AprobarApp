@@ -1,4 +1,5 @@
 import { renderQuestion } from "./question-view.mjs";
+import { questionsForOfficialReview } from "./official-question-identity.mjs";
 import { startAttempt, saveAnswer, setDoubt, finishAttempt, attemptResult, recordStats, STUDY_KEY } from "./study-state.mjs";
 import { studyRepository } from "./study-repository.mjs";
 import { exportProgress } from "./progress-backup.mjs";
@@ -144,10 +145,10 @@ export function mountQuiz(root) {
       status.textContent = "Este intento conserva su resultado en el historial. Su hoja de respuestas ya se ha compactado; puedes comenzar otro.";
       return;
     }
+    let displayedQuestions = attempt.questions;
     if (["official", "simulation"].includes(config.kind)) {
-      const canonical = new Map(config.questions.map((q) => [q.id, q]));
-      const signature = (q) => JSON.stringify([q?.prompt, q?.options, q?.correctOption, q?.code]);
-      if (attempt.questions.length !== config.questions.length || attempt.questions.some((q, index) => q.id !== config.questions[index].id || signature(q) !== signature(canonical.get(q.id)))) {
+      displayedQuestions = questionsForOfficialReview(attempt.questions, config.questions);
+      if (!displayedQuestions) {
         status.textContent = "La versión del test oficial ha cambiado respecto al intento guardado. Se conserva su historial; comienza otro para usar la plantilla actual.";
         return;
       }
@@ -159,7 +160,7 @@ export function mountQuiz(root) {
     find("[data-penalty]").value = String(attempt.penalty ?? 0);
     settings.hidden = true;
     session.hidden = false;
-    paper.innerHTML = attempt.questions.map(renderQuestion).join("");
+    paper.innerHTML = displayedQuestions.map(renderQuestion).join("");
     const nav = find("[data-question-nav]");
     nav.replaceChildren(...attempt.questions.map((q, i) => {
       const button = document.createElement("button");

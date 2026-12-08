@@ -5,24 +5,39 @@ import { simulations, type Simulation } from "../../data/simulations";
 import { withBase } from "../../utils/paths";
 
 export function getStaticPaths() {
-  return simulations.filter((s) => s.interactiveTest).map((simulation) => ({ params: { slug: simulation.slug }, props: { simulation } }));
+  return simulations.filter((s) => s.interactiveTest).flatMap((simulation) => [
+    { params: { slug: simulation.slug }, props: { simulation } },
+    ...simulation.practicalTests.map((part) => ({ params: { slug: part.slug }, props: { simulation, practicalSlug: part.slug } })),
+  ]);
 }
-const { simulation } = Astro.props as { simulation: Simulation };
-const test = simulation.interactiveTest;
+const { simulation, practicalSlug } = Astro.props as { simulation: Simulation; practicalSlug?: string };
+const part = simulation.practicalTests.find((entry) => entry.slug === practicalSlug);
+const test = part ?? simulation.interactiveTest;
 if (!test) throw new Error(`No existe test interactivo para ${simulation.slug}.`);
+const slug = part?.slug ?? simulation.slug;
+const title = part ? `Simulacro 12 bis · ${part.title}` : simulation.title;
+const cited = test.questions.filter(({ explanation }) => /\nTemario B\d+T\d+ ·/.test(explanation)).length;
+const inReview = Number(simulation.slug.split("-")[1]) >= 8 && cited < test.questions.length;
 const config = {
-  key: `aprobarapp:simulacro:${simulation.slug}`, legacyKey: `aprobarapp:simulacro:${simulation.slug}`,
-  title: simulation.title, kind: "simulation", href: withBase(`simulacros/${simulation.slug}/`),
+  key: `aprobarapp:simulacro:${slug}`, legacyKey: `aprobarapp:simulacro:${slug}`,
+  title, kind: "simulation", href: withBase(`simulacros/${slug}/`),
   topicCodes: simulation.coveredTopicCodes,
   questions: test.questions.map((q, index) => ({ ...q, displayNumber: Number(q.id.match(/-(\d+)$/)?.[1] ?? index + 1) })),
 };
 ---
-<BaseLayout title={`${simulation.title} | AprobarApp`} description={simulation.description}>
+<BaseLayout title={`${title} | AprobarApp`} description={simulation.description}>
   <section class="test-hero">
-    <div><p class="eyebrow">Repaso global · {simulation.coveredTopicCodes.length} temas</p><h1>{simulation.title}</h1><p>{simulation.description}</p><p class="study-hint">La corrección conserva la plantilla y la numeración originales del PDF.</p></div>
+    <div>
+      <p class="eyebrow">Repaso global · {simulation.coveredTopicCodes.length} temas</p>
+      <h1>{title}</h1>
+      <p>{part ? "Parte práctica de 20 preguntas, con numeración y plantilla propias." : simulation.description}</p>
+      <p class="study-hint">La corrección conserva la plantilla y la numeración originales del PDF.</p>
+      {inReview && <p class="study-hint">{cited} de {test.questions.length} preguntas con explicación y página. El resto está pendiente de revisión.</p>}
+    </div>
     <div class="test-hero__actions">
       <a class="button button--secondary" href={withBase("simulacros/")}>Volver a simulacros</a>
       <a class="button button--ghost" href={withBase(simulation.assetPath)} target="_blank" rel="noreferrer">Ver PDF original</a>
+      {part && <a class="button button--secondary" href={withBase(`simulacros/${simulation.slug}/`)}>Ir a la primera parte</a>}
     </div>
   </section>
   <StudyQuiz config={config} />

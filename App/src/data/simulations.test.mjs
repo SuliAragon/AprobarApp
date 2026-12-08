@@ -11,6 +11,21 @@ test("el Simulacro 4 cubre los doce temas disponibles", () => {
   assert.match(simulationMatch[1], /coveredTopicCodes: \[[\s\S]*?"B1T1"[\s\S]*?"B3T4"/);
 });
 
+test("las fichas de los simulacros 5 a 7 recogen exactamente los temas de sus portadas", () => {
+  const source = readFileSync(new URL("./simulations.ts", import.meta.url), "utf8");
+  const fifth = ["B1T1", "B1T2", "B1T3", "B1T4", "B1T5", "B2T1", "B2T2", "B2T3", "B2T4", "B2T5", "B3T1", "B3T2", "B3T3", "B3T4", "B3T5"];
+  const sixth = ["B1T1", "B1T2", "B1T3", "B1T4", "B1T5", "B1T6", "B2T1", "B2T2", "B2T3", "B2T4", "B2T5", "B3T1", "B3T2", "B3T3", "B3T4", "B3T5", "B3T6", "B3T7"];
+  const seventh = ["B1T1", "B1T2", "B1T3", "B1T4", "B1T5", "B1T6", "B1T7", "B2T1", "B2T2", "B2T3", "B2T4", "B2T5", "B3T1", "B3T2", "B3T3", "B3T4", "B3T5", "B3T6", "B3T7", "B3T8", "B3T9"];
+  for (const [number, expected] of [[5, fifth], [6, sixth], [7, seventh]]) {
+    const match = source.match(new RegExp('"simulacro-' + number + '": \\{([\\s\\S]*?)\\n  \\},'));
+    assert.ok(match, `Falta la ficha del Simulacro ${number}`);
+    const codes = JSON.parse(match[1].match(/coveredTopicCodes:\s*(\[[\s\S]*?\])/)[1]);
+    assert.deepEqual(codes, expected);
+    assert.match(match[1], /100 preguntas principales/);
+    assert.match(match[1], /cinco.*reserva/);
+  }
+});
+
 test("reparar preguntas de simulacros nunca sustituye las letras de la plantilla", async () => {
   const source = readFileSync(new URL("../../scripts/sync-temario.mjs", import.meta.url), "utf8");
   const start = source.indexOf("const simulationQuestionRepairs =");

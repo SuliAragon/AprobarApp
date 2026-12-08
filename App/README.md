@@ -55,12 +55,16 @@ La versión antigua solo guardaba el último resultado por test; no se inventa u
 ```bash
 npm install
 npm test
+npm run sync:simulations
 npm run dev
 npm run build
 npm run build:github
 ```
 
 Las pruebas que extraen PDFs necesitan `pdftotext` (Poppler).
+`sync:simulations` incorpora solo los simulacros numerados desde `Test/Simulacros` y `Temario/Simulacros`, sin modificar los otros catálogos.
+Los simulacros 5 a 7 ofrecen 100 preguntas principales cada uno. Sus cinco reservas se conservan en los PDF originales.
+La corrección muestra la opción de la plantilla y una explicación por pregunta. Si el enunciado o la clave son ambiguos, la nota lo indica sin cambiar la puntuación.
 `dev` y `build` sincronizan los materiales de `../Temario`. `build:github` utiliza los manifiestos existentes.
 
 ## Estructura
