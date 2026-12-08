@@ -4,9 +4,30 @@ import { b3t8Documents } from "../../src/data/b3t8-config.mjs";
 
 const b3t10Scheme = "B3T10_Metodologias_Pruebas_Colaboracion_Esquema_3_paginas.pdf";
 const b4t1Scheme = "B4T1_Administracion_SO_Esquema_3_paginas.pdf";
+const b1ElectronicAdministrationPartOne = "B1T10 Admon electronica normativa parte1.pdf";
 
 export function getTemarioResourceMetadata(code, sourceFilename) {
   const filename = basename(sourceFilename);
+  if (/^B1T(?:8|9|10)$/.test(code)) {
+    const slug = code.toLowerCase();
+    if (new RegExp(`^${code}Test `, "i").test(filename)) {
+      const version = /^B1T\d+Test 2 | 2\.pdf$/i.test(filename) ? 2 : 1;
+      return { title: `Test oficial ${version}`, slug: `${slug}-test-oficial-${version}` };
+    }
+    if (/repaso/i.test(filename)) {
+      return { title: code === "B1T10" ? "Repaso · Parte 1" : "Repaso del tema", slug: `${slug}-repaso` };
+    }
+    const part = filename.match(/\bparte([12])\b/i)?.[1];
+    const highlighted = /\bsubrayado\b/i.test(filename);
+    if (part || highlighted) {
+      const title = part === "1" ? "Parte 1 · Procedimiento, ENS y ENI"
+        : part === "2" ? "Parte 2 · NTI y organismos" : "Temario";
+      return {
+        title: highlighted ? `${title} (subrayado)` : title,
+        slug: `${slug}-temario${part ? "-parte-" + part : ""}${highlighted ? "-subrayado" : ""}`,
+      };
+    }
+  }
   if (/^B4T\d+$/.test(code)) {
     const slug = code.toLowerCase();
     const exercise = filename.match(/^B4T\d+Ejercicios(?: (\d+))?(?: (soluciones))?\.pdf$/i);
@@ -94,8 +115,10 @@ function isIgnoredPdf(filePath) {
 
 function pickPreferredPdf(files) {
   const pdfFiles = files.filter((file) => extname(file).toLowerCase() === ".pdf" && !isSchemePdf(file));
-  const systemAdministration = pdfFiles.find((file) => basename(file) === "B4T1 Administracion SO.pdf");
-  if (systemAdministration) return systemAdministration;
+  const primaryPdf = pdfFiles.find((file) =>
+    ["B4T1 Administracion SO.pdf", b1ElectronicAdministrationPartOne].includes(basename(file)),
+  );
+  if (primaryPdf) return primaryPdf;
 
   if (pdfFiles.length <= 1) {
     return pdfFiles[0] ?? null;

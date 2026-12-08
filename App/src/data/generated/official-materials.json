@@ -854,5 +854,109 @@
     "sourceFilename": "Bloque 4/Tema 9/B4T9Test Seguridad redes.pdf",
     "title": "Test oficial Seguridad redes",
     "assetPath": "/test-oficial/B4T9/b4t9-test-oficial-seguridad-redes.pdf"
+  },
+  {
+    "code": "B1T10",
+    "slug": "b1t10-temario-parte-1-subrayado",
+    "kind": "resource",
+    "sourceFilename": "Bloque 1/Tema 10/B1T10 Admon electronica normativa parte1 subrayado.pdf",
+    "title": "Parte 1 · Procedimiento, ENS y ENI (subrayado)",
+    "assetPath": "/test-oficial/B1T10/b1t10-temario-parte-1-subrayado.pdf"
+  },
+  {
+    "code": "B1T10",
+    "slug": "b1t10-temario-parte-2-subrayado",
+    "kind": "resource",
+    "sourceFilename": "Bloque 1/Tema 10/B1T10 Admon electronica normativa parte2 subrayado.pdf",
+    "title": "Parte 2 · NTI y organismos (subrayado)",
+    "assetPath": "/test-oficial/B1T10/b1t10-temario-parte-2-subrayado.pdf"
+  },
+  {
+    "code": "B1T10",
+    "slug": "b1t10-temario-parte-2",
+    "kind": "resource",
+    "sourceFilename": "Bloque 1/Tema 10/B1T10 Admon electronica normativa parte2.pdf",
+    "title": "Parte 2 · NTI y organismos",
+    "assetPath": "/test-oficial/B1T10/b1t10-temario-parte-2.pdf"
+  },
+  {
+    "code": "B1T10",
+    "slug": "b1t10-test-oficial-2",
+    "kind": "official-test",
+    "sourceFilename": "Bloque 1/Tema 10/B1T10Test 2 Admon electronica normativa.pdf",
+    "title": "Test oficial 2",
+    "assetPath": "/test-oficial/B1T10/b1t10-test-oficial-2.pdf"
+  },
+  {
+    "code": "B1T10",
+    "slug": "b1t10-test-oficial-1",
+    "kind": "official-test",
+    "sourceFilename": "Bloque 1/Tema 10/B1T10Test Admon electronica normativa.pdf",
+    "title": "Test oficial 1",
+    "assetPath": "/test-oficial/B1T10/b1t10-test-oficial-1.pdf"
+  },
+  {
+    "code": "B1T10",
+    "slug": "b1t10-repaso",
+    "kind": "resource",
+    "sourceFilename": "Bloque 1/Tema 10/OPO-TAI-B1-T10-P1-REPASO-v1.0-2026.06.pdf",
+    "title": "Repaso · Parte 1",
+    "assetPath": "/test-oficial/B1T10/b1t10-repaso.pdf"
+  },
+  {
+    "code": "B1T8",
+    "slug": "b1t8-temario-subrayado",
+    "kind": "resource",
+    "sourceFilename": "Bloque 1/Tema 8/B1T8 Sociedad informacion subrayado.pdf",
+    "title": "Temario (subrayado)",
+    "assetPath": "/test-oficial/B1T8/b1t8-temario-subrayado.pdf"
+  },
+  {
+    "code": "B1T8",
+    "slug": "b1t8-test-oficial-1",
+    "kind": "official-test",
+    "sourceFilename": "Bloque 1/Tema 8/B1T8Test Sociedad informacion.pdf",
+    "title": "Test oficial 1",
+    "assetPath": "/test-oficial/B1T8/b1t8-test-oficial-1.pdf"
+  },
+  {
+    "code": "B1T8",
+    "slug": "b1t8-repaso",
+    "kind": "resource",
+    "sourceFilename": "Bloque 1/Tema 8/OPO-TAI-B1-T08-REPASO-v1.0-2026.06.pdf",
+    "title": "Repaso del tema",
+    "assetPath": "/test-oficial/B1T8/b1t8-repaso.pdf"
+  },
+  {
+    "code": "B1T9",
+    "slug": "b1t9-temario-subrayado",
+    "kind": "resource",
+    "sourceFilename": "Bloque 1/Tema 9/B1T9 Proteccion de datos subrayado.pdf",
+    "title": "Temario (subrayado)",
+    "assetPath": "/test-oficial/B1T9/b1t9-temario-subrayado.pdf"
+  },
+  {
+    "code": "B1T9",
+    "slug": "b1t9-test-oficial-2",
+    "kind": "official-test",
+    "sourceFilename": "Bloque 1/Tema 9/B1T9Test Proteccion de datos 2.pdf",
+    "title": "Test oficial 2",
+    "assetPath": "/test-oficial/B1T9/b1t9-test-oficial-2.pdf"
+  },
+  {
+    "code": "B1T9",
+    "slug": "b1t9-test-oficial-1",
+    "kind": "official-test",
+    "sourceFilename": "Bloque 1/Tema 9/B1T9Test Proteccion de datos.pdf",
+    "title": "Test oficial 1",
+    "assetPath": "/test-oficial/B1T9/b1t9-test-oficial-1.pdf"
+  },
+  {
+    "code": "B1T9",
+    "slug": "b1t9-repaso",
+    "kind": "resource",
+    "sourceFilename": "Bloque 1/Tema 9/OPO-TAI-B1-T09-REPASO-v1.0-2026.06.pdf",
+    "title": "Repaso del tema",
+    "assetPath": "/test-oficial/B1T9/b1t9-repaso.pdf"
   }
 ]

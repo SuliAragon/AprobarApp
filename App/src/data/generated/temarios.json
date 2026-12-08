@@ -372,5 +372,29 @@
     "title": "B4T9 Seguridad redes",
     "pdfPath": "/temario/b4t9-seguridad-redes.pdf",
     "podcasts": []
+  },
+  {
+    "code": "B1T10",
+    "slug": "b1t10-admon-electronica-normativa-parte1",
+    "sourceFilename": "Bloque 1/Tema 10/B1T10 Admon electronica normativa parte1.pdf",
+    "title": "B1T10 Admon electronica normativa parte1",
+    "pdfPath": "/temario/b1t10-admon-electronica-normativa-parte1.pdf",
+    "podcasts": []
+  },
+  {
+    "code": "B1T8",
+    "slug": "b1t8-sociedad-informacion",
+    "sourceFilename": "Bloque 1/Tema 8/B1T8 Sociedad informacion.pdf",
+    "title": "B1T8 Sociedad informacion",
+    "pdfPath": "/temario/b1t8-sociedad-informacion.pdf",
+    "podcasts": []
+  },
+  {
+    "code": "B1T9",
+    "slug": "b1t9-proteccion-de-datos",
+    "sourceFilename": "Bloque 1/Tema 9/B1T9 Proteccion de datos.pdf",
+    "title": "B1T9 Proteccion de datos",
+    "pdfPath": "/temario/b1t9-proteccion-de-datos.pdf",
+    "podcasts": []
   }
 ]

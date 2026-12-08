@@ -1,4 +1,7 @@
 import { b2t3OfficialNotes } from "./b2t3-official-explanations.mjs";
+import { b1t8OfficialNotes } from "./b1t8-official-notes.mjs";
+import { b1t9OfficialNotes, b1t9SecondOfficialNotes } from "./b1t9-official-notes.mjs";
+import { b1t10OfficialNotes, b1t10SecondOfficialNotes } from "./b1t10-official-notes.mjs";
 import { b3t10OfficialNotes } from "./b3t10-official-explanations.mjs";
 import { b3t8OfficialNotes } from "./b3t8-official-explanations.mjs";
 import { b3t9OfficialNotes } from "./b3t9-official-explanations.mjs";
@@ -6,6 +9,11 @@ import { blockFourOfficialNotes } from "./bloque-4-official-notes.mjs";
 import { formatOfficialExplanation } from "./official-question-note.mjs";
 
 const reviews = {
+  "b1t8-test-oficial-1": b1t8OfficialNotes,
+  "b1t9-test-oficial-1": b1t9OfficialNotes,
+  "b1t9-test-oficial-2": b1t9SecondOfficialNotes,
+  "b1t10-test-oficial-1": b1t10OfficialNotes,
+  "b1t10-test-oficial-2": b1t10SecondOfficialNotes,
   ...blockFourOfficialNotes,
   "b2t3-test-oficial-estructuras-de-datos": b2t3OfficialNotes,
   "b3t8-test-oficial-aplicaciones-web": b3t8OfficialNotes,
@@ -16,6 +24,7 @@ const reviews = {
 const optionIds = ["a", "b", "c", "d"];
 const pageFurniture = /^(?:(?:B2T3|B3T(?:8|9|10))\s+test\s+(?:ESTRUCTURAS DE DATOS|APLICACIONES WEB|ACCESIBILIDAD Y SEGURIDAD|METODOLOGÍAS, PRUEBAS Y COLABORACIÓN)\s+TAI|PABLO ARELLANO\s+www\.theglobeformacion\.com\s+Página \d+)$/i;
 const blockFourHeader = /^B4T\d+\s+test\s+.+\s+TAI$/i;
+const blockOneHeader = /^(?:B1T(?:8|9|10)\s+test\d*\s+)?(?:SOCIEDAD DE LA INFORMACIÓN|PROTECCIÓN DE DATOS|ADMÓN\. ELECTRÓNICA \(NORMATIVA\))\s+TAI$/i;
 
 // Superscripts verified against the printed test; pdftotext flattens them.
 const dataStructuresMath = {
@@ -56,7 +65,9 @@ export function parseLayoutOfficialTest(questionText, solutionText, meta) {
   }
   if (!answers.size) return { ...meta, questions };
 
-  const body = questionText.split(/[\n\f]/).filter((line) => !pageFurniture.test(line.trim()) && !blockFourHeader.test(line.trim())).join("\n");
+  const body = questionText.split(/[\n\f]/).filter((line) =>
+    ![pageFurniture, blockFourHeader, blockOneHeader].some((header) => header.test(line.trim())),
+  ).join("\n");
   const starts = [...body.matchAll(/^[ \t]*(\d+)\.[ \t]+/gm)];
   for (const [index, start] of starts.entries()) {
     const number = Number(start[1]);

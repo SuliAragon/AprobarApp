@@ -1380,7 +1380,7 @@ export function extractOfficialAnswerKey(source) {
 
 export function parseOfficialTestText(source, meta) {
   const [questionsSource = "", solutionsSource = ""] = splitQuestionsAndSolutions(source);
-  if (meta.slug === "b2t3-test-oficial-estructuras-de-datos" || ["B3T8", "B3T9", "B3T10"].includes(meta.code) || /^B4T\d+$/.test(meta.code)) {
+  if (meta.slug === "b2t3-test-oficial-estructuras-de-datos" || ["B1T8", "B1T9", "B1T10", "B3T8", "B3T9", "B3T10"].includes(meta.code) || /^B4T\d+$/.test(meta.code)) {
     return parseLayoutOfficialTest(questionsSource, solutionsSource, meta);
   }
   const solutions = extractSolutions(solutionsSource);
