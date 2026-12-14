@@ -1,4 +1,5 @@
 ---
+import StudyArt from "../../../../components/StudyArt.astro";
 import BaseLayout from "../../../../layouts/BaseLayout.astro";
 import StudyQuiz from "../../../../components/StudyQuiz.astro";
 import { topics, type OfficialMaterial, type Topic } from "../../../../data/topics";
@@ -23,6 +24,7 @@ const config = {
 <BaseLayout title={`${material.title} | AprobarApp`} description={test.description}>
   <section class="test-hero">
     <div><p class="eyebrow">{topic.code} · {topic.shortTitle}</p><h1>{material.title}</h1><p>{test.description}</p><p class="study-hint">Plantilla oficial: se conservan la numeración, el texto, el orden y las letras originales.</p></div>
+    <StudyArt kind="quiz" />
     <div class="test-hero__actions">
       <a class="button button--secondary" href={withBase(`temarios/${topic.slug}/#oficiales`)}>Volver al tema</a>
       <a class="button button--ghost" href={withBase(material.assetPath)} target="_blank" rel="noreferrer">Ver archivo oficial</a>

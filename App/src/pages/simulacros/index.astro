@@ -1,4 +1,5 @@
 ---
+import SectionHeading from "../../components/SectionHeading.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import { simulations } from "../../data/simulations";
 import { topics } from "../../data/topics";
@@ -14,27 +15,22 @@ const topicsByCode = topics.reduce<Record<string, (typeof topics)[number]>>((acc
   title="Simulacros | AprobarApp"
   description="Simulacros globales de repaso en AprobarApp para consolidar varios temas a la vez."
 >
-  <section class="page-hero content-centered">
-    <p class="eyebrow">Repaso global</p>
-    <h1>Un ensayo para el gran día.</h1>
-    <p>
-      Aquí van los simulacros acumulados que no pertenecen a un único tema. Son perfectos para repasar bloques ya vistos
-      y entrenar cambios de contexto antes del examen.
-    </p>
-  </section>
+  <SectionHeading kind="simulations" title="Simulacros de" highlight="examen">
+    Practica con pruebas de la academia que combinan varios temas. Puedes hacerlas en línea o abrir el PDF original.
+  </SectionHeading>
 
   <section class="section-block section-block--centered">
     <div class="section-heading">
       <div>
-        <p class="eyebrow">Material disponible</p>
-        <h2>Simulacros generales de la academia</h2>
+
+        <h2>Pruebas disponibles · {simulations.length}</h2>
       </div>
     </div>
 
     {
       simulations.length > 0 ? (
         <div class="official-list">
-          {simulations.map((simulation) => {
+          {simulations.map((simulation, index) => {
             const coveredTopics = simulation.coveredTopicCodes
               .map((code) => topicsByCode[code])
               .filter(Boolean);
@@ -43,7 +39,7 @@ const topicsByCode = topics.reduce<Record<string, (typeof topics)[number]>>((acc
               <article class="official-material official-material--simulation">
                 <div class="official-material__main">
                   <div class="official-material__header">
-                    <span class="official-material__badge">Simulacro</span>
+                    <span class="official-material__badge">Prueba {String(index + 1).padStart(2, "0")}</span>
                     <span class="official-material__filename">{simulation.sourceFilename}</span>
                   </div>
 
@@ -53,13 +49,14 @@ const topicsByCode = topics.reduce<Record<string, (typeof topics)[number]>>((acc
 
                   {
                     coveredTopics.length > 0 && (
+                      <details class="exam-topics"><summary>Consultar temas incluidos</summary>
                       <div class="simulation-links">
                         {coveredTopics.map((topic) => (
                           <a class="simulation-links__item" href={withBase(`temarios/${topic.slug}/`)}>
                             {topic.code} · {topic.shortTitle}
                           </a>
                         ))}
-                      </div>
+                      </div></details>
                     )
                   }
                 </div>

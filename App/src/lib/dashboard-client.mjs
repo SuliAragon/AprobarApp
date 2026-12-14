@@ -22,12 +22,12 @@ export function mountDashboard(root) {
     find("[data-stat-unique]").textContent = data.unique;
     find("[data-stat-active]").textContent = data.active.length;
     find("[data-stat-due]").textContent = data.due.length;
-    find("[data-today-message]").textContent = data.due.length ? `Tienes ${data.due.length} ${data.due.length === 1 ? "pregunta lista" : "preguntas listas"} para repasar hoy.` : data.pending.length ? `${data.pending.length} ${data.pending.length === 1 ? "pregunta sigue" : "preguntas siguen"} en tu cuaderno para próximos repasos.` : "Empieza por un test o continúa tu último intento.";
+    find("[data-today-message]").textContent = data.due.length ? `Tienes ${data.due.length} ${data.due.length === 1 ? "pregunta lista" : "preguntas listas"} para repasar hoy.` : data.pending.length ? `${data.pending.length} ${data.pending.length === 1 ? "pregunta sigue" : "preguntas siguen"} en tu cuaderno para próximos repasos.` : data.active.length ? "Retoma tu último test donde lo dejaste." : "Elige un tema y prepara un test a medida.";
     const active = data.active[0];
     const continueLink = find("[data-continue-link]");
     continueLink.href = active ? attemptLink(active) : `${config.base}test-a-medida/`;
-    continueLink.textContent = active ? "Continuar último intento" : "Preparar un test";
-    find("[data-active-list]").innerHTML = data.active.slice(0, 5).map((a) => `<li><a href="${e(attemptLink(a))}">${e(a.title)}</a><small>${Object.values(a.answers ?? {}).filter((v) => v.option).length}/${a.questions?.length ?? 0} respondidas · ${a.mode === "exam" ? "Examen" : "Estudio"} · ${e(dateLabel(a.updatedAt))}</small></li>`).join("") || '<li>No tienes intentos abiertos. Tu siguiente sesión puede empezar con preguntas nuevas.</li>';
+    (find("[data-continue-text]") ?? continueLink).textContent = active ? "Continuar último intento" : "Preparar un test";
+    find("[data-active-list]").innerHTML = data.active.slice(0, 5).map((a) => `<li><a href="${e(attemptLink(a))}">${e(a.title)}</a><small>${Object.values(a.answers ?? {}).filter((v) => v.option).length}/${a.questions?.length ?? 0} respondidas · ${a.mode === "exam" ? "Examen" : "Estudio"} · ${e(dateLabel(a.updatedAt))}</small></li>`).join("") || '<li>No tienes tests en curso. Cuando empieces uno, podrás retomarlo aquí.</li>';
     let tasks = [];
     try { tasks = JSON.parse(localStorage.getItem("aprobarapp:calendar:v2") ?? '{"entries":[]}').entries ?? []; } catch {}
     const today = localDayKey();

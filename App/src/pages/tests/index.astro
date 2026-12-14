@@ -1,4 +1,5 @@
 ---
+import SectionHeading from "../../components/SectionHeading.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import TestProgressScript from "../../components/TestProgressScript.astro";
 import { topics } from "../../data/topics";
@@ -61,25 +62,16 @@ const blockEntries = Object.entries(groupsByBlock).sort((left, right) => left[0]
 ---
 
 <BaseLayout title="Tests | AprobarApp" description="Dashboard global de tests de AprobarApp, con simulacros y oficiales listos para hacer.">
-  <section class="page-hero content-centered tests-dashboard-hero">
-    <p class="eyebrow">Tu zona de práctica</p>
-    <h1>Practica con intención.</h1>
-    <p>
-      Tests de repaso y oficiales, juntos pero bien diferenciados. Filtra, elige y continúa donde lo dejaste.
-    </p>
-  </section>
+  <SectionHeading kind="tests" title="Banco de" highlight="tests">
+    Filtra por tema y tipo de prueba para practicar o retomar un intento.
+  </SectionHeading>
 
   <section class="tests-dashboard" data-tests-dashboard>
     <aside class="tests-sidebar">
-      <div class="tests-sidebar__panel">
-        <p class="eyebrow">Vista global</p>
-        <h2>Panel de acceso</h2>
-        <p>Filtra por tipo o quédate solo con un tema concreto para entrar directamente al test que quieras hacer.</p>
-      </div>
 
       <div class="tests-sidebar__panel">
-        <p class="eyebrow">Tipos</p>
-        <div class="tests-sidebar__filters" role="tablist" aria-label="Filtrar tests por tipo">
+        <p class="eyebrow">Tipo de test</p>
+        <div class="tests-sidebar__filters" role="group" aria-label="Filtrar tests por tipo">
           <button class="tests-sidebar__filter is-active" type="button" data-tests-type="all">
             Todos
             <span>{totalInteractive}</span>
@@ -115,7 +107,7 @@ const blockEntries = Object.entries(groupsByBlock).sort((left, right) => left[0]
                       data-tests-topic={topic.slug}
                       data-topic-label={`${topic.code} · ${topic.shortTitle}`}
                     >
-                      <span>{topic.code}</span>
+                      <span>{topic.code} · {topic.shortTitle}</span>
                       <strong>{totalCount}</strong>
                     </button>
                   ))}
@@ -130,8 +122,8 @@ const blockEntries = Object.entries(groupsByBlock).sort((left, right) => left[0]
     <div class="tests-dashboard__content">
       <div class="tests-dashboard__summary">
         <div>
-          <p class="eyebrow">Listado compacto</p>
-          <h2>Tests agrupados por tema</h2>
+
+          <h2>Tests por tema</h2>
         </div>
         <p class="tests-dashboard__hint" data-tests-dashboard-hint>
           Viendo todos los temas y todos los tipos de test.
@@ -241,11 +233,15 @@ const blockEntries = Object.entries(groupsByBlock).sort((left, right) => left[0]
         let visibleGroups = 0;
 
         for (const button of typeButtons) {
-          button.classList.toggle("is-active", button.getAttribute("data-tests-type") === activeType);
+          const selected = button.dataset.testsType === activeType;
+          button.classList.toggle("is-active", selected);
+          button.setAttribute("aria-pressed", String(selected));
         }
 
         for (const button of topicButtons) {
-          button.classList.toggle("is-active", button.getAttribute("data-tests-topic") === activeTopic);
+          const selected = button.dataset.testsTopic === activeTopic;
+          button.classList.toggle("is-active", selected);
+          button.setAttribute("aria-pressed", String(selected));
         }
 
         for (const group of groups) {

@@ -4,33 +4,26 @@ import { getWorkspaceContext, workspaceLinks } from "../lib/workspace-navigation
 import Icon from "./Icon.astro";
 const context = getWorkspaceContext(Astro.url.pathname, import.meta.env.BASE_URL);
 ---
-<header class="workspace-sidebar" data-workspace-header>
-  <a class="workspace-brand" href={withBase("")} aria-label="AprobarApp · Inicio">
-    <span class="workspace-brand__mark" aria-hidden="true">a<span>.</span></span>
-    <span><strong>AprobarApp</strong><small>Tu camino a TAI 2027</small></span>
+<header class="masthead" data-workspace-header>
+  <a class="wordmark" href={withBase("")} aria-label="AprobarApp · Inicio">
+    <svg viewBox="0 0 42 32" width="39" height="32" fill="currentColor" aria-hidden="true">
+      <path d="M1 7 11 10 20 29 10 26ZM11 2 21 5 25 14 21 24ZM25 29 36 4 41 2 31 27Z"/>
+    </svg>
+    AprobarApp
   </a>
-  <button class="workspace-menu-button" type="button" aria-controls="workspace-navigation" aria-expanded="false" data-menu-toggle hidden><Icon name="menu" /><span data-menu-label>Menú</span></button>
-  <div class="workspace-navigation" id="workspace-navigation">
-    <nav aria-label="Navegación principal">
-      {["Estudio", "Organización"].map((group) => (
-        <div class="workspace-nav-group">
-          <p>{group}</p>
-          {workspaceLinks.filter((link) => link.group === group).map((link) => (
-            <a class:list={["workspace-nav-link", context.active === link.id && "is-active"]} href={withBase(link.path)} aria-current={context.active === link.id ? "page" : undefined}>
-              <Icon name={link.icon} /><span>{link.label}</span>{context.active === link.id && <span class="workspace-nav-link__dot" aria-hidden="true"></span>}
-            </a>
-          ))}
-        </div>
-      ))}
-    </nav>
-    <div class="workspace-sidebar__bottom">
-      <a class="workspace-local-note" href={withBase("progreso/#copia-seguridad")}><Icon name="shield" size={18} /><span>Tu progreso, contigo<small>Guardado en este navegador</small></span></a>
-      <div class="theme-toggle" aria-label="Cambiar tema">
-        <button class="theme-toggle__button" type="button" data-theme-option="light"><Icon name="sun" size={16} />Claro</button>
-        <button class="theme-toggle__button" type="button" data-theme-option="dark"><Icon name="moon" size={16} />Oscuro</button>
-      </div>
-      <p class="workspace-edition">Constancia antes que prisa.</p>
-    </div>
+  <nav id="workspace-navigation" aria-label="Navegación principal">
+    {workspaceLinks.map((link) => (
+      <a href={withBase(link.path)} aria-current={context.active === link.id ? "page" : undefined}>
+        <Icon name={link.icon} size={18} />{link.label}
+      </a>
+    ))}
+  </nav>
+  <div class="masthead-tools">
+    <button type="button" data-theme-option="light" aria-label="Activar modo claro" title="Modo claro"><Icon name="sun" size={19} /></button>
+    <button type="button" data-theme-option="dark" aria-label="Activar modo oscuro" title="Modo oscuro"><Icon name="moon" size={19} /></button>
+    <button type="button" aria-controls="workspace-navigation" aria-expanded="false" data-menu-toggle hidden>
+      <Icon name="menu" size={20} /><span data-menu-label>Menú</span>
+    </button>
   </div>
 </header>
 <script>
@@ -43,7 +36,7 @@ const context = getWorkspaceContext(Astro.url.pathname, import.meta.env.BASE_URL
     for (const button of document.querySelectorAll("[data-theme-option]")) {
       const active = button.getAttribute("data-theme-option") === theme;
       button.classList.toggle("is-active", active);
-      button.setAttribute("aria-pressed", String(active));
+      button.hidden = active;
     }
     meta?.setAttribute("content", getComputedStyle(document.documentElement).getPropertyValue("--bg").trim());
   };
@@ -73,19 +66,12 @@ const context = getWorkspaceContext(Astro.url.pathname, import.meta.env.BASE_URL
       if (event.target instanceof Element && event.target.closest("a") && matchMedia("(max-width: 1024px)").matches) setOpen(false);
     });
   }
-  const topbar = document.querySelector(".workspace-topbar");
-  const measureHeader = () => {
-    const visibleHeader = matchMedia("(max-width: 1024px)").matches ? header : topbar;
-    const height = visibleHeader?.getBoundingClientRect().height ?? 0;
-    document.documentElement.style.setProperty("--header-height", String(height) + "px");
-  };
-  measureHeader();
-  if ("ResizeObserver" in window) {
-    const observer = new ResizeObserver(measureHeader);
-    if (header) observer.observe(header);
-    if (topbar) observer.observe(topbar);
+  if (header) {
+    const observer = new ResizeObserver(() => {
+      document.documentElement.style.setProperty("--header-height", header.offsetHeight + "px");
+    });
+    observer.observe(header);
   }
-  window.addEventListener("resize", measureHeader);
   const date = document.querySelector("[data-workspace-date]");
   if (date) date.textContent = new Intl.DateTimeFormat("es-ES", { weekday: "long", day: "numeric", month: "long" }).format(new Date());
 </script>

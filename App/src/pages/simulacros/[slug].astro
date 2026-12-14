@@ -1,4 +1,5 @@
 ---
+import StudyArt from "../../components/StudyArt.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import StudyQuiz from "../../components/StudyQuiz.astro";
 import { simulations, type Simulation } from "../../data/simulations";
@@ -34,6 +35,7 @@ const config = {
       <p class="study-hint">La corrección conserva la plantilla y la numeración originales del PDF.</p>
       {inReview && <p class="study-hint">{cited} de {test.questions.length} preguntas con explicación y página. El resto está pendiente de revisión.</p>}
     </div>
+    <StudyArt kind="quiz" />
     <div class="test-hero__actions">
       <a class="button button--secondary" href={withBase("simulacros/")}>Volver a simulacros</a>
       <a class="button button--ghost" href={withBase(simulation.assetPath)} target="_blank" rel="noreferrer">Ver PDF original</a>

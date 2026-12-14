@@ -1,0 +1,18 @@
+---
+import StudyArt, { type Props as ArtProps } from "./StudyArt.astro";
+interface Props {
+  kind: ArtProps["kind"];
+  title: string;
+  highlight: string;
+}
+const { kind, title, highlight } = Astro.props;
+---
+<header class="section-intro">
+  <div>
+    <h1>{title} <span>{highlight}<svg viewBox="0 0 170 18" preserveAspectRatio="none" aria-hidden="true">
+      <path d="M3 14Q76 -2 167 8Q79 5 17 16" fill="currentColor" stroke="currentColor" stroke-width="3" stroke-linejoin="round" />
+    </svg></span></h1>
+    <p><slot /></p>
+  </div>
+  <StudyArt kind={kind} />
+</header>

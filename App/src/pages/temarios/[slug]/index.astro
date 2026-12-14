@@ -1,4 +1,5 @@
 ---
+import StudyArt from "../../../components/StudyArt.astro";
 import BaseLayout from "../../../layouts/BaseLayout.astro";
 import OfficialMaterialCard from "../../../components/OfficialMaterialCard.astro";
 import TestCard from "../../../components/TestCard.astro";
@@ -33,6 +34,7 @@ const { topic } = Astro.props as { topic: Topic };
       </div>
     </div>
 
+    <StudyArt kind="topic" />
     <div class="topic-hero__stats">
       <article>
         <span>Simulacros</span>

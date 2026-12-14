@@ -74,6 +74,9 @@ export function mountQuiz(root) {
     const result = complete ? attempt.result : attemptResult(attempt);
     find("[data-answered-count]").textContent = result.answered;
     find("[data-total-count]").textContent = result.total;
+    const progress = find("[data-answer-progress]");
+    progress.max = result.total;
+    progress.value = result.answered;
     find("[data-mistakes-count]").textContent = reveal ? result.wrong : "Al entregar";
     const score = find("[data-score-label]");
     score.textContent = complete ? "Finalizado" : attempt.mode === "exam" ? "Examen en curso" : "En curso";

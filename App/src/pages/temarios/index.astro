@@ -1,4 +1,5 @@
 ---
+import SectionHeading from "../../components/SectionHeading.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import TopicCard from "../../components/TopicCard.astro";
 import { topicNavigator, topics } from "../../data/topics";
@@ -8,23 +9,13 @@ const firstAvailableTheme = topicNavigator.themeOptionsByBlock[firstAvailableBlo
 ---
 
 <BaseLayout title="Temarios | AprobarApp" description="Listado de temarios y tests específicos para TAI 2027.">
-  <section class="page-hero content-centered">
-    <p class="eyebrow">Biblioteca de estudio</p>
-    <h1>Tu biblioteca de estudio.</h1>
-    <p>
-      Cada tema en su sitio. Encuentra tus PDF, esquemas, audios y tests por bloque y número.
-    </p>
-  </section>
+  <SectionHeading kind="library" title="Tu" highlight="biblioteca">
+    Elige un bloque y un tema para consultar sus apuntes, esquemas, audios y tests.
+  </SectionHeading>
 
   <section class="section-block section-block--centered">
     <div class="topic-picker" data-topic-picker-root>
-      <div class="topic-picker__intro">
-        <p class="eyebrow">Encuentra tu siguiente tema</p>
-        <h2>¿Por dónde seguimos?</h2>
-        <p>
-          Selecciona un bloque y un tema para ver todo su material disponible.
-        </p>
-      </div>
+      <h2 class="picker-title">Buscar tema</h2>
 
       <div class="topic-picker__controls">
         <label class="topic-picker__field">
@@ -33,7 +24,7 @@ const firstAvailableTheme = topicNavigator.themeOptionsByBlock[firstAvailableBlo
             {
               topicNavigator.blockOptions.map((block) => (
                 <option value={block.value} selected={block.value === firstAvailableBlock}>
-                  {block.label} · {block.loadedTopicCount} cargados
+                  {block.label} · {block.loadedTopicCount} temas
                 </option>
               ))
             }
@@ -46,7 +37,7 @@ const firstAvailableTheme = topicNavigator.themeOptionsByBlock[firstAvailableBlo
         </label>
       </div>
 
-      <p class="topic-picker__hint" data-topic-picker-hint>
+      <p class="topic-picker__hint sr-only" data-topic-picker-hint>
         Mostrando el primer tema disponible del bloque seleccionado.
       </p>
 

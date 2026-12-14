@@ -6,7 +6,7 @@ const payload = JSON.stringify(config).replace(/</g, "\\u003c");
 
 <section class="study-quiz" data-study-quiz>
   <script type="application/json" data-study-config set:html={payload} />
-  <form class="study-settings" data-study-settings>
+  <form class="study-settings" data-study-settings hidden={config.kind === "review" || config.kind === "custom"}>
     <div><p class="eyebrow">A tu ritmo</p><h2>Prepara el intento</h2><p>En estudio verás la explicación al responder. En examen podrás cambiar respuestas y corregir al entregar.</p></div>
     <div class="study-settings__fields">
       <label>Modo<select name="mode" data-mode><option value="study">Estudio · corrección inmediata</option><option value="exam">Examen · corrección al entregar</option></select></label>
@@ -23,7 +23,7 @@ const payload = JSON.stringify(config).replace(/</g, "\\u003c");
     <div class="quiz-layout">
       <aside class="quiz-summary">
         <div class="quiz-summary__box"><p class="quiz-summary__label">Estado</p><strong data-score-label>En curso</strong></div>
-        <div class="quiz-summary__box"><p class="quiz-summary__label">Respondidas</p><strong><span data-answered-count>0</span> / <span data-total-count>0</span></strong></div>
+        <div class="quiz-summary__box"><p class="quiz-summary__label">Respondidas</p><strong><span data-answered-count>0</span> / <span data-total-count>0</span></strong><progress data-answer-progress aria-label="Preguntas respondidas" value="0" max="1"></progress></div>
         <div class="quiz-summary__box"><p class="quiz-summary__label">Fallos</p><strong data-mistakes-count>0</strong></div>
         <div class="quiz-summary__box" data-clock-box hidden><p class="quiz-summary__label">Tiempo restante</p><strong data-clock role="timer" aria-live="off"></strong></div>
         <button class="button button--primary" type="button" data-finish>Entregar test</button>
